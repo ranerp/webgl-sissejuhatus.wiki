@@ -8,5 +8,5 @@ WebGL pipeline või renderdamise pipeline on rida samme, mis tuleb läbida, et e
 1. WebGL API abil defineeritakse ühtsed muutujad, mida on võimalik kasutada kõikides varjundajates. Ühtsed muutujad jäävad kõikide sammude vältel samaks.
 1. Lagivarjundajates kasutatavad atribuudid (positsioon, normaalvektor, värv) viitavad tipupuhvris asuvatele andmetele.
 1. Lagivarjundajas teostatud arvutusi on võimalik muutlikke muutujate abil pikslivarjundajasse edasi anda.
-1. Pikslivarjundajast väljub nt sügavusväärtus (depth) ja värvus. Väljuv väärtus kirjutatakse potentsiaalselt kaadripuhvrisse (FBO - Frame Buffer Object). 
+1. Pikslivarjundajast väljub nt sügavus (depth) ja värvus. Väljuv väärtus kirjutatakse potentsiaalselt kaadripuhvrisse (FBO - Frame Buffer Object). 
 
