@@ -12,9 +12,7 @@ Varjundajaid kirjutatakse _OpenGL Shading Language_ (GLSL) abil, mis baseerub AN
 
 Lagivarjundaja tegeleb iga tipu (punkt/koordinaat) töötlemisega, mis saadakse tipupuhvrist. Tipupuhvrist töödeldakse tippe, millele elementide massiiv viitab. Lagivarjundaja saab sisendist ühe tipu ja väljastab tipu ka väljundisse. Lagivarjundajasse on võimalik saata ka muid andmeid, mis on seotud antud tipuga, mida on siis võimalik kasutada antud programmis tipu töötlemiseks või edasi saatmiseks pikslivarjundajasse.
 
-> Lagivarjundaja on tavaliselt muutumatu sisendi suhtes. See tähendab, et samad sisendväärtused väljastavad alati samad väljundväärtused.
-
-  
+> Lagivarjundaja on tavaliselt muutumatu sisendi suhtes. See tähendab, et samad sisendväärtused väljastavad alati samad väljundväärtused. 
 
 ```
 precision highp float;
