@@ -6,6 +6,10 @@ Khronos Group. _WebGL 1.0 API Quick Reference Card_. Kasutamise kuupäev 25. jaa
 
 Khronos Group. _The OpenGL ES Shading Language 1.0 Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas The OpenGL ES Shading Language 1.0 Specification
 
+Khronos Group. _Vertex Shader_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Shader
+
+
+
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
 
 Dunn, F., Parberry, I. (2011). _3D Math Primer for Graphics and Game Development (2nd Edition)_. Boca Raton: CRC Press
