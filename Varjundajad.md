@@ -1,5 +1,3 @@
-# Varjundajad
-
 WebGL pipeline's on kaks varjundajat, mida on võimalik programmeerida: lagivarjundaja ja pikslivarjundaja. Varjundajad on programmid, mis jooksevad otse graafikaprotsessoris. Antud programmid kompileeritakse jooksvalt, ning seejärel saadetakse WebGL API abil GPU'le.
 
 Varjundajaid kirjutatakse _OpenGL Shading Language_ (GLSL) abil, mis baseerub ANSI C keelel. WebGL pipeline kasutab _OpenGL ES Shading Language 1.0_ versiooni. GLSL on küll sarnane, kuid on mõeldud siiski paralleelselt jooksutamiseks ja teheteks maatriksite ja vektoritega. Mõningad keele eripärad on järgmised:
