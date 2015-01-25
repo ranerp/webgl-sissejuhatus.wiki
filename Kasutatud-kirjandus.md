@@ -8,7 +8,7 @@ Khronos Group. _The OpenGL ES Shading Language 1.0 Specification_. Kasutamise ku
 
 Khronos Group. _Vertex Shader_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Shader
 
-
+Khronos Group. _Vertex Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Specification
 
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
 
