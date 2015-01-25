@@ -2,6 +2,10 @@ Khronos Group. _Rendering Pipeline Overview_. Kasutamise kuupäev 22. jaanuar 20
 
 Joe Groff. _An intro to modern OpenGL. Chapter 1: The Graphics Pipeline_. Kasutamise kuupäev 22. jaanuar 2015.a., allikas http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Chapter-1:-The-Graphics-Pipeline.html
 
+Khronos Group. _WebGL 1.0 API Quick Reference Card_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf
+
+Khronos Group. _The OpenGL ES Shading Language 1.0 Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas The OpenGL ES Shading Language 1.0 Specification
+
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
 
 Dunn, F., Parberry, I. (2011). _3D Math Primer for Graphics and Game Development (2nd Edition)_. Boca Raton: CRC Press
