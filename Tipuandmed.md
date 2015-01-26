@@ -22,7 +22,14 @@ Võttes kasutusele elementide massiivi liigub mööda _pipeline_'i järgmised an
 
 `{ {1, 1, 0}, {0, 0, 1}, {1, 1, 1}, {0, 0, 1}, {0, 0, 0}, {1, 1, 1} }`
 
-Kui meil on sadu tuhandeid tippe, siis antud massiivi kasutades vähendame andmemahtu tunduvalt. Kui tavaliselt üks tipuatribuut on 32 baiti, siis elementide massiivis olev indeks on 2-4 baiti suur.
+Kui meil on sadu tuhandeid tippe, siis antud massiivi kasutades vähendame andmemahtu tunduvalt. Kui tavaliselt üks tipuatribuut on 32 baiti, siis elementide massiivis olev indeks on 2-4 baiti suur. Tavaliselt tipuatribuut koosneb järgnevatest osadest:
+```
+{ {1, 1, 0}, {1, 0, 0 }, {0.5, 0.5} }
+```
+1. **Tipu koordinaadid** - Iga koordinaat on 32-bitine arv ehk 4 baiti. Kokku 12 baiti.
+1. **Normaalvektor** (vektor, mis on tasapinnaga risti) - Samuti 12 baiti.
+1. **Tekstuuri koordinaadid** - 8 baiti.
+
 
 
 
