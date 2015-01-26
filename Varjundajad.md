@@ -23,7 +23,20 @@ void main() {
 }
 ```
 
-## Pikslivarjundaja 
+## Pikslivarjundaja
+Pikslivarjundaja e fragmendivarjundaja tegeleb rasteriseerimisest saadud fragmendi töötlemisega. Pikslivarjundajast väljastatakse hulk värve ja  sügavusväärtus. Väljastamise kuju on järgmine:
+
+`gl_FragColor = vec4(1.0, 0.0, 0.0, 1.0);`
+
+Pikslivarjundajasse saadetakse lagivarjundajast saadud interpoleeritud väärtused.
+
+> Ühe tipu värvus on valge. Teine tipp on must. Fragment, mis asub nende kahe tipu vahel saab värvuseks halli. Olenevalt, kas fragment asub rohkem valge poole või musta poole, muutub hall heledamaks või tumedamaks.
+
+![Interpoleerimine ja fragmendid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/fragmentshader.png)
+
+**Joonis 3** Interpoleerimine ja fragmendid
+
+
 
 ```
 precision mediump float;
