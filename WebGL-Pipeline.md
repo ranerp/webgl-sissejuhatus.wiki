@@ -1,6 +1,6 @@
 WebGL pipeline või renderdamise pipeline on rida samme, mis tuleb läbida, et ekraanile mingi objekt renderdada. Siin anname lihtsustatud ülevaate sammudest, mida tuleb teada, et antud materjalis kasutatavast koodist aru saada.
 
-![**Joonis 1** WebGL pipeline](../img/webgl-pipeline.png)
+![**Joonis 1** WebGL pipeline](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/webgl-pipeline.png)
 
 **Joonis 1** WebGL pipeline
 
