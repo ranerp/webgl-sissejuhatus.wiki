@@ -10,8 +10,15 @@ Alguses kindlasti tundub, et antud ruum on väga keeruline, kuid lähemalt vaada
 
 ![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrix.png)
 
-**Joonis 4** Maatriksi ja vektori korrutamine
+**Joonis 4** Maatriksi ja vektori korrutamine 
 
-OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti koolis on õpitud Cartesian'i koordinaatsüsteemi, mida kasutatakse ka graafikaprogrammeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime antud telgi interpreteerida veergudena (vaata joonist 4). Niiviisi on meil võimalik 
+OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti koolis on õpitud Cartesian'i koordinaatsüsteemi, mida kasutatakse ka graafikaprogrammeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 4). 
 
-> WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja objekt objektiruumist maailmaruumi ja sealt kaameraruumi viia, on meil vaja tehted sooritada vastupidiselt: kaameramaatrix * maailmaruum * objektiruum. 
+> WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektiruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektiruumis).
+
+ 
+
+## Lisamaterjal
+* http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
+* http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
+
