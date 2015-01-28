@@ -8,7 +8,7 @@ Alguses kindlasti tundub, et antud ruum on väga keeruline, kuid lähemalt vaada
 
 > **w = 1.0** | vec4(x, y, z, 1.0) - tegemist on punktiga, mis asub ruumis.
 
-> Võttes vektori **x = (x<sub>1</sub>; x<sub>2</sub>; x<sub>3</sub>)** ja korrutades selle maatriksi reaga (baasvektorite x koordinaadid) **b = (b<sub>1</sub>; b<sub>2</sub>; b<sub>3</sub>)** saame lineaar kombinatsiooni x<sub>1</sub>b<sub>1</sub> + x<sub>2</sub>b<sub>2</sub> + x<sub>3</sub>b<sub>3</sub>. Olleks kolmemõõtmelises ruumis ei ole meil antud maatriksi teguritesse võimalik salvestada translatsiooni ilma, et see objekti x-telje suhtes ei väänaks ega keeraks. Seetõttu kasutame 4x4 maatriksid, et viimasesse w veergu salvestada translatsioon. 
+> Võttes vektori **x = (x<sub>1</sub>; x<sub>2</sub>; x<sub>3</sub>)** ja korrutades selle maatriksi reaga (baasvektorite x koordinaadid) **b = (b<sub>1</sub>; b<sub>2</sub>; b<sub>3</sub>)** saame lineaarkombinatsiooni x<sub>1</sub>b<sub>1</sub> + x<sub>2</sub>b<sub>2</sub> + x<sub>3</sub>b<sub>3</sub>. Olleks kolmemõõtmelises ruumis ei ole meil antud maatriksi teguritesse võimalik salvestada translatsiooni ilma, et see objekti x-telje suhtes ei väänaks ega keeraks. Seetõttu kasutame 4x4 maatriksid, et viimasesse w veergu salvestada translatsioon. 
 
 ![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrix.png)
 
