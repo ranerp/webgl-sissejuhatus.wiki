@@ -1,4 +1,4 @@
-Maatriksid on graafikaprogrammeerimise juures kõige tähtsamad objektid. Nende abil saame teiste objektidega manipuleerida. Neid liigutada, pöörata, viia 3D ruumist 2D ruumi jne. Lineaaralgebras defineeritakse maatriksid, kui ristkülikukujulist ruudustikku numbritest, millest moodustuvad read ja veerud. Kui vektor on ühe-dimensiooniline massiiv, mis sisaldab endas skalaare, siis maatriksit võib kujutada, kui massiivi, mis sisaldab endas vektoreid.
+Maatriksid on graafikaprogrammeerimise juures kõige tähtsamad objektid. Nende abil saame teiste objektidega manipuleerida. Neid liigutada, pöörata, viia 3D ruumist 2D ruumi jne. Lineaaralgebras defineeritakse maatriksid, kui ristkülikukujulist ruudustikku numbritest, millest moodustuvad read ja veerud. Kui vektor on ühe-dimensiooniline massiiv, mis sisaldab endas skalaare, siis maatriksit võib geomeetrias kujutada, kui massiivi, mis sisaldab endas vektoreid.
 
 Nagu teada on meie maailm kolmemõõtmeline ja seega on mõistlik arvutis kujutada objekte kolmemõõtmelisena, millel on x, y, z kooordinaadid. Tegelikult aga jääb kolmest mõõtmest väheks. Nimelt kui meil on vaja objekti pöörata või tema mõõtkava suurendada/vähendada, piisab meile 3x3 maatriksist, kuid transleerimist ei saa 3x3 maatriksi korrutamisel sooritada. Seetõttu tuleb meil maatriksid ja vektorid viia homogeensesse ruumi (_homogeneous space_), kus on neli mõõdet.
 
@@ -12,7 +12,13 @@ Alguses kindlasti tundub, et antud ruum on väga keeruline, kuid lähemalt vaada
 
 **Joonis 4** Maatriksi ja vektori korrutamine 
 
-OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud Cartesian'i koordinaatsüsteemi, mida kasutatakse ka graafikaprogrammeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 4). Maatriksi korrutamine mingi vektoriga viib selle antud vektori koordinaatsüsteemi.
+OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud Cartesian'i koordinaatsüsteemi, mida kasutatakse ka graafikaprogrammeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 4). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad antud maatriksi koordinaatsüsteemi (vaata joonist 5). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid).
+
+> Vektor on normaliseeritud, kui tema pikkus on 1. Normaliseerimiseks jagame kõik vektori komponendid läbi tema pikkusega. Pikkuse saame teada tuntud Pythagorase teoreemi abil.
+
+![Maatriksi transformatsioonid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixtransformation.png)
+
+**Joonis 5** Maatriksi abil transformeerimine
 
 > WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektiruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektiruumis).
 
@@ -21,4 +27,3 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud Cartesia
 ## Lisamaterjal
 * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
-
