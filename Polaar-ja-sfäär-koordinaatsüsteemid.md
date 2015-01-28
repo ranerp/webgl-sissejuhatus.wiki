@@ -7,13 +7,27 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 * Vaata polaartelje osutamise suunas, ise asudes lähtepunktis.
 * Pööra ennast defineeritud nurga võrra.
 * Liigu edasi raadiuse võrra.
-* EUREKA! Oledki kohal.
+* EUREKA! Oled kohal.
 
 ![Polaar koordinaatsüsteem](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/polar2d.png) 
 
 **Joonis 6** Polaar koordinaatsüsteem
 
-Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma).
+Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, mille lahendab atan2 meetod).
 
 ## Sfääriline koordinaatsüsteem
+Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Antud süsteemis on kaks telge: horisontaalne polaartelg, mis osutab Cartesian'i koordinaatsüsteemis positiivse x-telje suunas ja vertikaal polaartelg, mis osutab positiivse y-telje suunas.
 
+Punkti määramiseks antud ruumis tuleb läbida järgmised sammud:
+* Seisa lähtepunktis ja vaata suunas, kuhu näitab horisontaalne polaartelg. Vertikaaltelg osutab jalgadest peani.
+* Siruta käsi välja samas suunas, kuhu näitab vertikaaltelg ehk otse ülesse.
+* Liigu vastupäeva horisontaalnurga võrra.
+* Liiguta kätt alla vertikaalnurga võrra.
+* Liigu raadiuse võrra käega osutatud suunas.
+* EUREKA! Oled kohal.
+
+Niiviisi on defineeritud matemaatikas polaarkoordinaatidega punkti määramine. Horisontaalnurk tähistab asimuuti ja vertikaalnurk seniiti (vertikaalnurk tähistab langust).
+
+![Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
+
+**Joonis 7** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)  
