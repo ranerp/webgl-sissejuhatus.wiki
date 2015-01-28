@@ -28,6 +28,10 @@ Punkti määramiseks antud ruumis tuleb läbida järgmised sammud:
 
 Niiviisi on defineeritud matemaatikas polaarkoordinaatidega punkti määramine. Horisontaalnurk tähistab asimuuti ja vertikaalnurk seniiti (vertikaalnurk tähistab langust).
 
+Samuti on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse, sest ka antud süsteemis esineb _alias_. 
+
 ![Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
 
-**Joonis 7** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)  
+**Joonis 7** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)
+
+  
