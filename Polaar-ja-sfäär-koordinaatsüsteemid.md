@@ -13,7 +13,7 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 
 **Joonis 6** Polaar koordinaatsüsteem
 
-Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodid (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma).
+Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma).
 
 ## Sfääriline koordinaatsüsteem
 
