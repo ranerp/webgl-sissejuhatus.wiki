@@ -31,13 +31,13 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud Cartesia
 
 > WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektiruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektiruumis).
 
-Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lineaarkombinatsioonis, mille abil iga vektori koordinaat projekteerida vastavale teljele.
+Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lineaarkombinatsioonis, mille abil iga vektori koordinaat projekteerida vastavale teljele. Kõik projekteeritud koordinaadid kokku moodustavad uue vektori, mis paikneb transformeerimiseks kasutatatud maatriksi koordinaatsüsteemis.
 
 ## Lisamaterjal
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
 * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
-* 3D Math Primer for Graphics and Game Development (2nd Edition) - Chapter 4 - Chapter 6.
+* 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
 
 ## Märkused
 * Teekides, mis sooritavad tehteid maatriksiga salvestavad arve järjest. Seega baaskvektorid võib massiivis vaadelda kui ridadena nt x = (m[0], m[1], m[2], m[3]). Siiski arvutamine toimub samamoodi nagu sai seletatud siin materjalis.
