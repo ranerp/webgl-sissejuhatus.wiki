@@ -18,23 +18,25 @@ Reaalses maailmas põrkab valgus valgusallikast mitme objekti pealt enne, kui ta
 Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Materjali atribuutideks on eelpool mainitud neli komponenti ja lisaks ka näiteks läige (mida läikivam on materjal, seda suurem on peegelduv punkt). 
 
 ## Valguse arvutamine
-Kui me ei kasuta globaalset illuminatsiooni (_global illuminatsion_), siis me ei võta värvi arvutamisel arvesse mitteotsest valgust, mida meie ka oma mudelis teeme. Esiteks on meil vaja teada valguse ja materjali värvuseid. Arvutamisel on meil vaja teada ka:
+Antud mudelis ei võta me arvesse mitteotsest valgust ja arvestame vaid kiirtega, mis peegelduvad objektilt meie silma. Esiteks on meil vaja teada valguse ja materjali värvuseid. Vaja on teada ka:
 * valgusallika kiirgamissuunda
 * punkti koordinaate
 * punkti tasapinna normaalvektorit
 * vaataja koordinaate
 
-Valem on järgmine:
+Arvutuseks kasutatav valem on järgmine:
 
-**lõppvalgus** = küllastunud + hajus + emiteeriv + peegelduv
+**h = v + l/|v + l|**
 
-**küllastunud** = küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>
+**lõppvalgus = küllastunud + hajus + emiteeriv + peegelduv**
 
-**hajus** = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>
+**küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>)max(n·l, 0)**
 
-**emiteeriv** = emiteeriv<sub>materjal</sub>
+**hajus** = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
 
-**peegelduv** = peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>
+**emiteeriv = emiteeriv<sub>materjal</sub>**
+
+**peegelduv = (peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>)max(n·h, 0)<sup>m<sub>läige</sub></sup>**
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/phongmodel.png)
 
