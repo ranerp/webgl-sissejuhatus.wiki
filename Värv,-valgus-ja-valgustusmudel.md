@@ -52,7 +52,9 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 * **r**: Vektorite kolmnurga reeglist teame, teame, et kahe vektori liitmisel tekib vektor, mille alguspunkt asub esimese vektori algspunktis ja lõpp-punkt teise vektori lõpp-punktis. Arvutame **-l + 2(n·l)n => 2(n·l)n - l** 
 
 ## Hajus- ja peegelduskomponentide arvutamine
-Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid. 
+Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid.
+
+Meil on teada fakt, et tasapind, kuhu kiired langevad ristnurga all, saab rohkem valgust, kui tasapind, kuhu kiired langevad kaldnurga all (vaata joonist 9). 
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
