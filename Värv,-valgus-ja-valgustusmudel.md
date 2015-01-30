@@ -38,7 +38,19 @@ Arvutuseks kasutatav valem on järgmine:
 
 **peegelduv = (peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>)max(n·h, 0)<sup>m<sub>läige</sub></sup>**
 
-![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/phongmodel.png)
+### Kuidas arvutada kiire peegeldus?
+Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja arvutada objektilt peegeldunud kiir (vaata joonist 8). Varjundajates on võimalik kasutada *reflect* meetodit, kuid antud arvutuskäik on vaja endale selgeks teha, sest näitab mitmeid printsiipe, kuidas tehted vektoritega käivad ja miks on meil üldse normaalvektoreid vaja.
+
+![Valguse peegeldus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightreflection.png)
+
+**Joonis 8** Valguse peegeldumine
+
+**Arvutuskäik**: 
+* **(n·l)n**: Teades suunavektorit punktist valgusallikani on meil võimalik see projekteerida punkti normaalvektorile. Vektorite skalaarkorrutise **(n·l)** abil on meil võimalik leida vektori **l** projekteeritud pikkus kõikidele vektoritele, mis on paralleelsed vektoriga n. Korrutades antud pikkuse normaalvektoriga **n** saame me normaalvektorile projekteeritud vektori **(n·l)n**.
+* **-l**: Kuna täiuslikult peegeldunud vektori projekteeritud pikkus normaalvektoriga risti olevale tasapinnale on vastassuunaline vektorile **l**, leiame **-l** vahetades vektori **l** märgid.
+* **2(n·l)n - l**:
+
+![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
 ## Lisamaterjal
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter05.html
