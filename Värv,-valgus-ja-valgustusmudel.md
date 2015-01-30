@@ -1,20 +1,40 @@
 Mis on valgus? Tavaliselt kutsuvad inimesed valguseks elektromagneetilist radiatsiooni kindlal lainepikkusel, mida inimene suudab tajuda. Olenevalt materjalist võib mingi osa lainest antud materjalis neelduda. Seetõttu olenevalt, mis lainepikkust valgusallikas kiirgab ja materjal neelab, peegeldub inimsilma tagasi kindel lainepikkus, mida me tajume ja defineerime kui värvust.
 
-Värvusi ei ole mõistlik arvutigraafikas defineerida lainepikkustega, vaid parem on kasutada RGB-mudelit. Antud mudelit kasutavad monitorid, telekad, videokaamerad jne. Mudelis on defineeritud neli komponenti: R (punane), G (roheline), B (sinine), A (läbipaistmatus), mida saab varjundajates defineerida järgmiselt:
+Värvusi ei ole mõistlik arvutigraafikas defineerida lainepikkustega, vaid parem on kasutada RGB-mudelit. Antud mudelit kasutavad monitorid, telekad, videokaamerad jne. Mudelis on defineeritud kolm komponenti: R (punane), G (roheline), B (sinine), mida saab varjundajates defineerida järgmiselt:
 
 `vec4(1.0, 1.0, 1.0, 1.0)`
+
+> Neljas komponent defineerib läbipaistmatust.
 
 > Kui tavaliselt inimesed on harjunud, et värvid on vahemikus 0-255, siis varjundajates on see normaliseeritud ehk vahemikus 0-1.
 
 ## Valgustusmudel
-Reaalselt valgus põrkab ruumis ringi ja materjali värvusele lisandub veel teistelt objektidelt põrkav valgus. Kui me arvestaks renderdamisel igat valguskiirt ja tema teekonda, muutuksid kalkulatsioonid väga keerukaks, mida tänapäeval ei ole praktiline teha. Aastal 1975 tutvustas Bui Tuong Phong valgustusmudelit, mis on kiire, piisavalt reaalne ja lihtne. Mudelis on neli komponenti: emiteeriv (_emmissive_), peegelduv (_specular_), hajus (_diffuse_) ja küllastunud (_ambient_).
-* **Emiteeriv** - Radiatsiooni kogus, mida objekt kiirgab tasapinnast defineeritud suunas.
-* **Peegelduv** - Valgus, mis tuleb otse valgusallikast ja peegeldub tasapinnast nagu täiesti sile peegel.
+Reaalses maailmas põrkab valgus valgusallikast mitme objekti pealt enne, kui ta jõuab meie silma. Kui me arvestaks renderdamisel igat valguskiirt ja tema teekonda, muutuksid kalkulatsioonid väga keerukaks, mida tänapäeval ei ole praktiline teha. Aastal 1975 tutvustas Bui Tuong Phong valgustusmudelit, mis on kiire, piisavalt reaalne ja lihtne. Mudelis on neli komponenti: emiteeriv (_emmissive_), peegelduv (_specular_), hajus (_diffuse_) ja küllastunud (_ambient_).
+* **Emiteeriv** - Radiatsiooni kogus, mida objekt kiirgab tasapinnast defineeritud suunas. Ei sõltu valguskiire langemise suunast.
+* **Peegelduv** - Valgus, mis tuleb otse valgusallikast ja peegeldub tasapinnast nagu täiesti sile peegel vaataja silma. Annab objektile läikiva välimuse.
 * **Hajus** - Valgus, mis tuleb allikast mingi nurga all ja hajutub ühtlaselt üle pinna.
-* **Küllastunud** - Valgus, mis täidab tervet ruumi. Antud komponent on spetsiaalselt sellepärast, et imiteerida mitteotsest valgust, mis ruumis ringi põrkab.
+* **Küllastunud** - Valgus, mis täidab tervet ruumi. Antud komponent imiteerib mitteotsest valgust, mis ruumis mitmeid kordi põrkub.
+
+Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Materjali atribuutideks on eelpool mainitud neli komponenti ja lisaks ka näiteks läige (mida läikivam on materjal, seda suurem on peegelduv punkt). 
 
 ## Valguse arvutamine
-Kui me ei kasuta globaalset illuminatsiooni (_global illuminatsion_), siis me ei võta arvesse mitteotsest valgust. Arvutamisel on meil vaja teada valgusallika kiirgamissuunda, punkti koordinaate, punkti tasapinna normaalvektorit ja vaataja koordinaate. 
+Kui me ei kasuta globaalset illuminatsiooni (_global illuminatsion_), siis me ei võta värvi arvutamisel arvesse mitteotsest valgust, mida meie ka oma mudelis teeme. Esiteks on meil vaja teada valguse ja materjali värvuseid. Arvutamisel on meil vaja teada ka:
+* valgusallika kiirgamissuunda
+* punkti koordinaate
+* punkti tasapinna normaalvektorit
+* vaataja koordinaate
+
+Valem on järgmine:
+
+**lõppvalgus** = küllastunud + hajus + emiteeriv + peegelduv
+
+**küllastunud** = küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>
+
+**hajus** = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>
+
+**emiteeriv** = emiteeriv<sub>materjal</sub>
+
+**peegelduv** = peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/phongmodel.png)
 
