@@ -15,6 +15,10 @@ Reaalses maailmas põrkab valgus valgusallikast mitme objekti pealt enne, kui ta
 * **Hajus** - Valgus, mis tuleb allikast mingi nurga all ja hajutub ühtlaselt üle pinna.
 * **Küllastunud** - Valgus, mis täidab tervet ruumi. Antud komponent imiteerib mitteotsest valgust, mis ruumis mitmeid kordi põrkub.
 
+![Valguse komponendid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightingcomp.png)
+
+**Joonis 8** Valguse komponendid. Allikas: 3D Math Primer for Graphics and Game Development.
+
 Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Materjali atribuutideks on eelpool mainitud neli komponenti ja lisaks ka näiteks läige (mida läikivam on materjal, seda suurem on peegelduv punkt). 
 
 ## Valguse arvutamine
@@ -24,15 +28,13 @@ Antud mudelis ei võta me arvesse mitteotsest valgust ja arvestame vaid kiirtega
 * punkti tasapinna normaalvektorit
 * vaataja koordinaate
 
-Arvutuseks kasutatav valem on järgmine:
+Arvutuseks kasutatav valem on järgmine: **lõppvalgus = küllastunud + hajus + emiteeriv + peegelduv**
 
-**h = v + l/|v + l|**
-
-**lõppvalgus = küllastunud + hajus + emiteeriv + peegelduv**
+**h = v + l/|v + l|** ehk vektor v ja l vahel. 
 
 **küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>)max(n·l, 0)**
 
-**hajus** = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
+**hajus = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
 
 **emiteeriv = emiteeriv<sub>materjal</sub>**
 
@@ -43,7 +45,7 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 
 ![Valguse peegeldus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightreflection.png)
 
-**Joonis 8** Valguse peegeldumine
+**Joonis 9** Valguse peegeldumine
 
 **Arvutuskäik**: 
 * **(n·l)n**: Teades suunavektorit punktist valgusallikani on meil võimalik see projekteerida punkti normaalvektorile. Vektorite skalaarkorrutise **(n·l)** abil on meil võimalik leida vektori **l** projekteeritud pikkus kõikidele vektoritele, mis on paralleelsed vektoriga n. Korrutades antud pikkuse normaalvektoriga **n** saame me normaalvektorile projekteeritud vektori **(n·l)n**.
@@ -54,9 +56,11 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 ## Hajus- ja peegelduskomponentide arvutamine
 Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid.
 
-Meil on teada fakt, et tasapind, kuhu kiired langevad ristnurga all, saab rohkem valgust, kui tasapind, kuhu kiired langevad kaldnurga all (vaata joonist 9). 
+Meil on teada fakt, et tasapind, kuhu kiired langevad ristnurga all, saab rohkem valgust, kui tasapind, kuhu kiired langevad kaldnurga all (vaata joonist 10). 
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
+
+**Joonis 10** Peegeldus 
 
 ## Lisamaterjal
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter05.html
