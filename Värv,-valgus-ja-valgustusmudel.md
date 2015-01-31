@@ -30,15 +30,13 @@ Antud mudelis ei võta me arvesse mitteotsest valgust ja arvestame vaid kiirtega
 
 Arvutuseks kasutatav valem on järgmine: **lõppvalgus = küllastunud + hajus + emiteeriv + peegelduv**
 
-**h = v + l/|v + l|** ehk vektor v ja l vahel. 
-
 **küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>)max(n·l, 0)**
 
 **hajus = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
 
 **emiteeriv = emiteeriv<sub>materjal</sub>**
 
-**peegelduv = (peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>)max(n·h, 0)<sup>m<sub>läige</sub></sup>**
+**peegelduv = (peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>)max(v·r, 0)<sup>m<sub>läige</sub></sup>**
 
 ### Kuidas arvutada kiire peegeldus?
 Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja arvutada objektilt peegeldunud kiir (vaata joonist 8). Varjundajates on võimalik kasutada *reflect* meetodit, kuid antud arvutuskäik on vaja endale selgeks teha, sest näitab mitmeid printsiipe, kuidas tehted vektoritega käivad ja miks on meil üldse normaalvektoreid vaja.
@@ -51,12 +49,17 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 * **(n·l)n**: Teades suunavektorit punktist valgusallikani on meil võimalik see projekteerida punkti normaalvektorile. Vektorite skalaarkorrutise **(n·l)** abil on meil võimalik leida vektori **l** projekteeritud pikkus kõikidele vektoritele, mis on paralleelsed vektoriga n. Korrutades antud pikkuse normaalvektoriga **n** saame me normaalvektorile projekteeritud vektori **(n·l)n**.
 * **-l**: Kuna täiuslikult peegeldunud vektori projekteeritud pikkus normaalvektoriga risti olevale tasapinnale on vastassuunaline vektorile **l**, leiame **-l** vahetades vektori **l** märgid.
 * **2(n·l)**: Kui projekteerida **-l** normaalvektorile on näha, et liikusime mööda normaalvektorit **-2(n·l)** pikkust alla, kuid meil oleks vaja liikuda vastasuunas, milleks arvutame 2(n·l)n.
-* **r**: Vektorite kolmnurga reeglist teame, teame, et kahe vektori liitmisel tekib vektor, mille alguspunkt asub esimese vektori algspunktis ja lõpp-punkt teise vektori lõpp-punktis. Arvutame **-l + 2(n·l)n => 2(n·l)n - l** 
+* **r**: Vektorite kolmnurga reeglist teame, et kahe vektori liitmisel tekib vektor, mille alguspunkt asub esimese vektori algspunktis ja lõpp-punkt teise vektori lõpp-punktis. Arvutame **-l + 2(n·l)n => 2(n·l)n - l** 
 
-## Hajus- ja peegelduskomponentide arvutamine
-Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid.
+## Hajus- ja peegeldusfaktorite arvutamine
+Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid, mis näitavad, kui suur panus on antud komponentidel koguvalgusele.
 
-Meil on teada fakt, et tasapind, kuhu kiired langevad ristnurga all, saab rohkem valgust, kui tasapind, kuhu kiired langevad kaldnurga all (vaata joonist 10). 
+Meil on teada fakt, et tasapind, mida kiired tabavad ristnurga all, saab rohkem valgust, kui tasapind, mida kiired tabavad kaldnurga all (vaata joonist 10).
+
+Vektorite skalaarkorrutisega saame ühe vektori projekteeritud pikkuse teisele vektorile. Kui tegu on ühikvektoritega (mis vastab tavaliselt tõele), siis skalaarkorrutis on vahemikus **-1 < (a·n) < 1**. Suhtelise nurga saab määrata lihtsalt:
+* **(a·n) = 0 ehk ϴ = 90º**: vektorid on risti.
+* **(a·n) < 1 ehk 90º < ϴ ≤ 180º**: vektorid osutavad laias laastus vastassuunas.
+* **(a·n) > 0 ehk 0º ≤ ϴ < 90º**: vektorid osutavad laias laastus samassuunas.  
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
