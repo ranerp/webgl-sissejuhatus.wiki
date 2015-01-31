@@ -61,7 +61,11 @@ Vektorite skalaarkorrutisega saame ühe vektori projekteeritud pikkuse teisele v
 * **(a·n) < 1 ehk 90º < ϴ ≤ 180º**: vektorid osutavad laias laastus vastassuunas.
 * **(a·n) > 0 ehk 0º ≤ ϴ < 90º**: vektorid osutavad laias laastus samassuunas.  
 
-Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda 
+Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda läikivam on see punkt.
+
+Läikivuse arvutamiseks arvutame nurga vektorite **r** ja **v** vahel (vaata joonist 10). Antud tulemuse saame astendada ka materjali läikega või läike eksponendiga, mille abil on võimalik läikeomadusi hästi kontrollida.
+
+Nagu eelpool mainitud sõltub hajusfaktor normaalvektorist ja vektorist, mis osutab valgusallika suunas.
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
