@@ -54,18 +54,16 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 ## Hajus- ja peegeldusfaktorite arvutamine
 Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid, mis näitavad, kui suur panus on antud komponentidel koguvalgusele.
 
-Meil on teada fakt, et tasapind, mida kiired tabavad ristnurga all, saab rohkem valgust, kui tasapind, mida kiired tabavad kaldnurga all (vaata joonist 10).
+Meil on teada fakt, et tasapind, mida kiired tabavad ristnurga all, saab rohkem valgust, kui tasapind, mida kiired tabavad kaldnurga all (vaata joonist 10). Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda läikivam on see punkt.
 
 Vektorite skalaarkorrutisega saame ühe vektori projekteeritud pikkuse teisele vektorile. Kui tegu on ühikvektoritega (mis vastab tavaliselt tõele), siis skalaarkorrutis on vahemikus **-1 < (a·n) < 1**. Suhtelise nurga saab määrata lihtsalt:
 * **(a·n) = 0 ehk ϴ = 90º**: vektorid on risti.
 * **(a·n) < 1 ehk 90º < ϴ ≤ 180º**: vektorid osutavad laias laastus vastassuunas.
 * **(a·n) > 0 ehk 0º ≤ ϴ < 90º**: vektorid osutavad laias laastus samassuunas.  
 
-Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda läikivam on see punkt.
+Läikivuse arvutamiseks arvutame nurga vektorite **v** ja **r** vahel (vaata joonist 10). Antud tulemuse saame astendada ka materjali läikega või läike eksponendiga, mille abil on võimalik läikeomadusi hästi kontrollida. Seega peegelduskomponenti saame kontrollida korrutades selle läikefaktoriga: **max(v·r, 0)<sup>m<sub>läige</sub></sup>**.
 
-Läikivuse arvutamiseks arvutame nurga vektorite **r** ja **v** vahel (vaata joonist 10). Antud tulemuse saame astendada ka materjali läikega või läike eksponendiga, mille abil on võimalik läikeomadusi hästi kontrollida.
-
-Nagu eelpool mainitud sõltub hajusfaktor normaalvektorist ja vektorist, mis osutab valgusallika suunas.
+Hajuvuskomponendi kontrollimiseks on meil hajuvusfaktor. Mida väiksem on nurk **n** ja **l** vahel, seda "eredam" on objekt. Hajuvusfaktor on lihtne: **max(n·l, 0)**  
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
