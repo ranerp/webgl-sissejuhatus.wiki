@@ -1,4 +1,4 @@
-Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi, mille alternatiiviks oleks polaar või sfäär koordinaatsüsteemid. Antud süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
+Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi, mille alternatiiviks oleks polaar või sfääriline koordinaatsüsteem. Antud süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
 
 ## Polaar koordinaatsüsteem
 Polaar koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. Antud süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Antud telg osutab tavaliselt paremale (vt joonist 6), kuid olenevalt vajadusele võib antud telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
