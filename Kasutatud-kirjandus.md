@@ -10,6 +10,8 @@ Khronos Group. _Vertex Shader_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas
 
 Khronos Group. _Vertex Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Specification
 
+Mozilla Developer Network. _HTMLCanvasElement.getContext()_. Kasutamise kuupäev 1. veebruar 2015.a., allikas https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement.getContext
+
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
 
 Dunn, F., Parberry, I. (2011). _3D Math Primer for Graphics and Game Development (2nd Edition)_. Boca Raton: CRC Press
