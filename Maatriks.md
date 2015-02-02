@@ -80,9 +80,9 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 6):
 
 1. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
 
-[Vastused](../Ülesannete-vastused#maatriks)
-
 1. Loe lisamaterjali!
+
+[Vastused](../Ülesannete-vastused#maatriks)
 
 ## Märkused
 * Teekides, mis sooritavad tehteid maatriksiga salvestavad arve järjest. Seega baaskvektorid võib massiivis vaadelda kui ridadena nt x = (m[0], m[1], m[2], m[3]). Siiski arvutamine toimub samamoodi nagu sai seletatud siin materjalis.
