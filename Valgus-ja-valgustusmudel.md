@@ -76,7 +76,7 @@ Hajuvuskomponendi kontrollimiseks on meil hajuvusfaktor. Mida väiksem on nurk *
 ## Ülesanded
 1. Kui reflekteeritud vektori ja vaataja suunalise vektori vaheline nurk on täisnurk, siis mis on läikefaktor?
 1. Punkti normaalvektori ja valgusallika suunalise vektori vaheline nurk on nürinurk, siis mis on hajuvusfaktor? 
-1. Ruumis on kaks valgusallikat, mis simuleerivad päikest ja mille kiired langevad erineva nurga alt. Meil on teada punkti normaalvektor n ja valgusallikate l<sub>1</sub> ja l<sub>2</sub> suunavektorid punktist. Kumma valgusallika läikefaktor on suurem?
+1. Ruumis on kaks valgusallikat, mis simuleerivad päikest ja mille kiired langevad erinevast suunast. Meil on teada punkti normaalvektor n ja valgusallikate l<sub>1</sub> ja l<sub>2</sub> suunavektorid punktist. Kumma valgusallika läikefaktor on suurem?
   * n = (0.0, 1.0, 0.0)
   * l<sub>1</sub> = (0.707, -0.707, 0.0)
   * l<sub>1</sub> = (-0.707, -0.707, 0.0)
