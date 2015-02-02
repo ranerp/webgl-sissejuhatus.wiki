@@ -9,7 +9,8 @@
     * [Tipuandmed](Tipuandmed)
     * [WebGL meetodid](WebGL-meetodid)
   * **Matemaatika**
-    * [Maatriks](Maatriks)
+    * [Vektorid](Vektorid)
+    * [Maatriksid](Maatriksid)
     * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
     * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
 * [Ülesannete vastused](Ülesannete-vastused)
