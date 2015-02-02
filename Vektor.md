@@ -71,9 +71,8 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
   [(3)*(-6) - (4)*(5)
    (4)*(1)  - (2)*(-6)
    (2)*(5)  - (3)*(1)] =
-  = [-38
-      16
-       7]
+  
+  = [-38  16  7]
   ```
 
 ![Vektorite skalaar- ja ristkorrutis](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vectordotcross.png)
