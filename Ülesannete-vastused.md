@@ -26,3 +26,6 @@
 1. (7.071, 38.659°, 64.895°)
 
 # Valgus ja valgustusmudel
+1. Läikefaktor on 0.
+1. Hajuvusfaktor on 0, sellepärast et kiired ei lange tasapinnal asuva punkti pinnale.
+1. Mõlema läikefaktor on sama. Kiired on 180° pööratud, kuid normaalvektori suhtes langevad nad sama nurga all.
