@@ -48,7 +48,8 @@ Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lin
  0  0  0  0]
 ```
 Mida on võimalik antud maatriksiga teha?
-1. Rakendades objektile maatriksit:
+
+2. Rakendades objektile maatriksit:
 ```
 [2  0  0  0
  0  1  0  0
@@ -56,5 +57,8 @@ Mida on võimalik antud maatriksiga teha?
  0  0  0  0]
 ```
 Mis juhtub objektiga?
+
+3. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
+
 ## Märkused
 * Teekides, mis sooritavad tehteid maatriksiga salvestavad arve järjest. Seega baaskvektorid võib massiivis vaadelda kui ridadena nt x = (m[0], m[1], m[2], m[3]). Siiski arvutamine toimub samamoodi nagu sai seletatud siin materjalis.
