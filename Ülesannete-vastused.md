@@ -4,9 +4,9 @@
 2. Antud maatriksi abil on võimalik objekti mõõtkava suurendada. Maatriks suurendab objekti kaks korda mööda x- ja y-telge. 
 
 3. Kombineeritud maatriks on järgmine:
-```
-[2  0  0  10
- 0  1  0  5
- 0  0  2  0
- 0  0  0  0]
-```
+  ```
+   2  0  0  10
+   0  1  0  5
+   0  0  2  0
+   0  0  0  0
+  ```
