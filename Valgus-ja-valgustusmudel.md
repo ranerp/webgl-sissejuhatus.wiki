@@ -71,3 +71,4 @@ Hajuvuskomponendi kontrollimiseks on meil hajuvusfaktor. Mida väiksem on nurk *
 
 ## Lisamaterjal
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter05.html
+* 3D Math Primer for Graphics and Game Development (2nd Edition) Chapter 10.6 - 10.7.
