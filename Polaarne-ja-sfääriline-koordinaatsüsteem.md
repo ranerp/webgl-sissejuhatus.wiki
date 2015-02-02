@@ -69,4 +69,4 @@ z = dcos(p) = rcos(h)cos(p)
 1. Sfäärilises koordinaatsüsteemis on antud kolmik **(5.0, 45°, 90°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
 1. Ristkoordinaatide süsteemis on antud koordinaadid **(5.0, 4.0, 3.0)**. Arvuta vastavad koordinaadid sfäärilises koordinaatsüsteemis.
 
-[Vastused](../Ülesannete-vastused#polaarne-ja-sf%C3%A4%C3%A4riline-koordinaats%C3%BCsteem)  
+[Vastused](Ülesannete-vastused#polaarne-ja-sf%C3%A4%C3%A4riline-koordinaats%C3%BCsteem)  
