@@ -1,4 +1,4 @@
-Mis on valgus? Tavaliselt kutsuvad inimesed valguseks elektromagneetilist radiatsiooni kindlal lainepikkusel, mida inimene suudab tajuda. Olenevalt materjalist võib mingi osa lainest antud materjalis neelduda. Seetõttu olenevalt, mis lainepikkust valgusallikas kiirgab ja materjal neelab, peegeldub inimsilma tagasi kindel lainepikkus, mida me tajume ja defineerime kui värvust.
+Mis on valgus? Valgust defineeritakse kui elektromagneetilist radiatsiooni kindlal lainepikkusel, mida inimene suudab tajuda. Olenevalt materjalist võib mingi osa lainest antud materjalis neelduda. Seetõttu olenevalt, mis lainepikkust valgusallikas kiirgab ja materjal neelab, peegeldub inimsilma tagasi kindel lainepikkus, mida me tajume ja defineerime kui värvust.
 
 Värvusi ei ole mõistlik arvutigraafikas defineerida lainepikkustega, vaid parem on kasutada RGB-mudelit. Antud mudelit kasutavad monitorid, telekad, videokaamerad jne. Mudelis on defineeritud kolm komponenti: R (punane), G (roheline), B (sinine), mida saab varjundajates defineerida järgmiselt:
 
