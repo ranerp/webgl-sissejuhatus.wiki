@@ -19,4 +19,6 @@
   * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
   * 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
 
-# Polaarne ja sfääriline koordinaatsüsteemid
+# Polaarne ja sfääriline koordinaatsüsteem
+1. x = 1.0 ja y = 1.732
+1. (5, 90°)
