@@ -1,9 +1,9 @@
 # Maatriks
 1. Antud maatriksi abil on võimalik objekt liigutada/transleerida uutele koordinaatidele. Maatriks liigutab objekti 10 ühiku võrra mööda positiivset x-telge ja 5 ühiku võrra mööda positiivset y-telge.
 
-2. Antud maatriksi abil on võimalik objekti mõõtkava suurendada. Maatriks suurendab objekti kaks korda mööda x- ja y-telge. 
+1. Antud maatriksi abil on võimalik objekti mõõtkava suurendada. Maatriks suurendab objekti kaks korda mööda x- ja y-telge. 
 
-3. Kombineeritud maatriks on järgmine:
+1. Kombineeritud maatriks on järgmine:
   ```
    2  0  0  10
    0  1  0  5
@@ -11,7 +11,9 @@
    0  0  0  0
   ```
 
-4. Liigu järgnevates suundades:
+1. Kui vastasid jah, siis palun loe materjal uuesti üle. Loe ka lisamaterjali!
+
+1. Liigu järgnevates suundades:
   * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
   * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
   * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
