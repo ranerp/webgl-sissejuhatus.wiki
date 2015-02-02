@@ -39,5 +39,22 @@ Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lin
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
 * 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
 
+## Ülesanded
+1. On antud maatriks:
+```
+[1  0  0  10
+ 0  1  0  5
+ 0  0  1  0
+ 0  0  0  0]
+```
+Mida on võimalik antud maatriksiga teha?
+1. Rakendades objektile maatriksit:
+```
+[2  0  0  0
+ 0  1  0  0
+ 0  0  2  0
+ 0  0  0  0]
+```
+Mis juhtub objektiga?
 ## Märkused
 * Teekides, mis sooritavad tehteid maatriksiga salvestavad arve järjest. Seega baaskvektorid võib massiivis vaadelda kui ridadena nt x = (m[0], m[1], m[2], m[3]). Siiski arvutamine toimub samamoodi nagu sai seletatud siin materjalis.
