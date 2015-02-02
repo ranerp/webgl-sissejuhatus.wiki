@@ -78,3 +78,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 ![Vektorite skalaar- ja ristkorrutis](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vectordotcross.png)
 
 **Joonis 5** Vektorite skalaar ja ristkorrutis
+
+## Lisamaterjal
+* http://chortle.ccsu.edu/VectorLessons/vectorIndex.html
+* http://www.mathsisfun.com/algebra/vectors.html
