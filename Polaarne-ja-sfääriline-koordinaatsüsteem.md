@@ -1,7 +1,7 @@
-Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi, mille alternatiiviks oleks polaar või sfääriline koordinaatsüsteem. Antud süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
+Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi, mille alternatiiviks oleks polaarne või sfääriline koordinaatsüsteem. Antud süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
 
-## Polaar koordinaatsüsteem
-Polaar koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. Antud süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Antud telg osutab tavaliselt paremale (vt joonist 6), kuid olenevalt vajadusele võib antud telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
+## Polaarne koordinaatsüsteem
+Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. Antud süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Antud telg osutab tavaliselt paremale (vt joonist 6), kuid olenevalt vajadusele võib antud telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
 
 Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmiselt:
 * Vaata polaartelje osutamise suunas, ise asudes lähtepunktis.
@@ -9,9 +9,9 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 * Liigu edasi raadiuse võrra.
 * EUREKA! Oled kohal.
 
-![Polaar koordinaatsüsteem](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/polar2d.png) 
+![Polaarne koordinaatsüsteem](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/polar2d.png) 
 
-**Joonis 6** Polaar koordinaatsüsteem
+**Joonis 6** Polaarne koordinaatsüsteem
 
 Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, mille lahendab atan2 meetod).
 
@@ -26,19 +26,19 @@ Punkti määramiseks antud ruumis tuleb läbida järgmised sammud:
 * Liigu raadiuse võrra käega osutatud suunas.
 * EUREKA! Oled kohal.
 
-Sarnaselt polaar koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse, sest ka antud süsteemis esineb _alias_. Tuleb kasutada ka **atan2** meetodit.
+Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse, sest ka antud süsteemis esineb _alias_. Tuleb kasutada ka **atan2** meetodit.
 
 ![Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
 
 **Joonis 7** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)
 
-### Cartesian'i koordinaatsüsteemi teisendamine
+### Ristkoordinaadistikku teisendamine
 
 Jooniselt 7.1 näeme, kuidas matemaatikas tavaliselt polaarkoordinaate tähistatakse ja neile vastavad Cartesian'i süsteemi koordinaadid leitakse.
 
 Jooniselt 7.2 näeme, kuidas 3d graafikas tavaliselt polaarnurki defineeritakse. Vertikaalnurk tähistab tõusunurka ja horisontaalnurk, mis tähistab nurgamuutust näoga osutatud suunast.
 
-Leiame Cartesian'i koordinaadid joonise 7.1 järgi:
+Leiame ristkoordinaadid joonise 7.1 järgi:
 
 ```
 d = rsin(φ)
@@ -48,7 +48,7 @@ y = dsin(θ) = rsin(φ)sin(θ)
 z = rcos(φ) 
 ``` 
 
-Leiame Cartesian'i koordinaadid joonise 7.2 järgi:
+Leiame ristkoordinaadid joonise 7.2 järgi:
 
 ```
 d = rcos(h)
