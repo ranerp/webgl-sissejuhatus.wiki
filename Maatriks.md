@@ -33,6 +33,26 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoor
 
 Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lineaarkombinatsioonis, mille abil iga vektori koordinaat projekteerida vastavale teljele. Kõik projekteeritud koordinaadid kokku moodustavad uue vektori, mis paikneb transformeerimiseks kasutatatud maatriksi koordinaatsüsteemis.
 
+## Arvutusnäide
+Arvutamiseks kasutame maatriksit, mille koordinaatsüsteemi teljed on järgmised:
+* x = (1; 0; 0; 0)
+* y = (0; 1; 0; 0)
+* z = (0; 0; 1; 0)
+
+Maatriksi vektorisse **w = (5; 2.5; 3; 1)** on salvestatud ka translatsiooni osa, mis vektorit transleerib. Antud maatriks liigutab vektorit x-teljel 5 ühikut, y-teljel 2,5 ühikut, z-teljel 3,0 ühikut.
+
+Vektor, mida tahame projekteerida ja transleerida on **v = (2; 3; 4; 1)**. Kuna viimane **w** komponent on 1.0 on tegu punktiga ruumis, mistõttu saab teda ka transleerida.
+
+Arvutuskäik mõttes võib olla järgmine (vaata joonist 6):
+
+1. Kirjutan vektori transponeeritud kujul _[2.0  3.0  4.0  1.0]_ maatriksi ülesse.
+1. Maatriksi iga reaga ja antud vektoriga teostan skalaarkorrutise.
+1. Iga skalaarkorrutisest saadud skalaar on uue vektori üks komponent.  
+
+![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixcalc.png)
+
+**Joonis 6** Maatriksi ja vektori korrutamine
+
 ## Lisamaterjal
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
 * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
@@ -41,24 +61,28 @@ Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lin
 
 ## Ülesanded
 1. On antud maatriks:
-```
-[1  0  0  10
- 0  1  0  5
- 0  0  1  0
- 0  0  0  0]
-```
-Mida on võimalik antud maatriksiga teha?
+  ```
+   1  0  0  10
+   0  1  0  5
+   0  0  1  0
+   0  0  0  0
+  ```
+  Mida on võimalik antud maatriksiga teha?
 
-2. Rakendades objektile maatriksit:
-```
-[2  0  0  0
- 0  1  0  0
- 0  0  2  0
- 0  0  0  0]
-```
-Mis juhtub objektiga?
+1. Rakendades objektile maatriksit:
+  ```
+   2  0  0  0
+   0  1  0  0
+   0  0  2  0
+   0  0  0  0
+  ```
+  Mis juhtub objektiga?
 
-3. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
+1. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
+
+[Vastused](../Ülesannete-vastused#maatriks)
+
+1. Loe lisamaterjali!
 
 ## Märkused
 * Teekides, mis sooritavad tehteid maatriksiga salvestavad arve järjest. Seega baaskvektorid võib massiivis vaadelda kui ridadena nt x = (m[0], m[1], m[2], m[3]). Siiski arvutamine toimub samamoodi nagu sai seletatud siin materjalis.
