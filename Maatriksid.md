@@ -27,7 +27,7 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoor
 
 ![Maatriksi transformatsioonid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixtransformation.png)
 
-**Joonis 6** Maatriksi abil transformeerimine
+**Joonis 7** Maatriksi abil transformeerimine
 
 > WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektiruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektiruumis).
 
@@ -43,7 +43,7 @@ Maatriksi vektorisse **w = (5; 2.5; 3; 1)** on salvestatud ka translatsiooni osa
 
 Vektor, mida tahame projekteerida ja transleerida on **v = (2; 3; 4; 1)**. Kuna viimane **w** komponent on 1.0 on tegu punktiga ruumis, mistõttu saab teda ka transleerida.
 
-Arvutuskäik mõttes võib olla järgmine (vaata joonist 6):
+Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
 
 1. Kirjutan vektori transponeeritud kujul _[2.0  3.0  4.0  1.0]_ maatriksi ülesse.
 1. Maatriksi iga reaga ja antud vektoriga teostan skalaarkorrutise.
@@ -51,7 +51,7 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 6):
 
 ![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixcalc.png)
 
-**Joonis 7** Maatriksi ja vektori korrutamine
+**Joonis 8** Maatriksi ja vektori korrutamine
 
 ## Lisamaterjal
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
