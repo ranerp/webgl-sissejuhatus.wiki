@@ -81,4 +81,4 @@ Hajuvuskomponendi kontrollimiseks on meil hajuvusfaktor. Mida väiksem on nurk *
   * l<sub>1</sub> = (0.707, -0.707, 0.0)
   * l<sub>1</sub> = (-0.707, -0.707, 0.0)
 
-[Vastused](../Ülesannete-vastused#valgus-ja-valgustusmudel)
+[Vastused](Ülesannete-vastused#valgus-ja-valgustusmudel)
