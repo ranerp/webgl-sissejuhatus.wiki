@@ -12,7 +12,7 @@
   ```
 
 4. Sa peaksid asuma hetkel nendel lehtedel:
-* http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
-* http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
-* http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
-* 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
+  * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
+  * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
+  * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
+  * 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
