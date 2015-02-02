@@ -57,3 +57,16 @@ x = dsin(p) = rcos(h)sin(p)
 y = sin(p)
 z = dcos(p) = rcos(h)cos(p)
 ```
+
+## Lisamaterjal
+* https://www.khanacademy.org/math/precalculus/parametric_equations/polar_coor/v/polar-coordinates-1
+* http://www.mathsisfun.com/polar-cartesian-coordinates.html
+* http://mathinsight.org/spherical_coordinates
+
+## Ülesanded
+1. Polaarses koordinaatsüsteemis on antud paar **(2.0, 60°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
+1. Ristkoordinaatide süsteemis on antud koordinaadid **(0, 5.0)**. Arvuta vastavad koordinaadid polaarses koordinaatsüsteemis.
+1. Sfäärilises koordinaatsüsteemis on antud kolmik **(5.0, 45°, 90°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
+1. Ristkoordinaatide süsteemis on antud koordinaadid **(5.0, 4.0, 3.0)**. Arvuta vastavad koordinaadid sfäärilises koordinaatsüsteemis.
+
+[Vastused](../Ülesannete-vastused#polaarne-ja-sf%C3%A4%C3%A4riline-koordinaats%C3%BCsteem)  
