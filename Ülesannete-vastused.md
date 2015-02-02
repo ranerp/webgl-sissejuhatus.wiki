@@ -20,5 +20,7 @@
   * 3D Math Primer for Graphics and Game Development (2nd Edition)  Chapter 4 - Chapter 6.
 
 # Polaarne ja sfääriline koordinaatsüsteem
-1. x = 1.0 ja y = 1.732
+1. x = 1.0; y = 1.732
 1. (5, 90°)
+1. x = 3.535; y = 3.535; z = 0
+1. (7.071, 38.659°, 64.895°)
