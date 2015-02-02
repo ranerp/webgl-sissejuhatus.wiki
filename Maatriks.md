@@ -80,12 +80,12 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 6):
 
 1. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
 
-1. Kas maatriksis olevad vektorid on koordinaatsüsteemi baasvektorid?
+1. Kas maatriksis olevad vektorid on normaliseeritud kujul?
   ```
-  2  0  0  0
-  0  1  0  0
-  0  0  2  0
-  0  0  0  0
+  1.1  0    0    0
+  0    1.5  0    0
+  0    0    3.0  0
+  0    0    0    0
   ```
 
 1. Loe lisamaterjali!
