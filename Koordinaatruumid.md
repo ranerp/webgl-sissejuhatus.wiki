@@ -40,7 +40,7 @@ Kaameraruum on vaade maailmale läbi kaamerasilma. Tipud paiknevad koordinaatide
 > Maailmaruumist kaameraruumi saame kaameramaatriksiga.
 
 ### Pügamisruum
-Pügamisruumi defineerib joonisel 1 näidatud tüvipüramiid või ortograafilise projektsiooni korral risttahukas. Kõik tipud, mis ei asu antud püramiidis pügatakse ja nad ei jõua pikslivarjundajasse.
+Pügamisruumi defineerib joonisel 1 näidatud tüvipüramiid või ortograafilise projektsiooni korral risttahukas. Kõik tipud, mis ei asu antud püramiidis pügatakse ja nad ei jõua pikslivarjundajasse. Lagipunkti varjundaja väljastab tippe pügamisruumis. 
 
 Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paikenvates tippudes on **w** koordinaadis vajalik info, et antud tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tippud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
 
