@@ -6,11 +6,11 @@ _OpenGL ES (OpenGL for Embedded Systems)_ – Alamhulk OpenGL API’st. Leiab ka
 
 _WebGL (Web Graphics Library)_ – Baseerub OpenGL ES API’l. Jooksutatakse HTML5 Canvas elemendis. On toetatud kõikides suuremates veebilehitsejates (Internet Explorer alates versioonist 11).
 
-_Graafika pipeline_ – Renderdamisprotsessi erinevad etapid graafikaprotsessoris. Tavalised etapid on näiteks: värvi ja valguse kalkuleerimine GLSL/HLSL programmide abil, perspektiivi projekteerimine, akna pügamine (aknast väljas olevate objektide või nende osade eemaldamine) ja renderdamine.
+_Graafika järjekord_ – Renderdamisprotsessi erinevad etapid graafikaprotsessoris. Tavalised etapid on näiteks: värvi ja valguse kalkuleerimine GLSL/HLSL programmide abil, perspektiivi projekteerimine, akna pügamine (aknast väljas olevate objektide või nende osade eemaldamine) ja renderdamine.
 
-_GLSL (OpenGL Shading Language)_ – Baseerub ANSI C keelel. Keelt on laiendatud vektor ja maatriks tüüpidega ning kohendatud paralleelselt jooksmiseks. GLSL’i kasutatakse graafika pipeline’i varjundprogrammides.
+_GLSL (OpenGL Shading Language)_ – Baseerub ANSI C keelel. Keelt on laiendatud vektor ja maatriks tüüpidega ning kohendatud paralleelselt jooksmiseks. GLSL’i kasutatakse graafika järjekorras varjundprogrammides.
 
-_Varjundaja (Shader)_ – Programm, mis jookseb graafika pipeline’i kindlal etapil. OpenGL’il baseeruvates API’des kirjutatakse programm GLSL keeles, Direct3D puhul HLSL keeles.
+_Varjundaja (Shader)_ – Programm, mis jookseb graafika järjekorras kindlal etapil. OpenGL’il baseeruvates API’des kirjutatakse programm GLSL keeles, Direct3D puhul HLSL keeles.
 
 _Lagivarjundaja (Vertex Shader)_ – Käsitleb tippude töötlemist. Tavaliselt toimub antud etapis tippude transformeerimine objektruumist projektsiooniruumi e. kolmemõõtmeline tipp projekteeritakse kahemõõtmelisse ruumi (olenevalt tehnikast, mida kasutatakse, ei pruugi see muidugi alati nii olla). Lagivarjundajas toimub ka muude atribuutide eelsätestamine järgmiste etappide jaoks. 
 
