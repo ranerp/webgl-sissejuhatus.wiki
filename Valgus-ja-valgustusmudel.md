@@ -17,7 +17,7 @@ Reaalses peegeldub valgus mitme objekti pealt, enne kui ta jõuab inimese silma.
 
 ![Valguse komponendid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightingcomp.png)
 
-**Joonis 11** Valguse komponendid. Allikas: 3D Math Primer for Graphics and Game Development.
+**Joonis 1** Valguse komponendid. Allikas: 3D Math Primer for Graphics and Game Development.
 
 Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Materjali atribuutideks on eelpool mainitud neli komponenti ja lisaks ka näiteks läige (mida läikivam on materjal, seda suurem on peegelduv punkt). 
 
@@ -39,11 +39,11 @@ Arvutuseks kasutatav valem on järgmine: **lõppvalgus = küllastunud + hajus + 
 **peegelduv = (peegelduv<sub>valgusallikas</sub> + peegelduv<sub>materjal</sub>)max(v·r, 0)<sup>m<sub>läige</sub></sup>**
 
 ### Kuidas arvutada kiire peegeldus?
-Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja arvutada objektilt peegeldunud kiir (vaata joonist 12). Varjundajates on võimalik kasutada *reflect* meetodit, kuid antud arvutuskäik on vaja endale selgeks teha, sest näitab mitmeid printsiipe, kuidas tehted vektoritega käivad ja miks on meil üldse normaalvektoreid vaja.
+Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja arvutada objektilt peegeldunud kiir (vaata joonist 2). Varjundajates on võimalik kasutada *reflect* meetodit, kuid antud arvutuskäik on vaja endale selgeks teha, sest näitab mitmeid printsiipe, kuidas tehted vektoritega käivad ja miks on meil üldse normaalvektoreid vaja.
 
 ![Valguse peegeldus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightreflection.png)
 
-**Joonis 12** Valguse peegeldumine
+**Joonis 2** Valguse peegeldumine
 
 **Arvutuskäik**: 
 * **(n·l)n**: Teades suunavektorit punktist valgusallikani on meil võimalik see projekteerida punkti normaalvektorile. Vektorite skalaarkorrutise **(n·l)** abil on meil võimalik leida vektori **l** projekteeritud pikkus kõikidele vektoritele, mis on paralleelsed vektoriga n. Korrutades antud pikkuse normaalvektoriga **n** saame me normaalvektorile projekteeritud vektori **(n·l)n**.
@@ -54,20 +54,20 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 ## Hajus- ja peegeldusfaktorite arvutamine
 Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid, mis näitavad, kui suur panus on antud komponentidel koguvalgusele.
 
-Meil on teada fakt, et tasapind, mida kiired tabavad ristnurga all, saab rohkem valgust, kui tasapind, mida kiired tabavad kaldnurga all (vaata joonist 13). Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda läikivam on see punkt.
+Meil on teada fakt, et tasapind, mida kiired tabavad ristnurga all, saab rohkem valgust, kui tasapind, mida kiired tabavad kaldnurga all (vaata joonist 3). Kui me reaalselt vaatame, kuidas valgus peegeldub mingilt läikivalt materjalilt, siis näeme, et mida väiksem on nurk peegeldunud vektori ja meie silma suunatud vektori vahel, seda läikivam on see punkt.
 
 Vektorite skalaarkorrutisega saame ühe vektori projekteeritud pikkuse teisele vektorile. Kui tegu on ühikvektoritega (mis vastab tavaliselt tõele), siis skalaarkorrutis on vahemikus **-1 < (a·n) < 1**. Suhtelise nurga saab määrata lihtsalt:
 * **(a·n) = 0 ehk ϴ = 90º**: vektorid on risti.
 * **(a·n) < 1 ehk 90º < ϴ ≤ 180º**: vektorid osutavad laias laastus vastassuunas.
 * **(a·n) > 0 ehk 0º ≤ ϴ < 90º**: vektorid osutavad laias laastus samassuunas.  
 
-Läikivuse arvutamiseks arvutame nurga vektorite **v** ja **r** vahel (vaata joonist 13). Antud tulemuse saame astendada ka materjali läikega või läike eksponendiga, mille abil on võimalik läikeomadusi hästi kontrollida. Seega peegelduskomponenti saame kontrollida korrutades selle läikefaktoriga: **max(v·r, 0)<sup>m<sub>läige</sub></sup>**.
+Läikivuse arvutamiseks arvutame nurga vektorite **v** ja **r** vahel (vaata joonist 3). Antud tulemuse saame astendada ka materjali läikega või läike eksponendiga, mille abil on võimalik läikeomadusi hästi kontrollida. Seega peegelduskomponenti saame kontrollida korrutades selle läikefaktoriga: **max(v·r, 0)<sup>m<sub>läige</sub></sup>**.
 
 Hajuvuskomponendi kontrollimiseks on meil hajuvusfaktor. Mida väiksem on nurk **n** ja **l** vahel, seda "eredam" on objekt. Hajuvusfaktor on lihtne: **max(n·l, 0)**  
 
 ![Peegeldumine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/reflection.png)
 
-**Joonis 13** Peegeldus 
+**Joonis 3** Peegeldus 
 
 ## Lisamaterjal
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter05.html
