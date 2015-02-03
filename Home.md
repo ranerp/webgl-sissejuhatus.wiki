@@ -3,6 +3,12 @@
 * [Mõisted](Mõisted)
 * [WebGL tutvustus](WebGL-tutvustus)
 * **Teooria**
+   * **Matemaatika**
+    * [Vektorid](Vektorid)
+    * [Maatriksid](Maatriksid)
+    * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
+    * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
+    * [Koordinaatruumid](Koordinaatruumid)
   * **WebGL**
     * [Renderdamise järjekord](Renderdamise-järjekord)
     * [Varjundajad](Varjundajad)
@@ -32,11 +38,5 @@
       * [texParameter*()](texParameter)
       * [uniform*()](uniform)  
       * [useProgram()](useProgram)
-  * **Matemaatika**
-    * [Vektorid](Vektorid)
-    * [Maatriksid](Maatriksid)
-    * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
-    * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
-    * [Koordinaatruumid](Koordinaatruumid)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
