@@ -1,0 +1,1 @@
+Funktsiooni abil saab määrata, mis värvid kirjutatakse kaadripuhvrisse
