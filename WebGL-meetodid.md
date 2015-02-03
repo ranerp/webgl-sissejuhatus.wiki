@@ -1,20 +1,15 @@
 Antud peatükis seletame lahti erinevad WebGL meetodid, mida hakkame praktilises osas kasutama.
 
-## **getContext()** - WebGL konteksti loomine
-```
-gl = canvas.getContext("webgl") || canvas.getContext("webgl-experimental"); 
-```
+## **activeTexture()** - Määrab, mis tekstuur aktiveerida
 
-HTML5's on võimalik **canvas.getContext(contextType, contextAttributes)** meetodi abil võimalik luua objekt, mille abil antud elementi joonistada. Kasutades parameetriks **"webgl"** või **webgl-experimental** luuakse **WebGLRenderingContext**. Antud kontekstile on võimalik ligipääseda ainult veebilehitsejaga, milles on implementeeritud **WebGL versioon 1 (OpenGL ES 2.0)**.
+## **attachShader()**
 
-Andes **getContext** meetodisse parameetriks _"webgl2"_ on võimalik luua ka versioon 2. kontekst, kuid hetkel on see toetatud vaid Mozilla Firefox's.
+## **bindBuffer** - Seob antud puhvri WebGL kontekstiga
 
-## **viewport()** - WebGL konteksti resolutsiooni muutmine
-```
-viewport(int x, int y, long width, long height)
-``` 
+## ****
 
-Antud meetodi abil spetsifitseeritakse vaateakna suuruse. Antud meetod tuleb välja kutsuda enne mõnda joonistamiskutsumust (_drawArrays_, _drawElements_). Joonistuspuhvri/kaadripuhvri suurus oleneb vaateakna suurusest.
+## **bindTexture()** - Seob antud tekstuuri WebGL kontekstiga
+
 
 ## **clearColor()** - Puhvri puhastusvärvus
 ```
@@ -35,6 +30,11 @@ Antud meetod kutsutakse välja tavaliselt pärast meetodit **clearColor()**. Mee
 * _DEPTH_BUFFER_BIT_ - puhastab sügavuspuhvrist.
 * _COLOR_BUFFER_BIT_ - puhastab värvipuhvri.
 
+
+## **colorMask()** - Saab määrata, mis värvid kirjutatakse kaadripuhvrisse
+
+## **enableVertexAttribArray()**
+
 ## **enable()** - Funktsionaalsuse sisselülitamine 
 ```
 gl.enable(gl.DEPTH_TEST)
@@ -50,3 +50,23 @@ Kuna WebGL'i võib vaadelda kui lõplikku automaati on antud meetodi abil võima
 ```
 gl.disable(gl.DEPTH_TEST)
 ```
+
+## **getContext()** - WebGL konteksti loomine
+```
+gl = canvas.getContext("webgl") || canvas.getContext("webgl-experimental"); 
+```
+
+HTML5's on võimalik **canvas.getContext(contextType, contextAttributes)** meetodi abil võimalik luua objekt, mille abil antud elementi joonistada. Kasutades parameetriks **"webgl"** või **webgl-experimental** luuakse **WebGLRenderingContext**. Antud kontekstile on võimalik ligipääseda ainult veebilehitsejaga, milles on implementeeritud **WebGL versioon 1 (OpenGL ES 2.0)**.
+
+Andes **getContext** meetodisse parameetriks _"webgl2"_ on võimalik luua ka versioon 2. kontekst, kuid hetkel on see toetatud vaid Mozilla Firefox's.
+
+## **viewport()** - WebGL konteksti resolutsiooni muutmine
+```
+viewport(int x, int y, long width, long height)
+``` 
+
+Antud meetodi abil spetsifitseeritakse vaateakna suuruse. Antud meetod tuleb välja kutsuda enne mõnda joonistamiskutsumust (_drawArrays_, _drawElements_). Joonistuspuhvri/kaadripuhvri suurus oleneb vaateakna suurusest.
+
+## **texParameter*()**
+
+## **uniform*()**
