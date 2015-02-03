@@ -12,7 +12,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 ![2D vektorid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vector.png)
 
-**Joonis 3** 2D vektorid
+**Joonis 1** 2D vektorid
 
 ## Tehted vektoritega
 * **Korrutamine skalaariga**
@@ -48,11 +48,11 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 ![Tehted vektoritega](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vectorcalc.png)
 
-**Joonis 4** Tehted vektoritega
+**Joonis 2** Tehted vektoritega
 
 * Vektorite skalaarkorrutis
 
-  Skalaarkorrutise abil on võimalik üks vektor projekteerida teisele vektorile (vt joonist 5). Ühikvektorite skalaarkorrutamisel on võimalik leida ka nurk nende vahel. Antud teemast räägime pikemalt [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel) peatükis.
+  Skalaarkorrutise abil on võimalik üks vektor projekteerida teisele vektorile (vt joonist 3). Ühikvektorite skalaarkorrutamisel on võimalik leida ka nurk nende vahel. Antud teemast räägime pikemalt [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel) peatükis.
   ```
   A = (2, 1)
   B = (3, 1)
@@ -61,7 +61,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 * Vektorite ristkorrutis
 
-  Vektorite ristkorrutise abil on võimalik leida vektor, mis on mõlema vektoriga risti (vt joonist 5).
+  Vektorite ristkorrutise abil on võimalik leida vektor, mis on mõlema vektoriga risti (vt joonist 3).
   ```
   x1     x2     y1z2 - z1y2
   y1  x  y2  =  z1x2 - x1z2
@@ -77,7 +77,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 ![Vektorite skalaar- ja ristkorrutis](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vectordotcross.png)
 
-**Joonis 5** Vektorite skalaar ja ristkorrutis
+**Joonis 3** Vektorite skalaar ja ristkorrutis
 
 ## Lisamaterjal
 * http://chortle.ccsu.edu/VectorLessons/vectorIndex.html
