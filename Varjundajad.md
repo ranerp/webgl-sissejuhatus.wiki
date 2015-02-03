@@ -24,7 +24,7 @@ void main() {
 ```
 
 ## Pikslivarjundaja
-Pikslivarjundaja e fragmendivarjundaja tegeleb rasteriseerimisest saadud fragmendi töötlemisega (vt joonist 2). Pikslivarjundajasse saadetakse tipuvarjundajast saadud interpoleeritud väärtused (vt joonist 2).
+Pikslivarjundaja e fragmendivarjundaja tegeleb rasteriseerimisest saadud fragmendi töötlemisega (vt joonist 1). Pikslivarjundajasse saadetakse tipuvarjundajast saadud interpoleeritud väärtused (vt joonist 1).
 
 > Üks tipp on punane (1.0, 0.0, 0.0) ja teine tipp on roheline (0.0, 1.0, 0.0). Kui fragment asub täpselt antud kahe tipu vahel, siis interpoleeritud värvus on kollane (0.5, 0.5, 0.0).
 
@@ -34,7 +34,7 @@ Pikslivarjundajast väljastatakse hulk värve, sügavusväärtus ja ka teisi par
 
 ![Interpoleerimine ja fragmendid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/fragmentshader.png)
 
-**Joonis 2** Interpoleerimine ja fragmendid
+**Joonis 1** Interpoleerimine ja fragmendid
 
 ```
 precision mediump float;
