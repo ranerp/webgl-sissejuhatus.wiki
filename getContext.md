@@ -1,3 +1,5 @@
+Antud meetodi abil luuakse WebGL kontekst.
+
 ```
 gl = canvas.getContext("webgl") || canvas.getContext("webgl-experimental"); 
 ```
