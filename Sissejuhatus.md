@@ -6,7 +6,9 @@ Me kasutame WebGL'i, et kuvada 3D maailma 2D tasandile. WebGL ei ole ka fikseeri
 
 Kui lugeja eesmärgiks on tulevikus WebGL'ga ja graafikaprogrammeerimisega tõsisemalt tegelema hakata on soovitatav iga antud materjalis käsitletud teema sügavalt läbi uurida. Autori enda kogemustest võib öelda, et ilma seda tegemata, tekib suuri raskusi uute algoritmide/tehnikate implementeerimisega ja probleemide esinemisel _debugimisega_.
 
-Ennekõike on antud materjali omandamiseks vaja suurt huvi ja sihikindlust. Kindlasti lihtsustab materjali omandamist kogemus lineaaralgebraga ja optikaga, kuid teadmiste puudumine ei tähenda, et nüüd tuleks ennast matemaatika ja füüsika kursustele registreerida (ei ole halb mõte). Asjad saab selgeks teha ka materjali omandamise käigus ja kui tundub, et asjad on jäänud selgusetuks, tuleks kindlasti uurida lisamaterjale.
+Ennekõike on antud materjali omandamiseks vaja suurt huvi ja sihikindlust. Kindlasti lihtsustab materjali omandamist kogemus lineaaralgebraga ja optikaga, kuid teadmiste puudumine ei tähenda, et nüüd tuleks ennast matemaatika ja füüsika kursustele registreerida (ei ole halb mõte). Asjad saab selgeks teha ka materjali omandamise käigus ja kui tundub, et asjad on jäänud selgusetuks, tuleks niikaua lugeda, kui asi selgeks saab.
+
+
 
       
  
