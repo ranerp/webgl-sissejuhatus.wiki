@@ -1,4 +1,4 @@
-WebGL pipeline's on kaks varjundajat, mida on võimalik programmeerida: lagivarjundaja ja pikslivarjundaja. Varjundajad on programmid, mis jooksevad otse graafikaprotsessoris. Programmide jooksutamiseks on vaja mõlemat tüüpi varjundajad kompileerida, siduda Programm Objekt'iga ja seejärel antud objekt aktiveerida.
+WebGL pipeline's on kaks varjundajat, mida on võimalik programmeerida: tipuvarjundaja ja pikslivarjundaja. Varjundajad on programmid, mis jooksevad otse graafikaprotsessoris. Programmide jooksutamiseks on vaja mõlemat tüüpi varjundajad kompileerida, siduda Programm Objekt'iga ja seejärel antud objekt aktiveerida.
 
 > Uuri, mis etappidel varjundajad käivitatakse [Renderdamise järjekord](Renderdamise-järjekord) peatükist.
 
@@ -8,11 +8,11 @@ Varjundajaid kirjutatakse _OpenGL Shading Language_ (GLSL) abil, mis baseerub AN
 
 > Kindlasti uurida ja kasutada WebGL juhendkaarti. Huvi korral võib põhjalikumalt uurida ka GLSL spetsifikatsiooni.
 
-## Lagivarjundaja
+## Tipuvarjundaja
 
-Lagivarjundaja tegeleb iga tipu (punkt/koordinaat) töötlemisega, mis saadakse tipupuhvrist. Tipupuhvrist töödeldakse tippe, millele elementide massiiv viitab. Lagivarjundaja saab sisendist ühe tipu ja väljastab tipu ka väljundisse. Lagivarjundajasse on võimalik saata ka muid andmeid, mis on seotud antud tipuga, mida on siis võimalik kasutada antud programmis tipu töötlemiseks või edasi saatmiseks pikslivarjundajasse.
+Tipuvarjundaja tegeleb iga tipu (punkt/koordinaat) töötlemisega, mis saadakse tipupuhvrist. Tipupuhvrist töödeldakse tippe, millele elementide massiiv viitab. Tipuvarjundaja saab sisendist ühe tipu ja väljastab tipu ka väljundisse. Tipuvarjundajasse on võimalik saata ka muid andmeid, mis on seotud antud tipuga, mida on siis võimalik kasutada antud programmis tipu töötlemiseks või edasi saatmiseks pikslivarjundajasse.
 
-> Lagivarjundaja on tavaliselt muutumatu sisendi suhtes. See tähendab, et samad sisendväärtused väljastavad alati samad väljundväärtused. 
+> Tipuvarjundaja on tavaliselt muutumatu sisendi suhtes. See tähendab, et samad sisendväärtused väljastavad alati samad väljundväärtused. 
 
 ```
 precision highp float;
@@ -24,7 +24,7 @@ void main() {
 ```
 
 ## Pikslivarjundaja
-Pikslivarjundaja e fragmendivarjundaja tegeleb rasteriseerimisest saadud fragmendi töötlemisega (vt joonist 2). Pikslivarjundajasse saadetakse lagivarjundajast saadud interpoleeritud väärtused (vt joonist 2).
+Pikslivarjundaja e fragmendivarjundaja tegeleb rasteriseerimisest saadud fragmendi töötlemisega (vt joonist 2). Pikslivarjundajasse saadetakse tipuvarjundajast saadud interpoleeritud väärtused (vt joonist 2).
 
 > Üks tipp on punane (1.0, 0.0, 0.0) ja teine tipp on roheline (0.0, 1.0, 0.0). Kui fragment asub täpselt antud kahe tipu vahel, siis interpoleeritud värvus on kollane (0.5, 0.5, 0.0).
 
