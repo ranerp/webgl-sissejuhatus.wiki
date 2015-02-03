@@ -27,7 +27,7 @@
       * [getUniformLocation()](getUniformLocation)
       * [linkProgram()](linkProgram)
       * [vertexAttribPointer()](vertexAttribPointer)
-      * [viewport](viewport)
+      * [viewport()](viewport)
       * [texImage2D()](texImage2D)
       * [texParameter*()](texParameter)
       * [uniform*()](uniform)  
