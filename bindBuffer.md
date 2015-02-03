@@ -1,0 +1,1 @@
+Seob defineeritud puhvri WebGL kontekstiga
