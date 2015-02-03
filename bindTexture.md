@@ -1,0 +1,1 @@
+Seob defineeritud tekstuuri WebGL kontekstiga
