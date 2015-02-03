@@ -1,4 +1,4 @@
-WebGL _pipeline_või renderdamise järjekord on rida samme, mis tuleb läbida, et ekraanile mingi objekt renderdada. Siin anname lihtsustatud ülevaate sammudest, mida tuleb teada, et antud materjalis kasutatavast koodist aru saada.
+WebGL _pipeline_ või renderdamise järjekord on rida samme, mis tuleb läbida, et ekraanile mingi objekt renderdada. Siin anname lihtsustatud ülevaate sammudest, mida tuleb teada, et antud materjalis kasutatavast koodist aru saada.
 
 ![**Joonis 1** Renderdamise järjekord](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/webgl-pipeline.png)
 
