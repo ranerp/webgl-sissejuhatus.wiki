@@ -4,7 +4,7 @@
 * [WebGL tutvustus](WebGL-tutvustus)
 * **Teooria**
   * **WebGL**
-    * [WebGL pipeline](WebGL-Pipeline)
+    * [Renderdamise järjekord](Renderdamise-järjekord)
     * [Varjundajad](Varjundajad)
     * [Tipuandmed](Tipuandmed)
     * [WebGL meetodid](WebGL-meetodid)
