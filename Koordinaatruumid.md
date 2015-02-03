@@ -8,7 +8,25 @@ Järgmiseks tahame viia antud toa ja seal paikneva tooli vaatesse, mida näeb me
 
 Kui me tahaks kõike seda, mida me näeme joonistada ehk projekteerida antud 3D vaade 2D ruumi on meil vaja kasutada *projektsioonmaatriksit*. 
 
-Järgmiste ruumide ja konverteerimistega tegeleb _API_ ja neid me iseseisvalt muuta ei saa. 
+Järgmiste ruumide ja konverteerimistega tegeleb _API_ ja neid me iseseisvalt muuta ei saa.
+
+### Vaade
+Vaade defineerib, mis tipud on kaamerale nähtavad. Vaade, kus arvestatakse ka perspektiivi on kujult ära lõigatud tipuga püramiid ehk tüvipüramiid (vt joonist 1).
+> Ilma perspektiivita vaade on ortograafiline vaade, mis on kujult risttahukas. Antud vaate tippude koordinaat **w** ei muutu. Perspektiivi ei arvestata ja seega objekti kaugusest ei olene objekti mõõtmed. Kasutatakse 2D maailma loomiseks.
+
+Antud vaatel on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
+* Lähem (_near_) - Kaamerale lähim tasand z-teljelt vaadatuna.
+* Kaugem (_far_) - Kaamerale kaugeim tasand z-teljelt vaadatuna.
+* Vasak (_left_) - Kaamerast vasakule jääv tasand x-teljelt vaadatuna.
+* Parem (_right_) - Kaamerast paremale jääv tasand x-teljelt vaadatuna.
+* Ülemine (_up_) - Kaamerast ülesse jääv tasand y-teljelt vaadatuna.
+* Alumine (_down_) - Kaaerast alla jääv tasand y_teljelt vaadatuna.
+
+![Vaade](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/viewfrustum.png)
+
+**Joonis 1** Prespektiivi projekteerimiseks kasutatav tüvipüramiid 
+
+Vaate mõõtmed defineeritakse lähema ja kaugema tasandi koordinaatidega z-teljel ja kaamera vertikaalne vaatenurga.  
 
 ### Objektiruum
 Objekti kohalik ruum. Valmistades CAD- või 3D modeleerimistarkvaras mõne objekti, asub ta objektiruumis.
@@ -22,9 +40,11 @@ Kaameraruum on vaade maailmale läbi kaamerasilma. Tipud paiknevad koordinaatide
 > Maailmaruumist kaameraruumi saame kaameramaatriksiga.
 
 ### Pügamisruum
-Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paikenvates tippudes on **w** koordinaadis vajalik info, et antud tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tippud viidud ülilihtsale kujule, mille abil on võimalik määrata, kas tipud paiknevad defineeritud maailmas või mitte.
+Pügamisruumi defineerib joonisel 1 näidatud tüvipüramiid või ortograafilise projektsiooni korral risttahukas. Kõik tipud, mis ei asu antud püramiidis pügatakse ja nad ei jõua pikslivarjundajasse.
 
-> Vajalik info koordinaati **w** saadakse projektsioonmaatriksi korrutamisel, kus toimub tehe **w** = **z**.
+Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paikenvates tippudes on **w** koordinaadis vajalik info, et antud tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tippud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
+
+> Vajalik info tipu koordinaati **w** saadakse projektsioonmaatriksi korrutamisel, kus toimub tehe **w** = **z**.
 
 Tipp on nähtaval, kui täidetud on järgmised tingimused:
 ```
@@ -35,15 +55,15 @@ Tipp on nähtaval, kui täidetud on järgmised tingimused:
 
 Kui kõik tipu koordinaadid rahuldavad antud tingimusi paikneb tipp ruumis ja pügamist ei toimu.
 
-> Projektsioonmaatriksiga viime Kaameraruumist pügamisruumi saame projektsioonmaatriksiga.
+> Kaameraruumist pügamisruumi saame projektsioonmaatriksiga.
 
 ### Normaliseeritud seadme koordinaadid (_NDC_)
 3D ruumist on tipud viidud 2D ruumi. _NDC_ ruumi viiakse tipud teostades nende peal homogeenne jagamine ehk x/w, y/w/ ja z/w.
 
-> Homogeenne jagamine on projekteerimine.   
+> Homogeenne jagamine on 2D ruumi projekteerimine.   
 
 ### Vaateakna ruum
-Kui pügamisruumis olevad tipud on pügatud (vaatest väljas olevad tipud on ära visatud), siis kaardistatakse tipud vaateakna ruumi koordinaatidele, mis vastab pikslile kaadripuhvris.
+Kui pügamisruumis olevad tipud on pügatud (vaatest väljas olevad tipud on ära visatud), siis kaardistatakse tipud vaateakna ruumi koordinaatidele, mis vastavad pikslile kaadripuhvris.
 
 Antud ruumi koordinaadid on ekraanil olevate pikslite koordinaadid.  
 
@@ -51,10 +71,11 @@ Antud ruumis on koordinaat (0, 0) vasak ülemine äär. Kui siiamaani on y-telje
 
 ![Tippude konverteerimine renderdamise järjekorras](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/coordinatespaces.png)
 
-**Joonis 1** Tippude konverteerimine renderdamise järjekorras
+**Joonis 2** Tippude konverteerimine renderdamise järjekorras
 
 ## Lisamaterjal
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter04.html
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html#d0e5963
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2007.html#d0e6879
+* 3D Math Primer for Graphics and Game Development Chapter 10.2 - 10.3
