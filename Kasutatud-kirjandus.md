@@ -10,6 +10,10 @@ Khronos Group. _Vertex Shader_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas
 
 Khronos Group. _Vertex Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Specification
 
+Khronos Group. _Reference:activeTexture_. Kasutamise kuupäev 4. veebruar 2015.a., allikas https://www.khronos.org/webgl/wiki/Reference:activeTexture
+
+Microsoft. _bufferData method_. Kasutamise kuupäev 4. veebruar 2015.a., allikas https://msdn.microsoft.com/en-us/library/ie/dn302373(v=vs.85).aspx
+
 Mozilla Developer Network. _HTMLCanvasElement.getContext()_. Kasutamise kuupäev 1. veebruar 2015.a., allikas https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement.getContext
 
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
