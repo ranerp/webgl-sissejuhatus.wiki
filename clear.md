@@ -12,7 +12,6 @@ Antud meetod kutsutakse välja tavaliselt pärast meetodit **clearColor()**. Mee
 * _COLOR_BUFFER_BIT_ - puhastab värvipuhvri.
 
 ## Näide
-## Näide
 ```
 
 //Määran puhastusvärvuseks musta 
