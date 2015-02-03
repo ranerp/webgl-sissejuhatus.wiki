@@ -18,7 +18,7 @@ var myVerticesData = [
 gl.bindBuffer(gl.ARRAY_BUFFER. myBuffer);
 
 //Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud massiivist
-gl.bufferData(gl.ARRAY_BUFFEr, new Float32Array(myVerticesData), gl.STATIC_DRAW);
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW);
 
 ...
 
