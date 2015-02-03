@@ -1,6 +1,6 @@
 WebGL pipeline's on kaks varjundajat, mida on võimalik programmeerida: lagivarjundaja ja pikslivarjundaja. Varjundajad on programmid, mis jooksevad otse graafikaprotsessoris. Programmide jooksutamiseks on vaja mõlemat tüüpi varjundajad kompileerida, siduda Programm Objekt'iga ja seejärel antud objekt aktiveerida.
 
-> Uuri, mis etappidel varjundajad käivitatakse [Renderdamise järjekord](../Renderdamise-järjekord) peatükist.
+> Uuri, mis etappidel varjundajad käivitatakse [Renderdamise järjekord](Renderdamise-järjekord) peatükist.
 
 Varjundajates on võimalik ligi pääseda tekstuuridele, ühtsetele muutujatele (_uniforms_), ühtsete muutujate blokkidele (_uniform blocks_). Tuleb meeles pidada, et ressursside kasutamisel on piir ja tavaliselt on kindlalt ära määratud iga tüübi maksimaalne arv.
 
