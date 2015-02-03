@@ -1,0 +1,1 @@
+Aktiveerib defineeritud tekstuuri
