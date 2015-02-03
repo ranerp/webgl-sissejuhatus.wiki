@@ -15,3 +15,6 @@ gl.activeTexture(gl.TEXTURE0);
 gl.uniform1i(u_SamplerLocation, 0);
 ```
 
+## Lisamaterjal
+* https://msdn.microsoft.com/en-us/library/ie/dn302363(v=vs.85).aspx
+* https://www.khronos.org/opengles/sdk/docs/man/xhtml/glActiveTexture.xml
