@@ -6,13 +6,13 @@ WebGL _pipeline_ või renderdamise järjekord on rida samme, mis tuleb läbida, 
 
 1. WebGL API abil laetakse tipupuhvrisse (VBO - _Vertex Buffer Object_) tipuandmeid (positsioon, normaalvektor, värv).
 1. WebGL API abil defineeritakse ühtsed muutujad, mida on võimalik kasutada kõikides varjundajates. Ühtsed muutujad jäävad kõikide sammude vältel samaks.
-1. Lagivarjundajates kasutatavad atribuudid (positsioon, normaalvektor, värv) viitavad tipupuhvris asuvatele andmetele.
-1. Lagivarjundajas teostatud arvutusi on võimalik muutlikke muutujate abil pikslivarjundajasse edasi anda.
+1. Tipuvarjundajas kasutatavad atribuudid (positsioon, normaalvektor, värv) viitavad tipupuhvris asuvatele andmetele.
+1. Tipuvarjundajas teostatud arvutusi on võimalik muutlikke muutujate abil pikslivarjundajasse edasi anda.
 1. Pikslivarjundajast väljub nt sügavus (depth) ja värvus. Väljuv väärtus kirjutatakse potentsiaalselt kaadripuhvrisse (FBO - _Frame Buffer Object_).
 
 Järjekord algab sellega, et üks või mitu tipupuhvrit täidetakse tipuatribuutidega. Tipuatribuutideks võivad olla positsioon, positsiooni või kolmnurga normaalvektor, antud tipu värvus või värvused. Tipupuhvrid, mis varustavad järjekorda andmetega nimetatakse tipumassiiviks (_vertex array_). Lisaks tipumassiivile antakse järjekorda kaasa elementide massiiv (_element array_). Antud massiiv sisaldab endas informatsiooni (indekseid) selle kohta, millised tipumassiivi tipud tuleks töö käigus ette võtta ja millised tipud moodustavad omavahel kolmnurga.
 
-Järgnevalt rakendatakse iga tipu peal lagivarjundaja programmi. Antud programmi on võimalik programmeerijal ise defineerida. Lagivarjundajast väljuvad tipud (muutuja gl_Position) ühendatakse ja nendest moodustuvad kolmnurgad või jooned (kolmnurgad moodustatakse vastavalt elementide massiivis antud järjekorrale). Antud etappi kutsutakse primitiivide montaažiks (_primitive assembly_).
+Järgnevalt rakendatakse iga tipu peal tipuvarjundaja programmi. Antud programmi on võimalik programmeerijal ise defineerida. Tipuvarjundajast väljuvad tipud (muutuja gl_Position) ühendatakse ja nendest moodustuvad kolmnurgad või jooned (kolmnurgad moodustatakse vastavalt elementide massiivis antud järjekorrale). Antud etappi kutsutakse primitiivide montaažiks (_primitive assembly_).
 
 Iga kolmnurk, mis väljub montaažist läbib pügamise (_clipping_). Pügamise käigus kontrollitakse, kas mingi osa kolmnurgast asetseb vaateaknast väljaspool või mitte. Juhul kui mingi osa kolmnurgast asetseb aknast väljaspool, jagatakse kolmnurk väiksemateks tükkideks. Täiesti väljaspool asetsev kolmnurk visatakse ära. 
 
