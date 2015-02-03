@@ -7,7 +7,17 @@
     * [Renderdamise järjekord](Renderdamise-järjekord)
     * [Varjundajad](Varjundajad)
     * [Tipuandmed](Tipuandmed)
-    * [WebGL meetodid](WebGL-meetodid)
+    * **[WebGL funktsioonid](WebGL-funktsioonid)**
+      * [activeTexture()]()
+      * [attachShader()]()
+      * [bindBuffer()]()
+      * [bindTexture()]()
+      * [clearColor()]()
+      * [clear()]()
+      * [colorMask()]()
+      * [enableVertexAttribArray()]()
+      * [enable()]()
+      * []()  
   * **Matemaatika**
     * [Vektorid](Vektorid)
     * [Maatriksid](Maatriksid)
