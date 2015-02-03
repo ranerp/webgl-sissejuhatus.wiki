@@ -14,7 +14,7 @@ Järgmiste ruumide ja konverteerimistega tegeleb _API_ ja neid me iseseisvalt mu
 Vaade defineerib, mis tipud on kaamerale nähtavad. Vaade, kus arvestatakse ka perspektiivi on kujult ära lõigatud tipuga püramiid ehk tüvipüramiid (vt joonist 1).
 > Ilma perspektiivita vaade on ortograafiline vaade, mis on kujult risttahukas. Antud vaate tippude koordinaat **w** ei muutu. Perspektiivi ei arvestata ja seega objekti kaugusest ei olene objekti mõõtmed. Kasutatakse 2D maailma loomiseks.
 
-Antud vaatel on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
+Tüvipüramiidil on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 * Lähem (_near_) - Kaamerale lähim tasand z-teljelt vaadatuna.
 * Kaugem (_far_) - Kaamerale kaugeim tasand z-teljelt vaadatuna.
 * Vasak (_left_) - Kaamerast vasakule jääv tasand x-teljelt vaadatuna.
@@ -26,7 +26,7 @@ Antud vaatel on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 
 **Joonis 1** Prespektiivi projekteerimiseks kasutatav tüvipüramiid 
 
-Vaate mõõtmed defineeritakse lähema ja kaugema tasandi koordinaatidega z-teljel ja kaamera vertikaalne vaatenurga.  
+Tüvipüramiidi tasandid defineeritakse lähema ja kaugema tasandi koordinaatidega z-teljel ja kaamera vertikaalse vaatenurgaga.  
 
 ### Objektiruum
 Objekti kohalik ruum. Valmistades CAD- või 3D modeleerimistarkvaras mõne objekti, asub ta objektiruumis.
