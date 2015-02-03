@@ -32,7 +32,7 @@ Tüvipüramiidi tasandid defineeritakse lähema ja kaugema tasandi koordinaatide
 Objekti kohalik ruum. Valmistades CAD- või 3D modeleerimistarkvaras mõne objekti, asub ta objektiruumis.
 
 ### Maailmaruum
-Ruum või stseen, kus kõik objektid paiknevad. Tipud paiknevad koordinaatidel vastavalt selle, kus nad maailmas paiknevad.
+Ruum või stseen, kus kõik objektid paiknevad. Tipu koordinaadid asuvad maailmas.
 > Objektiruumist maailmaruumi saame me mudelmaatriksiga.
 
 ### Kaameraruum
@@ -40,7 +40,7 @@ Kaameraruum on vaade maailmale läbi kaamerasilma. Tipud paiknevad koordinaatide
 > Maailmaruumist kaameraruumi saame kaameramaatriksiga.
 
 ### Pügamisruum
-Pügamisruumi konverteeritakse tipud joonisel 1 näidatud tüvipüramiidi abil (ortograafilise projektsiooni korral risttahukas). Kõik tipud, mis ei asu antud püramiidis pügatakse ja nad ei jõua pikslivarjundajasse. Lagipunkti varjundaja väljastab tippe pügamisruumis. 
+Pügamisruumi konverteeritakse tipud joonisel 1 näidatud tüvipüramiidi abil (ortograafilise projektsiooni korral risttahukas). Kõik tipud, mis ei asu antud püramiidis pügatakse ja nad ei jõua pikslivarjundajasse. Lagipunkti varjundaja väljastab tippe pügamisruumi. 
 
 Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paikenvates tippudes on **w** koordinaadis vajalik info, et antud tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tippud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
 
