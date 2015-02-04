@@ -33,4 +33,4 @@ gl.compileShader(shader);
 
 ## Lisamaterjal
 * https://msdn.microsoft.com/en-us/library/ie/dn302379(v=vs.85).aspx
-*
+* https://www.khronos.org/opengles/sdk/docs/man/xhtml/glCompileShader.xml
