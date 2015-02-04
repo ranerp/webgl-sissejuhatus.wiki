@@ -30,6 +30,7 @@
       * [drawArrays()](drawArrays)
       * [drawElements()](drawElements)
       * [getContext()](getContext)
+      * [getAttribLocation()](getAttribLocation)
       * [getUniformLocation()](getUniformLocation)
       * [linkProgram()](linkProgram)
       * [vertexAttribPointer()](vertexAttribPointer)
