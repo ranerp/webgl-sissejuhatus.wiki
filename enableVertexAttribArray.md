@@ -40,7 +40,7 @@ gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW)
 gl.vertexAttribPointer(a_VertexPositionLocation, 3, gl.FLOAT, false, 0, 0)
 
 //Aktiveerime eelpool küsitud atribuudi
-enableVertexAttribArray(a_VertexPositionLocation);
+gl.enableVertexAttribArray(a_VertexPositionLocation);
 
 //Renderdame tipud
 gl.drawArrays(gl.TRIANGLES, 0, 3)
