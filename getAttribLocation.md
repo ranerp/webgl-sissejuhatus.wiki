@@ -40,7 +40,7 @@ gl.vertexAttribPointer(a_VertexPositionLocation, 3, gl.FLOAT, false, 0, 0)
 //Aktiveerime eelpool küsitud atribuudi, et seda saaks renderdamise järjekorras kasutada
 enableVertexAttribArray(a_VertexPositionLocation);
 
-//Renderdame mingid andmed. Tipuvarjundaja muutujasse a_Position on võimalik nüüd antud andmed kätte saada.
+//Renderdame kaadrpuhvrisse. Tipuvarjundaja muutujasse a_Position on võimalik nüüd antud andmed kätte saada.
 gl.drawArrays(gl.TRIANGLES, 0, 3);
 ```
 ## Lisamaterjal
