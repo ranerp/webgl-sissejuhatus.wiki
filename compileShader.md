@@ -27,6 +27,8 @@ gl.compileShader(shader);
 
 ...
 
+//Edasi seotakse binaarsesse vormi viidud varjundaja WebGLProgram objektiga 
+
 ```
 
 ## Lisamaterjal
