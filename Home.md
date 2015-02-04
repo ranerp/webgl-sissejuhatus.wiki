@@ -3,7 +3,7 @@
 * [Mõisted](Mõisted)
 * [WebGL tutvustus](WebGL-tutvustus)
 * **Teooria**
-   * **Matemaatika**
+ * **Matemaatika**
    * [Vektorid](Vektorid)
    * [Maatriksid](Maatriksid)
    * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
