@@ -6,10 +6,10 @@ void drawElements(mode/primitive type, number of indexes in array, type, offset)
 
 ## Näide
 ```
-//Loome uue puhvri kuhu andmeid salvestada
+//Loome uue puhvri kuhu tipuandmeid salvestada
 var myVertexBuffer = gl.createBuffer()
 
-//Tippude andmed
+//Tippude andmed. Sisaldavad ainult positsiooni
 var myVerticesData = [
    -1.0, -1.0,  1.0,
     1.0, -1.0,  1.0,
@@ -17,7 +17,14 @@ var myVerticesData = [
    -1.0,  1.0,  1.0,
 ];
 
+//Seome kontekstiga puhvri, mis sisaldab tippe, mida ekraanile joonistada
+gl.bindBuffer(gl.ARRAY_BUFFER. myVertexBuffer);
 
+//Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud massiivist
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW);
+
+//Loome puhvri, kuhu tippude indekseid salvestada
+var myIndexBuffer = gl.createBuffer();
 
 //Tippude indeksid
 var myIndicesData = [
@@ -25,14 +32,15 @@ var myIndicesData = [
    0,  2,  3
 ];
 
-//Seome kontekstiga puhvri, mis sisaldab tippe, mida ekraanile joonistada
-gl.bindBuffer(gl.ARRAY_BUFFER. myBuffer);
+//Seome kontekstiga puhvri, mis sisaldab tippude indekseid
+gl.bindBuffer(gl.ARRAY_BUFFER. myIndexBuffer);
 
-//Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud massiivist
-gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW);
+//Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud indeksite massiivist
+gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(myIndicesData), gl.STATIC_DRAW);
 
 ...
 
+//Seome kontekstiga tippude puhvri ja määrame veretxAttribPointer abil 
 
 ```
 
