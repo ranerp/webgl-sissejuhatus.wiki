@@ -4,6 +4,7 @@ Number getAttribLocation(shaderProgram, name);
 ```
 
 ## Näide
+```
 //Tipuvarjundaja
 var vertexShader = "
   attribute vec3 a_Position;
@@ -41,7 +42,7 @@ enableVertexAttribArray(a_VertexPositionLocation);
 
 //Renderdame mingid andmed. Tipuvarjundaja muutujasse a_Position on võimalik nüüd antud andmed kätte saada.
 gl.drawArrays(gl.TRIANGLES, 0, 3);
-
+```
 ## Lisamaterjal
 * https://msdn.microsoft.com/en-us/library/ie/dn302408(v=vs.85).aspx
 * https://www.khronos.org/opengles/sdk/docs/man/xhtml/glGetAttribLocation.xml
