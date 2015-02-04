@@ -3,7 +3,10 @@ Antud meetodite abil on võimalik määrata ühtse muutuja väärtus WebGLProgra
 * **f või i** - kas tegu on täisarvu või ujukoma arvuga
 * **v** - kas tegu on vektoriga
 
-Maatriksite jaoks on eraldi meetodid: **uniformMatrix2fv(location, 2x2 matrix)**, **uniformMatrix3fv(location, 3x3 matrix)**, **uniformMatrix4fv(location, 4x4 matrix)**  
+Maatriksite jaoks on eraldi meetodid: 
+* **uniformMatrix2fv(location, 2x2 matrix)**
+* **uniformMatrix3fv(location, 3x3 matrix)**
+* **uniformMatrix4fv(location, 4x4 matrix)**  
 
 Mõningad meetodid on järgmised:
 * void uniform1f(location, number);
