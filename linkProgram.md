@@ -45,6 +45,8 @@ gl.attachShader(program, fragmentShader);
 gl.linkProgram(program);
 
 ...
+//Määrame renderdamiseks kasutatava programmi
+gl.useProgram(program);
 
 Kasutame renderdamiseks antud programmi
 ```
