@@ -45,7 +45,8 @@ gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(myIndicesData), gl.STATIC
 
 //Seome kontekstiga tippude puhvri ja määrame veretxAttribPointer abil tipuatribuudi
 //(positsiooni) asukoha antud massiivis
-..
+
+...
 
 //Renderdame elementide masiivi abil defineeritud tipud, mis tulevad tipupuhvrist
 gl.drawElements(gl.TRIANGLES, myIndexBuffer.numItems, gl.FLOAT, false, 0, 0);
