@@ -6,7 +6,7 @@ void bindTexture(target texture object);
 
 ## Näide
 ```
-//Loome tekstuuri, mis mingisuhust pilti hoidma hakkab
+//Loome tekstuuri, mis mingisugust pilti hoidma hakkab
 var texture = gl.createTexture();
 
 //Seome tekstuuri kontekstiga
