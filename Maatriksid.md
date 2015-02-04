@@ -54,7 +54,7 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
 **Joonis 8** Maatriksi ja vektori korrutamine
 
 ## Lisamaterjal
-* http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/index.htm
+* http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
 * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
