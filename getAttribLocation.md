@@ -38,7 +38,7 @@ var a_ValueLocation = gl.getAttribLocation(shaderProgram, "u_Position");
 gl.vertexAttribPointer(a_VertexPositionLocation, 3, gl.FLOAT, false, 0, 0)
 
 //Aktiveerime eelpool küsitud atribuudi, et seda saaks renderdamise järjekorras kasutada
-enableVertexAttribArray(a_VertexPositionLocation);
+gl.enableVertexAttribArray(a_VertexPositionLocation);
 
 //Renderdame kaadrpuhvrisse. Tipuvarjundaja muutujasse a_Position on võimalik nüüd antud andmed kätte saada.
 gl.drawArrays(gl.TRIANGLES, 0, 3);
