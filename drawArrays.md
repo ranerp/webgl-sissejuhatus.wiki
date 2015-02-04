@@ -23,7 +23,7 @@ gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW)
 
 ...
 
-//Renderdame antud tipud. Viimane parameeter 3 näitab mitu kolmnurka tahame renderdada. 
+//Renderdame antud tipud. Viimane parameeter 3 näitab mitu tippu on massiivis. 
 gl.drawArrays(gl.TRIANGLES, 0, 3)
 ```
 
