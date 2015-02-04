@@ -1,7 +1,7 @@
 Võimaldab määrata puhvri puhastusvärvus. Meetodi abil on võimalik defineerida värv, millega iga kaadri lõpus meetodiga **clear()** puhver täidetakse.
 
 ```
-gl.clearColor(0.0, 0.0, 0.0, 1.0);
+void gl.clearColor(0.0, 0.0, 0.0, 1.0);
 ```
 
 ## Näide
