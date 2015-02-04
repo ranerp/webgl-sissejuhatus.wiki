@@ -4,7 +4,7 @@
 * [WebGL tutvustus](WebGL-tutvustus)
 * **Teooria**
    * **Matemaatika**
-    * [Vektorid](Vektorid)
+   * [Vektorid](Vektorid)
     * [Maatriksid](Maatriksid)
     * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
     * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
