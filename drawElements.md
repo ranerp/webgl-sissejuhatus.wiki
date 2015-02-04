@@ -1,7 +1,7 @@
 Meetodi abil renderdatakse tipupuhvris olevad tipud kui geomeetrilised primitiivid(kolmnurgad, jooned või hoopiski kolmnurkade lehvik...).  Renderdamiseks kasutatakse tippe, mis on defineeritud elementide massiivi poolt, mis sisaldab tippude asukoha indekseid tipupuhvris.
 
 ```
-void drawElements(mode/primitive type, number of indexes in array, type, offset);
+void drawElements(mode/primitive type, number of indexes/elements in array, type, offset);
 ```
 
 ## Näide
@@ -32,6 +32,7 @@ var myIndicesData = [
    0,  2,  3
 ];
 
+//Määrame elementide(indeksite) arvu antud massiivis, mida tuleb teada allpool olevas meetodis drawElements
 myIndexBuffer.numItems = 6;
 
 //Seome kontekstiga puhvri, mis sisaldab tippude indekseid
