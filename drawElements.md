@@ -32,16 +32,22 @@ var myIndicesData = [
    0,  2,  3
 ];
 
+myIndexBuffer.numItems = 6;
+
 //Seome kontekstiga puhvri, mis sisaldab tippude indekseid
-gl.bindBuffer(gl.ARRAY_BUFFER. myIndexBuffer);
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, myIndexBuffer);
 
 //Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud indeksite massiivist
 gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(myIndicesData), gl.STATIC_DRAW);
 
 ...
 
-//Seome kontekstiga tippude puhvri ja määrame veretxAttribPointer abil 
+//Seome kontekstiga tippude puhvri ja määrame veretxAttribPointer abil tipuatribuudi
+//(positsiooni) asukoha antud massiivis
+..
 
+//Renderdame elementide masiivi abil defineeritud tipud, mis tulevad tipupuhvrist
+gl.drawElements(gl.TRIANGLES, myIndexBuffer.numItems, gl.FLOAT, false, 0, 0);
 ```
 
 ## Lisamaterjal
