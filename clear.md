@@ -1,7 +1,7 @@
 Funktsiooni väljakutsumisel puhastatakse puhver
 
 ```
-gl.clear(gl.DEPTH_BUFFER_BIT | gl.COLOR_BUFFER_BIT))
+void gl.clear(gl.DEPTH_BUFFER_BIT | gl.COLOR_BUFFER_BIT))
 ```
 
 Antud meetod kutsutakse välja tavaliselt pärast meetodit **clearColor()**. Meetodi abil on võimalik defineerida, mis puhvrid kaadripuhvrist puhastatakse.
