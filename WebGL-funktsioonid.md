@@ -1,6 +1,6 @@
-**OpenGL ES 2.0 API** meetodid - https://www.khronos.org/opengles/sdk/docs/man/xhtml/
+[**OpenGL ES 2.0 API** meetodid](https://www.khronos.org/opengles/sdk/docs/man/xhtml/)
 
-**WebGL API** meetodid - https://msdn.microsoft.com/en-us/library/ie/dn621085(v=vs.85).aspx
+[**WebGL API** meetodid](https://msdn.microsoft.com/en-us/library/ie/dn621085(v=vs.85).aspx)
 
 * [activeTexture()](activeTexture)
 * [attachShader()](attachShader)
