@@ -1,7 +1,7 @@
 Meetodi abil on võimalik funktsionaalsust sisse lülitada
 
 ```
-void gl.enable(gl.DEPTH_TEST);
+void gl.enable(capability);
 ```
 
 Kuna WebGL'i võib vaadelda kui lõplikku automaati on antud meetodi abil võimalik sisse või välja lülitada erinevat funktsionaalsust. Mõningad funktsionaalsuse on järgmised:
