@@ -14,7 +14,8 @@ var shaderProgram = gl.createProgram();
 //Määrame programmi, mida hetkel kasutada renderdamiseks
 gl.useProgram(shaderProgram);
 
-//Saame indeksi, mis näitab kus asub meie programmis kasutatavas tipuvarjundajas olev tipuatribuut nimega //a_VertexPosition. 
+//Saame indeksi, mis näitab kus asub meie programmis kasutatavas tipuvarjundajas
+//olev tipuatribuut nimega a_VertexPosition. 
 var a_VertexPositionLocation = gl.getAttribLocation(shaderProgram, "a_VertexPosition")
 
 ...
