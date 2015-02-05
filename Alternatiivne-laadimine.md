@@ -1,6 +1,10 @@
 ## Javascript'i laadimine
 Node.js'ga kasutame **browserify** moodulit, et veebilehitsejates Javascript faile laadida. Kui kasutada Apache't on Javascript failide laadimiseks kaks võimalust:
-*_<script src="<faili asukoht>"></script>__ sildiga. Kui kasutad sellist lähenemist on vaja jälgida, et fail, mida kasutatakse teises, oleks enne laetud.
+
+* Võimalik on laadida traditsiooniliselt. Kui kasutad sellist lähenemist on vaja jälgida, et fail, mida kasutatakse teises, oleks enne laetud.
+  ```
+  <script src="<faili asukoht>"></script>
+  ```
 * Kompileerida või kopeerida kõik failid ühtseks Javascript failiks. 
 
 ## Varjundajate laadimine
