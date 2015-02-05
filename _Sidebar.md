@@ -40,5 +40,7 @@
       * [texParameter*()](texParameter)
       * [uniform*()](uniform)  
       * [useProgram()](useProgram)
+* **Praktika**
+  * [Ettevalmistus/Seadistamine](Ettevalmistus)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
