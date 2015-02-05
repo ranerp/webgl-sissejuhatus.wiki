@@ -10,10 +10,11 @@ Kindlasti on enamus lugejaid kasutanud Apache serverit nagu Wamp või midagi tao
 <script src=js/<teinefail, mis kasutab esimest></script>
 ```
 
-Kasutame:
+Kasutame Node.js'i ja tema järgnevaid mooduleid:
 * **Node.js** - http://nodejs.org/
 * **Browserify** - http://browserify.org/
-* **Bower** - https://www.npmjs.com/package/bower
+* **Watchify** - https://github.com/substack/watchify
+* **Nodemon** - https://github.com/remy/nodemon
 
 ## Node.js installeerimine Windows'is
 1. Laadige alla ja installeerige Node.js.
