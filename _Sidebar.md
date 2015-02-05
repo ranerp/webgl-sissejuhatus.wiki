@@ -42,6 +42,5 @@
       * [useProgram()](useProgram)
 * **Praktika**
   * [Ettevalmistus](Ettevalmistus)
-    *[Alternatiivne laadimine](Alternatiivne laadimine)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
