@@ -41,6 +41,6 @@
       * [uniform*()](uniform)  
       * [useProgram()](useProgram)
 * **Praktika**
-  * [Ettevalmistus/Seadistamine](Ettevalmistus)
+  * [Ettevalmistus](Ettevalmistus)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
