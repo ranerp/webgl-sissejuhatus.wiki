@@ -49,7 +49,7 @@ gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(myIndicesData), gl.STATIC
 ...
 
 //Renderdame elementide masiivi abil defineeritud tipud, mis tulevad tipupuhvrist
-gl.drawElements(gl.TRIANGLES, myIndexBuffer.numItems, gl.FLOAT, false, 0, 0);
+gl.drawElements(gl.TRIANGLES, myIndexBuffer.numItems, gl.UNSIGNED_INT, 0);
 ```
 
 ## Lisamaterjal
