@@ -4,16 +4,16 @@
 * [WebGL tutvustus](WebGL-tutvustus)
 * **Teooria**
   * **Matemaatika**
-   * [Vektorid](Vektorid)
-   * [Maatriksid](Maatriksid)
-   * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
-   * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
-   * [Koordinaatruumid](Koordinaatruumid)
+    * [Vektorid](Vektorid)
+    * [Maatriksid](Maatriksid)
+    * [Polaarne ja sfääriline koordinaatsüsteem](Polaarne-ja-sfääriline-koordinaatsüsteem)
+    * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
+    * [Koordinaatruumid](Koordinaatruumid)
   * **WebGL**
-   * [Renderdamise järjekord](Renderdamise-järjekord)
-   * [Varjundajad](Varjundajad)
-   * [Tipuandmed](Tipuandmed)
-   * **WebGL funktsioonid**
+    * [Renderdamise järjekord](Renderdamise-järjekord)
+    * [Varjundajad](Varjundajad)
+    * [Tipuandmed](Tipuandmed)
+    * **WebGL funktsioonid**
       * [activeTexture()](activeTexture)
       * [attachShader()](attachShader)
       * [bindBuffer()](bindBuffer)
