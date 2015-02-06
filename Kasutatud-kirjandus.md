@@ -16,6 +16,8 @@ Microsoft. _bufferData method_. Kasutamise kuupäev 4. veebruar 2015.a., allikas
 
 Mozilla Developer Network. _HTMLCanvasElement.getContext()_. Kasutamise kuupäev 1. veebruar 2015.a., allikas https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement.getContext
 
+Mozilla Developer Network. _Getting started with WebGL_. Kasutamise kuupäev 6. veebruar 2015.a., allikas https://developer.mozilla.org/en-US/docs/Web/WebGL/Getting_started_with_WebGL
+
 Sellers, G., Wright, S. R., Haemel, N. (2013) _OpenGL SuperBible Sixth Edition_. Crawfordsville: RR Donnelley
 
 Dunn, F., Parberry, I. (2011). _3D Math Primer for Graphics and Game Development (2nd Edition)_. Boca Raton: CRC Press
