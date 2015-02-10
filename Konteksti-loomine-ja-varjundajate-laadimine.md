@@ -10,6 +10,7 @@ Kui kontekst luuakse on mõistlik koheselt seadistada meetodiga [**viewport()**]
 Varjundajaid laeme asünkroonselt (vaata failist shaderprogramloader.js). Antud materjalis kasutame laadimiseks **jQuery.ajax()** meetodit ja _callback_ funktsiooni, mis kutsutakse välja siis, kui programmis olevad varjundajad on kompileeritud ja programmiga seotud. Renderdamise järjekorras on tähtis, et enne joonistamist oleks kontekstiga seotud töötav _WebGLProgram_.
 
 Kuna laadimiseks kasutatav kood võib jääda suhteliselt segaseks seletame, mis meetodit on vaja kutsuda, et programm saaks laetud:
+
 1. Esiteks loome programmi  [**createProgram()**](createProgram) meetodi abil.
 1. Kui lähtekood on laetud on vaja luua uus varjundaja meetodi [**createShader()**](createShader) abil.
 1. Järgmiseks on vaja antud varjundajas määrata lähtekood [**shaderSource()**](shaderSource) meetodiga.
