@@ -9,4 +9,3 @@ npm run lesson00
 ```
 
 # Esimene kolmnurk
-Alustuseks on meil vaja ära teha suur töö, et 
