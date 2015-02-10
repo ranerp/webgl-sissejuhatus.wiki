@@ -9,9 +9,9 @@ npm run lesson00
 ```
 
 # Esimene kolmnurk
+Antud tunnis joonistame ekraanile lihtsa ühevärvilise kolmnurga. Alguses on vaja kirjutada päris palju koodi ja kõik tundub suht mõttetu, kuid see annab väga suure vabaduse luua meile spetsiifiline rakendus. Paljud tegevuses saab korraliku rakenduse loomise käigus abstraheerida (nt Three.js).
 
-
-Nagu igas järgmises tunnis, tuleb esiteks luua WebGL kontekst, laadida varjundajate lähtekood, luua programm ja kompileeritud varjundajad siduda antud programmiga.
+Nagu igas järgmises tunnis, tuleb esiteks luua WebGL kontekst, laadida varjundajate lähtekood, luua programm ja kompileeritud varjundajad siduda antud programmiga. Ühes rakenduses võib kasutada niipalju programme, kui just parasjagu vaja on. 
 
 Vajaliku programmi laeme meetodiga:
 ```
@@ -22,7 +22,7 @@ Antud meetodi viimane parameeter on _callback_ funktsioon, mis käivitatakse sii
 
 > Tuleks kindlasti uurida [renderdamise järjekorda](Renderdamise-järjekord).
 
-Kui tahame midagi ekraanile joonistada on meil vaja andmeid, mida üldse joonistada. Andmed on tavaliselt lihtsalt koordinaadid objektiruumis. Meil hetkel:
+Kui tahame midagi ekraanile joonistada on meil vaja andmeid, mida üldse joonistada. Andmed on tavaliselt lihtsalt koordinaadid objektiruumis. Meie defineerime kolm tippu, mis moodustavad kolmnurga. Kõik kompleksed objektid, mis 3D modelleerimise tarkvaraga luuakse, koosnevad kolnmnurkadest.
 ```
 //Tippude andmed, mis moodustavad ühe kolmnurga
 var myVerticesData = [
@@ -32,7 +32,7 @@ var myVerticesData = [
 ];
 ```
 
-Ei ole ka eriti mõistlik, et võimas GPU, peaks koguaeg andmeid CPU käest küsima, mistõttu tuleb luua puhver GPU's, kuhu kõik need andmed salvestada.
+Ei ole ka eriti mõistlik, et võimas GPU, peaks koguaeg andmeid CPU käest küsima, mistõttu tuleb luua puhver GPU's, kuhu kõik need andmed salvestada. GPU's toimub paralleelne arvutamine ja seega on võimalik tohutu kiirusega sajad tuhanded tipud läbi töödelda ja kaadripuhvrisse saata.
 
 ```
 //Loome puhvri, kuhu tipuandmed viia. Seome ka antud puhvri kontekstiga, et temale käske edasi anda
@@ -61,7 +61,7 @@ void main(void) {
 }
 ```
 
-Tal on üks tipuatribuut ja meil on vaja see määrata. Esiteks peame me teadma tema asukohta varjundajas, et antud positsioonile muutujat saata.
+Tal on üks tipuatribuut, mida kasutame selleks, et määrata koordinaat pügamisruumis. Esiteks peame me teadma tema asukohta varjundajas, et antud positsioonile muutujat saata.
 
 ```
 //Saame indeksi, mis näitab kus asub meie programmis kasutatavas tipuvarjundajas
@@ -83,7 +83,7 @@ Kuna meie atribuut ei pruugi olla kasutusel, siis on vaja see ka aktiveerida.
 GL.enableVertexAttribArray(a_Position);
 ```
 
-Lõpuks pärast suurt higi ja pisaraid oleme niikaugel, et kutsuda välja meetod, mis lõpuks kaadripuhvrisse ja meie Canvas elemendile pildi renderdaks.
+Lõpuks pärast suurt higi ja pisaraid oleme niikaugel, et kutsuda välja meetod, mis lõpuks kaadripuhvrisse ja meie Canvas elemendile pildi renderdaks. Meie tipud võetakse järjest ette ja saadetakse tipuvarjundajasse ning lõpuks kirjutatakse nad kaadripuhvrisse.
 
 ```
 //Renderdame Kolmnurgad
