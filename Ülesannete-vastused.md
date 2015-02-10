@@ -30,7 +30,7 @@
 1. Hajuvusfaktor on 0, sellepärast et kiired ei lange tasapinnal asuva punkti pinnale.
 1. Mõlema läikefaktor on sama. Kiired on 180° pööratud ja langevad erinevast suunast, kuid normaalvektori suhtes langevad nad sama nurga all.
 
-# 00-Esimene kolmnurk
+# 00 - Esimene kolmnurk
 1. Pikslivarjundaja:
   ```
   precision mediump float;
@@ -56,3 +56,6 @@
   ```
 
   Antud vastus on üks võimalikest lahendustest.
+
+# 02 - Indeksite kasutamine
+1. Andmed on kompaktsemad.
