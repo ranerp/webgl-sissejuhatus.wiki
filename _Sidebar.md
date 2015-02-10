@@ -34,6 +34,7 @@
       * [getAttribLocation()](getAttribLocation)
       * [getUniformLocation()](getUniformLocation)
       * [linkProgram()](linkProgram)
+      * [shaderSource()](shaderSource)
       * [vertexAttribPointer()](vertexAttribPointer)
       * [viewport()](viewport)
       * [texImage2D()](texImage2D)
