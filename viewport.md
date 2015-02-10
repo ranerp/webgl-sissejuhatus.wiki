@@ -1,4 +1,4 @@
-Antud meetodi abil spetsifitseeritakse vaateakna suuruse. Antud meetod tuleb välja kutsuda enne mõnda joonistamiskutsumust (_drawArrays_, _drawElements_).
+Antud meetodi abil spetsifitseeritakse vaateakna suuruse, millest sõltub ka kaadripuhvri suurus. Antud meetod tuleb välja kutsuda enne mõnda joonistamiskutsumust (_drawArrays_, _drawElements_).
 ```
 void viewport(int x, int y, long width, long height);
 ``` 
