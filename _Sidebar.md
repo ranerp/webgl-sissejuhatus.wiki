@@ -42,5 +42,12 @@
       * [useProgram()](useProgram)
 * **Praktika**
   * [Ettevalmistus](Ettevalmistus)
+  * [00 - Esimene kolmnurk](00-Esimene-kolmnurk)
+  * [01 - Tipu värv](01-Tipu-värv)
+  * [02 - Indeksite kasutamine](02-Indeksite-kasutamine)
+  * [03 - Maatriksid](03-Maatriksid)
+  * [04 - Liikumine](04-Liikumine)
+  * [05 - Tekstuur](05-Tekstuur)
+  * [06 - Hiir](06-Hiir)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
