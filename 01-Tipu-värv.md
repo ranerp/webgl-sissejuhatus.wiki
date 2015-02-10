@@ -57,5 +57,5 @@ Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige v
 
 ##Ülesanded
 1. Uuri sügavamalt, mida iga meetod teeb.
-1. Vaheta värve ja vaata, mis tipp muutub.
-1. Muuda pikslivarjundajas viimast läbipaistvuse parameetrit ja vaata, mis muutub.
+1. Vaheta värve ja jälgi muudatusi.
+1. Muuda pikslivarjundajas viimast läbipaistvuse parameetrit ja vaata, mis juhtub.
