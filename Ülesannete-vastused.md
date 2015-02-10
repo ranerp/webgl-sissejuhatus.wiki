@@ -59,3 +59,4 @@
 
 # 02 - Indeksite kasutamine
 1. Andmed on kompaktsemad.
+1. Kaks kolmnurka.
