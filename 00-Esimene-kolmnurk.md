@@ -90,4 +90,8 @@ Lõpuks pärast suurt higi ja pisaraid oleme niikaugel, et kutsuda välja meetod
 GL.drawArrays(GL.TRIANGLES, 0, 3);
 ```
 
+##Ülesanded
+1. Muuda pikslivarjundajas (_fragment.shader_) kolmnurga värvus punaseks.
+1. Muuda tipuandmeid nii, et tekiks nelinurk. Nelinurk koosneb kuuest tipust, kus kolmnurkade kaks tippu on samadel koordinaatidel.
+
   
