@@ -1,4 +1,4 @@
-## Informatsioon Node.js kasutajale
+## Informatsioon
 **Lähtekoodi asukoht**: _lessons/lesson00_
 
 **Varjundajate asukoht**: _shaders/lesson00_
@@ -8,5 +8,5 @@
 npm run lesson00
 ```
 
-## Esimene kolmnurk
-Antud õppetunnis loome esimese kolmnurga.
+# Esimene kolmnurk
+Alustuseks on meil vaja ära teha suur töö, et 
