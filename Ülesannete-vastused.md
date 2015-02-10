@@ -31,7 +31,7 @@
 1. Mõlema läikefaktor on sama. Kiired on 180° pööratud ja langevad erinevast suunast, kuid normaalvektori suhtes langevad nad sama nurga all.
 
 # 00-Esimene kolmnurk
-1. 
+1. Pikslivarjundaja:
   ```
   precision mediump float;
 
@@ -39,7 +39,7 @@
      gl_FragColor = vec4(1.0, 0.0, 0.0, 1.0);
   }
   ```
-1. 
+1. Tipuandmed ja renderdamiskäsk:
   ```
     //Tippude andmed, mis moodustavad ühe kolmnurga
     var myVerticesData = [
