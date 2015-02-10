@@ -60,3 +60,7 @@
 # 02 - Indeksite kasutamine
 1. Andmed on kompaktsemad.
 1. Kaks kolmnurka.
+
+# 03 - Maatriksid
+1. mat4.rotateZ(modelMatrix, modelMatrix, Math.PI/4);
+1.  var cameraAt = [0, 0, -5];
