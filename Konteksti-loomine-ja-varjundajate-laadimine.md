@@ -16,4 +16,4 @@ Kuna laadimiseks kasutatav kood võib jääda suhteliselt segaseks seletame, mis
 1. Järgmiseks on vaja antud varjundajas määrata lähtekood [**shaderSource()**](shaderSource) meetodiga.
 1. Kui lähtekood on määratud, tuleb kood ka kompileerida kasutades meetodit  [**compileShader()**](compileShader).
 1. Kompileeritud varjundajad seome programmiga [**attachShader()**](attachShader) meetodi abil.
-1. Kui kõik sammud on tehud on võimalik renderdamisel antud programmi kasutada sidudes selle kontekstiga [**useProgram()**](useProgram)
+1. Kui kõik sammud on tehtud on võimalik renderdamisel antud programmi kasutada sidudes selle kontekstiga [**useProgram()**](useProgram)
