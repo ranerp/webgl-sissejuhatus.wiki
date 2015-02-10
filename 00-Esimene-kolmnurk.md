@@ -90,8 +90,21 @@ Lõpuks pärast suurt higi ja pisaraid oleme niikaugel, et kutsuda välja meetod
 GL.drawArrays(GL.TRIANGLES, 0, 3);
 ```
 
+***
+Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et antud kolmnurk täidab praktiliselt terve elemendi. Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaatidel:
+```
+ -1 < x < 1
+ -1 < y < 1
+
+ Alumine vasak nurk: (-1, -1)
+ Ülemine vasak nurk: (-1, 1)
+ Alumine parem nurk: (1, -1)
+ Ülemine parem nurk: (1, 1)
+```
+
 ##Ülesanded
 1. Muuda pikslivarjundajas (_fragment.shader_) kolmnurga värvus punaseks.
 1. Muuda tipuandmeid nii, et tekiks nelinurk. Nelinurk koosneb kuuest tipust, kus kolmnurkade kaks tippu on samadel koordinaatidel.
+1. Uuri, mis on _Normalized device coordinates_.
 
   
