@@ -26,7 +26,7 @@ Javascript
 var canvas = document.getElementById("webGLCanvas");
 
 //Loome WebGL konteksti
-gl = canvas.getContext("webgl") || ca.getContext("experimental-webgl");
+gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
 ```
 
 ## Lisamaterjal
