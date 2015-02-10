@@ -25,6 +25,7 @@
       * [colorMask()](colorMash)
       * [compileShader()](compileShader)
       * [createShader()](createShader)
+      * [createProgram()](createProgram)
       * [enableVertexAttribArray()](enableVertexAttribArray)
       * [enable()](enable)
       * [disable()](disable)
