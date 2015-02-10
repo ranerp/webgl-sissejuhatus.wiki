@@ -39,7 +39,7 @@ void main(void) {
 }
 ```
 
-Kuna atribuute saab kasutada vaid tipuvarjundaja, siis on meil vaja kasutada muutlikku muutujat (_varying_), mille abil on meil võimalik andmeid pikslivarjundajasse saata. Pikslivarjundajasse tulev väärtus on interpoleeritud (vaata [Varjundaja](Varjundaja)).
+Kuna atribuute saab kasutada vaid tipuvarjundaja, siis on meil vaja kasutada muutlikku muutujat (_varying_), mille abil on meil võimalik andmeid pikslivarjundajasse saata. Pikslivarjundajasse tulev väärtus on interpoleeritud (vaata [Varjundajad](Varjundajad)).
 
 Sarnaselt tipuandmete massiiviga on meil vaja luua värvide massiiv. Värvid on RGB kujul.
 ```
