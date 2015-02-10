@@ -29,3 +29,28 @@
 1. Läikefaktor on 0.
 1. Hajuvusfaktor on 0, sellepärast et kiired ei lange tasapinnal asuva punkti pinnale.
 1. Mõlema läikefaktor on sama. Kiired on 180° pööratud ja langevad erinevast suunast, kuid normaalvektori suhtes langevad nad sama nurga all.
+
+# 00-Esimene kolmnurk
+1. 
+  ```
+  precision mediump float;
+
+  void main(void) {
+     gl_FragColor = vec4(1.0, 0.0, 0.0, 1.0);
+  }
+  ```
+1. 
+  ```
+    //Tippude andmed, mis moodustavad ühe kolmnurga
+    var myVerticesData = [
+        -1.0,  -1.0,  0.0, 
+        1.0,  -1.0,  0.0,   
+        1.0,  1.0,  0.0,   
+        -1.0, -1.0, 0.0,
+        -1.0,  1.0,  0.0,
+        1.0,  1.0,  0.0
+    ];
+    
+    GL.drawArrays(GL.TRIANGLES, 0, 6);
+
+  ```
