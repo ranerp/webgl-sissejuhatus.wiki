@@ -91,7 +91,7 @@ GL.drawArrays(GL.TRIANGLES, 0, 3);
 ```
 
 ***
-Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et antud kolmnurk täidab praktiliselt terve elemendi. Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaatidel:
+Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et antud kolmnurk täidab praktiliselt terve elemendi. Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaadid:
 ```
  -1 < x < 1
  -1 < y < 1
