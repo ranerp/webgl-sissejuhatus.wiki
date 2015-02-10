@@ -54,3 +54,5 @@
     GL.drawArrays(GL.TRIANGLES, 0, 6);
 
   ```
+
+  Antud vastus on üks võimalikest lahendustest.
