@@ -62,5 +62,5 @@
 1. Kaks kolmnurka.
 
 # 03 - Maatriksid
-1. mat4.rotateZ(modelMatrix, modelMatrix, Math.PI/4); Math.PI/4 = 45 kraadi.
+1. mat4.rotateZ(modelMatrix, modelMatrix, Math.PI/4);
 1.  var cameraAt = [0, 0, -5];
