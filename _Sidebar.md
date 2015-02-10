@@ -42,6 +42,7 @@
       * [useProgram()](useProgram)
 * **Praktika**
   * [Ettevalmistus](Ettevalmistus)
+  * [Konkteksti loomine ja varjundajate laadimine](Konteksti-loomine-ja-varjundajate-laadimine)
   * [00 - Esimene kolmnurk](00-Esimene-kolmnurk)
   * [01 - Tipu värv](01-Tipu-värv)
   * [02 - Indeksite kasutamine](02-Indeksite-kasutamine)
