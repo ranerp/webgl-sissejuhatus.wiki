@@ -17,7 +17,7 @@ Kui me tahame, et meil toimuks objektide liikumine on meil vaja tsüklit. Seetõ
 Antud tunnis vaatame, kuidas liigutada kaamerat ümber objekti ja ka objekti ümber oma x-telje.
 
 ## Looper
-Esiteks räägime, mida teeb _Looper_. Veebilehitsejates on meetod _requestAnimationFrame()_, mis esimeseks parameetriks tahab _callback_ meetodit, mis kutsutakse välja iga tsükli alguses. Kutsudes välja meetodit _looper.loop()_ hakatakse meie poolt defineeritud funktsiooni tsüklis jooksutama. Antud funktsioonis peaks toimuma objektide uuendamine ja renderdamine.
+Esiteks räägime, mida teeb _Looper_. Veebilehitsejates on meetod **requestAnimationFrame()**, mis esimeseks parameetriks tahab _callback_ meetodit, mis kutsutakse välja iga tsükli alguses. Kutsudes välja meetodit **looper.loop()** hakatakse meie poolt defineeritud funktsiooni tsüklis jooksutama. Antud funktsioonis peaks toimuma objektide uuendamine ja renderdamine.
 
 Animatsioonide puhul on väga tähtis aeg, mis läheb ühe tsükli läbimiseks. Kui meil on võimas protsessor ja graafikakaart, siis läbitakse üks tsükkel kiiremini, kui nõrgema masina peal. Kui meil toimub tsüklis objektide liigutamine, siis ühes sekundis võib võimsamas masinas objektid liikuda mitmeid kordi rohkem, kui aeglasema arvutiga. Antud probleemi lahendamiseks on meil vaja **praeguse ja eelmise aja vahet** ehk **deltaaega**. Seetõttu on meil loodud ka meetod **calculateDeltaTime()**:
 ```
