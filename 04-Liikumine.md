@@ -12,7 +12,7 @@ npm run lesson04
 **Avada ka**: utils/looper.js
 
 # Liikumine
-Kui me tahame, et meil toimuks objektide liikumine on meil vaja tsüklit. Seetõttu loome _Looper_ klassi, mis tsüklis meie **render()** meetodit välja kutsuks. Hetkel on aga probleem, nimelt antud hetkel toimub meil antud meetodis ka kõike muud, kui ainult renderdamine. Kood vajab korrastamist. Seletame seega lahti, kuidas peaks rakendus välja nägema, kui meil on tegu tsükliga.  
+Kui me tahame, et meil toimuks objektide liikumine on meil vaja tsüklit. Seetõttu loome _Looper_ klassi, mis tsüklis meie **render()** meetodit välja kutsuks. Hetkel on aga probleem, nimelt toimub meil **render()** meetodis ka kõike muud, kui ainult renderdamine. Kood vajab korrastamist. Seletame seega lahti, kuidas peaks rakendus välja nägema, kui meil on tegu tsükliga.  
 
 Antud tunnis vaatame, kuidas liigutada kaamerat ümber objekti ja ka objekti ümber oma x-telje.
 
