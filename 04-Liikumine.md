@@ -112,6 +112,7 @@ mat4.rotateX(APP.modelMatrix, APP.modelMatrix, 0.005);
 ***
 
 Võtame kõik etapid kokku:
+
 1. Programmi laadimine
 
 1. Puhvrite, maatriksite sätestamine.
