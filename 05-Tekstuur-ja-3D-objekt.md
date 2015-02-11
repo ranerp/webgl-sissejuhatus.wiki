@@ -81,7 +81,7 @@ Kui me tahame laadida pilti, mis asub serveris, tuleb luua _Image_ objekt ja mä
 Probleem on selles, et tekstuuride laadimine käib asünkroonselt ja renderdamine võib toimuda enne, kui meil saab pilt laetud ja puhvrisse pandud. Setõttu määrame alguses tekstuuriks 1x1 pikslit suure pildi.
 
 ### Varjundajasse saatmine
-Tekstuuri saadame ühtse muutujana. Tekstuuri koordinaadid saadame atribuudina. Enne on vaja kindlasti küsida, kus asukohad.
+Tekstuuri saadame ühtse muutujana. Tekstuuri koordinaadid saadame atribuudina. Enne on vaja kindlasti küsida, kus on muutujate asukohad.
 
 ```
 //Saame värviatribuudi asukoha
