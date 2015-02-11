@@ -15,11 +15,13 @@ Seetõttu kasutame tekstuuri kaardistamist, kus pikslivarjundajas küsime tekstu
 
 > Tekstuuri võib kasutada ka muu informatsiooni salvestamiseks kui ainult värv!
 
-Tekstuuri koordinaadid on vahemikus [0, 1] (vaata joonist 1). See aga ei tähenda, et me ei võiks vahemikust välja minna. Kui meil on koordinaadid vahemikust väljas ja kasutame funktsiooni _REPEAT_ võime luua mustri objekti pinnal.
+Tekstuuri koordinaadid on vahemikus [0, 1]. See aga ei tähenda, et me ei võiks vahemikust välja minna. Kui meil on koordinaadid vahemikust väljas ja kasutame funktsiooni _REPEAT_ võime luua mustri objekti pinnal (vaata joonist 1).
 
 ![Tekstuuri kaardistamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/texmap.PNG)
 
 **Joonist 1** Tekstuuri kaardistamine. Allikas: _3D Math Primer for Graphics and Game Development_
+
+Kui olete lugenud [varjundajate](Varjundajad) osa, siis peaks teadma, et tipuvarjundajast pikslivarjundajasse minevad väärtused interpoleeritakse. Kui meil on üks tipp  tekstuuri koordinaatidega **(0, 0)** ja teine tipp tekstuuri koordinaatidega **(1, 1)**, siis kahe tipu keskel asuva piksli tekstuuri koordinaadid on **(0.5, 0.5)**.
 
 ## Tekstuuri filtrid ja funktsioonid
 Tekstuuri filtrid saame WebGL's määrata taoliselt:
