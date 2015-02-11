@@ -34,7 +34,7 @@ calculateDeltaTime: function() {
 > Deltaaeg on võimsamates masinates väiksem ja korrutades selle objekti kiirusega, liigub objekt väiksema vahemaa.
 
 ## Meetod __setup()__
-Antud meetod kutsutakse välja, kui varjundajad on laetud. Siin toimub puhvrite loomine ja andmetega täitmine ning maatriksite intsialiseerimine. Ühesõnaga kõik, mis tsüklis ei muutu.
+Antud meetod kutsutakse välja, kui varjundajad on laetud. Siin toimub puhvrite loomine ja andmetega täitmine ning maatriksite initsialiseerimine. Ühesõnaga kõik, mis tsüklis ei muutu.
 
 Ühtsete muutujate ja atribuutide asukohad määrame ka antud funktsioonis. Uued asukohad tuleb küsida ainult juhul, kui me võtame kasutusel uue programmi.
 
