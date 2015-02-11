@@ -9,7 +9,7 @@
 npm run lesson05
 ```
 
-Aeg on meie objekti tasapinnale peale visata tekstuur, sest ilma selleta on see kuidagi igavavõitu. Antud tunnis käsitleme ka, kuidas luua 3D objekt.
+Aeg on meie objekt kaunistada tekstuuri, sest ilma selleta on see kuidagi igavavõitu. Antud tunnis käsitleme ka, kuidas luua 3D objekt.
 
 ## 3D objekt
 Praeguseks peaks juba arusaadav olema, et objektid koosnevad kolmnurkadest, mis koosnevad tippudest. Meil on vaja seega defineerida tipud selliselt, et nad moodustaksid kolmnurgad, mis omavahel moodustaksid mingi objekti.
