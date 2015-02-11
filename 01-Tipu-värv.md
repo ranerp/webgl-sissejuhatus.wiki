@@ -51,7 +51,7 @@ Sarnaselt tipuandmete massiiviga on meil vaja luua värvide massiiv. Värvid on 
     ];
 ```
 
-Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige viit määrata. Tuleb mainida, et praktikas hoitakse kõiki tipuandmeid ühes puhvris. Tavaliselt hoitakse mitmete, kui mitte kõikide objektide andmeid ühes puhvris.
+Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige viit määrata. Tuleb mainida, et praktikas hoitakse kõiki tipuandmeid ühes puhvris. Tavaliselt hoitakse mitmete kui mitte kõikide objektide andmeid ühes puhvris.
 
 > Tähtis on aru saada, et renderdamiseks vajalikud puhvrid oleks kontekstiga seotud. Iga kord, kui puhvriga on vaja tegevusi teha on see vaja kontekstiga siduda.
 
