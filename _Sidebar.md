@@ -14,6 +14,7 @@
     * [Renderdamise järjekord](Renderdamise-järjekord)
     * [Varjundajad](Varjundajad)
     * [Tipuandmed](Tipuandmed)
+    * [Tekstuurid ja tekstuuride kaardistamine](Tekstuurid)
     * [**WebGL funktsioonid**](WebGL funktsioonid)
       * [activeTexture()](activeTexture)
       * [attachShader()](attachShader)
