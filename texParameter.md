@@ -1,6 +1,6 @@
 Määrab tekstuuri parameetrid ehk kuidas antud tekstuur käitub.
 
-[Tekstuurid](Tekstuurid) peatükis seletame pikemalt.
+[Tekstuuride](Tekstuurid-ja-tekstuuride-kasutamine) peatükis seletame pikemalt.
 ```
 //Täisarve
 void texParameteri(target, parameter name, parameter)
