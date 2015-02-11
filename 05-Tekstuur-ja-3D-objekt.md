@@ -142,7 +142,7 @@ void main(void) {
 }
 ```
 
-**Pikslivarjundajas** saame interpoleeritud tekstuurikoordinaadid. Muidugi on meil vaja määrata ka ühtne muutuja, et oleks võimalik meie poolt aktiveeritud tekstuurist mingi värv kätte saada.
+**Pikslivarjundajas** saame interpoleeritud koordinaadid. Muidugi on meil vaja määrata ka ühtne muutuja, et oleks võimalik meie poolt aktiveeritud tekstuurist mingi värv kätte saada. Tekstuur tuleb meil tüübina **sampler2D**. Värvi kättesaamiseks kasutame **texture2D** meetodit, kuhu anname parameetriks tekstuuri ja koordinaadid, mida tahame saada. Tagastatakse meile värvus.
 
 ```
 precision mediump float;
