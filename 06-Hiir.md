@@ -117,7 +117,7 @@ raadius = 0 => cameraX = cameraY = 0
 cameraY = ligikaudu 90 kraadi => cameraX = 0 
 ```
 
-> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioon, mis on tegelikult tunduvalt paremad. Kvarternioonite implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Seetõttu kasutame Euleri nurkasid. Euleri nurkadega selline probleem nagu _Gimbal lock_.
+> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioone, mis on tegelikult tunduvalt paremad. Kvarternioonite implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Seetõttu kasutame Euleri nurkasid. Euleri nurkadega selline probleem nagu _Gimbal lock_.
 
 Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub järgmiselt:
 
