@@ -18,9 +18,9 @@ Kui me tahame objektiga manipuleerida, näiteks seda liiguta, on meil vaja maatr
 
 Maatrikseid on võimalik korrutamise abil kombineerida, viies tipud ühest ruumist teise. **Mudelmaatriksi** abil saame tipud viia maailmaruumi ehk kohta, kus kõik teised objektid asuvad. Igal objektil on oma mudelmaatriks, mis neid erinevale positsioonile viiks. Mudelmaatriks sisaldab ka objekti pööramist ja mõõtkava suurendamist, kui see on vajalik.
 
-Loomulik on ka, et tahame 3D maailmas ringi liikuda ja stseeni erinevatest külgedest vaadata. Tihti on vajadus ka, et meil oleks implementeeritud erinevad kaamerad, kus näiteks üks tiirleb ümber objekti ja teine võimaldab meil vabalt liikuda. Seetõttu on vajalik **kaameramaatriks**.
+Tahame 3D maailmas ringi liikuda ja stseeni erinevatest külgedest vaadata. Tihti on vajadus, et meil oleks implementeeritud erinevad kaamerad, kus näiteks üks tiirleb ümber objekti ja teine võimaldab meil vabalt liikuda. Seetõttu on vajalik **kaameramaatriks**.
 
-Me tahame jätta ka mulje, et pilt mida me vaatame on ruumiline, kuigi tegelikult on ta 2D ekraanil, mistõttu vajame perspektiivi projekteerimist ja kasutame **projektsioonimaatriksit**.
+Me tahame jätta mulje, et pilt mida me vaatame on ruumiline, kuigi tegelikult on ta 2D ekraanil, mistõttu vajame perspektiivi projekteerimist ja kasutame **projektsioonimaatriksit**.
 
 Asume koodi kallale.
 
