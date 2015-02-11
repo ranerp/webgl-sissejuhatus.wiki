@@ -71,7 +71,7 @@ var viewMatrix = mat4.create();
 
 //Defineerime vektorid, mille abil on võimalik kaameraruumi baasvektorid arvutada
 var cameraAt = [0, 0, 5];            //Asub maailmaruumis nendel koordinaatidel
-var lookAt = [0, 0, -1];             //Mis suunas kaamera vaatab. Paremakäe koordinaatsüsteemis on -z ekraani sisse
+var lookAt = [0, 0, -1];             //Mis punkti kaamera vaatab. Paremakäe koordinaatsüsteemis on -z ekraani sisse
 var up = [0, 1, 0];                  //Vektor, mis näitab, kus on kaamera ülesse suunda näitav vektor
 
 //Kalkuleerime antud koordinaatide järgi kaameramaatriksi
@@ -80,7 +80,7 @@ mat4.lookAt(viewMatrix, cameraAt, lookAt, up);
 
 Järgnevalt defineerime koordinaadid, millega saame **mat4.lookAt()** meetodi abil **kaameramaatriksi** kalkuleerida:
 * **cameraAt** - Kaamera asukoht maailmas. 5 ühikut meie suunas. 
-* **lookAt** - Suund kuhu kaamera vaatab. Vaatab otse ekraani sisse.
+* **lookAt** - Punkt, mida kaamera vaatab. Vaatab ekraani sisse punkti -1.
 * **up** - Kus asub kaamera ülesvektor. Meil on see suunatud otse taevasse.
 
 ### Projektsioonmaatriks
