@@ -66,7 +66,7 @@ Tahame, et kaamera pöörleks ümber objekti. Kaamera liigutamiseks on vaja uuen
 
 Kaamera liigutamiseks defineerisime muutuja **time**, mille abil on võimalik [polaarses koordinaatsüsteemis](Polaarne-ja-sfääriline-koordinaatsüsteem) seda liigutada. Aja suurendamiseks kasutame _Looper_'st saadud deltaaega. Mõistlik on see jagata ka mingi arvuga, et see liiga kiiresti ümber objekti ei liiguks.
 
-Me tahame, et kaamera pöörleks ümber objekti mingil kindal kaugusel, milleks on vaja raadiust. Kuna me liigume polaarses koordinaatsüsteemis, ehk 2D ruumis võime võtta kasutusel ka muutuja **cameraHeight**, et mingile sobivale kõrgusele see viia.
+Me tahame, et kaamera pöörleks ümber objekti mingil kindal kaugusel, milleks on vaja raadiust. Kuna me liigume polaarses koordinaatsüsteemis, ehk 2D ruumis võime võtta kasutusel ka muutuja **cameraHeight**, et kaamerasobivale kõrgusele viia.
 
 Kaameramaatriksi loomiseks kasutame meetodit **mat4.lookAt()**. Meil on vaja teada:
 * Kaamera asukohta
