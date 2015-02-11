@@ -12,6 +12,8 @@ npm run lesson06
 ## Kaamera liigutamine hiirega
 Järgenvalt paneme kaamera hiire abil liikuma. Meil võimalik kasutada veebilehitseja kuulareid. Kui kasutaja vajutab hiire klahvi alla ja mingis suunas seda liigutab on tal võimalik kaamerat juhtida. Kaamera pöörleb ka seekord ümber objekti. Me tahaks ka, et tal oleks võimalik objekti vaadata kaugemalt ja lähemalt. Selle jaoks kasutame hiire rullikut, millega saame muuta orbiidi raadiust. Seekord tuleb meil kasutada [sfäärilist koordinaatsüsteemi](Polaarne-ja-sfääriline-koordinaatsüsteem).
 
+> Antud osas on jällegi päris palju matemaatikat. Kaamerat implementeerides me sellest ei pääse. Tähtis on teada, et implementeerimise mooduseid on mitmeid ja igal moodusel on oma head ja vead. Tuleb vastavalt olukorrale kaaluda, mis on parim.
+
 ## Kuularite lisamine
 Esiteks on meil vaja lisada kuularid, mis kuulavad hiireklahvi vajutust ja selle lahtilaskmist. Peaks salvestama ka _boolean_ väärtuse, et kas hiir on antud hetkel alla vajutatud või mitte. Niiviisi on meil võimalik kuulari _callback_ meetodiks kasutada samat funktsiooni.
 ```
@@ -117,7 +119,7 @@ raadius = 0 => cameraX = cameraY = 0
 cameraY = ligikaudu 90 kraadi => cameraX = 0 
 ```
 
-> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioone, mis on tegelikult tunduvalt paremad. Kvarternioonite implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Seetõttu kasutame Euleri nurkasid. Euleri nurkadega selline probleem nagu _Gimbal lock_.
+> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioone, mis on tegelikult tunduvalt paremad. Kvarternioonite implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Euleri nurgad on meile intuitiivsemad, mistõttu kasutame Euleri nurkasid. Euleri nurkade probleemiks on _Gimbal lock_.
 
 Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub järgmiselt:
 
@@ -146,3 +148,5 @@ function restrictCameraY() {
 Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juhusliku nurga ~80 kraadi. Kui nüüd nurk on läinud üle piirnurga määrame talle meie poolt defineeritud maksimaalse nurga.
 
 Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
+
+## Uuri, mis on _Gimbal lock_.
