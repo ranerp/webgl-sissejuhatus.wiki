@@ -14,7 +14,7 @@ Aeg on meie objekt kaunistada tekstuuri, sest kuidas siis muidu. Antud tunnis k�
 ## 3D objekt
 Praeguseks peaks juba arusaadav olema, et objektid koosnevad kolmnurkadest, mis koosnevad tippudest. Meil on vaja seega defineerida tipud selliselt, et nad moodustaksid kolmnurgad, mis omavahel moodustaksid mingi objekti.
 
-Eelmisest koodist ei muutu v채ga palju. Meil on vaja defineerida lihtsalt rohkem tippe ja rohkem indekseid, et nad moodustaksid kuubi. Kindlasti k체site, mis on need kaks viimast koordinaati. Sellest r채채gime tekstuuri osas.
+Eelmisest koodist ei muutu v채ga palju. Meil on vaja defineerida lihtsalt rohkem tippe ja rohkem indekseid, et nad moodustaksid kuubi. Kindlasti k체site, mis on need kaks viimast koordinaati - Iga asi omal ajal.
 
 ```
 //Tippude andmed. Tipu koordinaadid x, y, z ja tekstuuri koordinaadid u, v
