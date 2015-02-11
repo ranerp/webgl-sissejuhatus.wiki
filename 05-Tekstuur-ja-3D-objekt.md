@@ -47,7 +47,7 @@ GL.drawElements(GL.TRIANGLES, APP.indexBuffer.numberOfIndexes, GL.UNSIGNED_SHORT
 > Käsitsi muidugi ei maksa niiviisi objekte ehitama hakata. Väga nüri töö. Sellepärast ongi modelleerimise tarkvara, mis meie eest töö ära teeks. Ainuke asi, mis tuleb teha on kirjutada kood, mis mingi tarkvaraga loodud formaati lugeda oskaks või seal olevad andmed meile vajalikku vormi viiks.
 
 ## Tekstuur
-Viimased kaks koordinaati meie **myVerticesData** massiivis on tekstuuri koordinaadid, mis saame saata tipuvarjundajasse ja sealt interpoleeritud väärtuse pikslivarjundajasse. Nagu hetkel näha kasutame koordinaate vahemikus [0, 1] ja seega terve tekstuur on näha. Kuna meie tekstuur on ruudu kujuline ja pind on ruudukujuline, siis pilt ei ole deformeerunud. Kui me kasutaks samasuguseid koordinaate ristküliku peal, oleks tekstuur venitatud.
+Viimased kaks koordinaati meie **myVerticesData** massiivis on tekstuuri koordinaadid, mida saame saata tipuvarjundajasse ja sealt interpoleeritud väärtuse pikslivarjundajasse. Nagu hetkel näha kasutame koordinaate vahemikus [0, 1] ja seega terve tekstuur on näha. Kuna meie tekstuur on ruudu kujuline ja pind on ruudukujuline, siis pilt ei ole deformeerunud. Kui me kasutaks samasuguseid koordinaate ristküliku peal, oleks tekstuur venitatud.
 
 > Tekstuurid peavad WebGL's olema 2. astmed: 2, 4, 8, 16, 32, 64, 128, 256...
 
