@@ -51,7 +51,7 @@
   * [02 - Indeksite kasutamine](02-Indeksite-kasutamine)
   * [03 - Maatriksid](03-Maatriksid)
   * [04 - Liikumine](04-Liikumine)
-  * [05 - Tekstuur](05-Tekstuur)
+  * [05 - Tekstuur ja 3D objekt](05-Tekstuur-ja-3D-objekt)
   * [06 - Hiir](06-Hiir)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
