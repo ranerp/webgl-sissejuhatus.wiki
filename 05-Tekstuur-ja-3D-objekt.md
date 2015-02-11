@@ -51,7 +51,6 @@ Viimased kaks koordinaati meie **myVerticesData** massiivis on tekstuuri koordin
 
 > Tekstuurid peavad WebGL's olema 2. astmed: 2, 4, 8, 16, 32, 64, 128, 256...
 
-**Tekstuuri laadimine** toimub meetodis **setupAndLoadTexture()**.
 ```
 //Loome uue tekstuuri ja koos sellega 1x1 pikslise pildi, mis kuvatakse senikaua, kuni tekstuur saab laetud
  APP.texture = GL.createTexture();
@@ -73,6 +72,8 @@ image.src = TEXTURE_PATH;
 ```
 
 ### Laadimine
+**Tekstuuri laadimine** toimub meetodis **setupAndLoadTexture()**.
+
 Kuidas siis laadimine käib? Kui me oleme puhvri loonud, siis on võimalik kasutada meetodit **texImage2D()**, kuhu saame kaasa anda andmed, mis tekstuuri salvestatakse. Meil on võimalik sinna laadida pildifaile, _canvas_ elementi, _video_ elementi või lihtsalt massiivi, mis sisaldab värve. Saates sinna lihtsalt massiivi on vaja defineerida ka pildi suurus pikslites.
 
 Kui me tahame laadida pilti, mis asub serveris, tuleb luua _Image_ objekt ja määrata tema asukoht (_src_). Laadimine toimub muidugi asünkroonselt ja on vaja määrata **onload** _callback_ meetod, mis käivitatakse, kui objekt on laetud. Seal laeme **texImage2D** abil laetud pildi puhvrisse.
@@ -156,4 +157,3 @@ void main(void) {
   gl_FragColor = color;
 }
 ```
-
