@@ -1,8 +1,6 @@
-Enne kui alustame praktikaga, valmistame ette keskkonna, kus on hea WebGL'ga arendada. Lisaks on vaja veenduda, et GPU ja veebilehitseja WebGL'i toetab.
-
 **Veenduge, et teie veebilehitseja toetab WebGL'i** - http://webglreport.com/
 
-Antud materjalis kasutame serverina Node.js'i, kuid võimalik on kasutada ka Apache serverit.
+Antud materjalis kasutame serverina Node.js'i, kuid võimalik on kasutada ka ükskõik, millist muud serverit.
 
 > Näidete jooksutamiseks Apache serveris kopeerida kausta **builds** sisu oma **www** kataloogi.
 
