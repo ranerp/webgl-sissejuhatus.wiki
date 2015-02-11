@@ -113,15 +113,15 @@ mat4.rotateX(APP.modelMatrix, APP.modelMatrix, 0.005);
 
 Võtame kõik etapid kokku:
 
-1. Programmi laadimine
+1. Programmi laadimine - _getProgram()_
 
-1. Puhvrite, maatriksite sätestamine.
+1. Puhvrite, maatriksite sätestamine - _setup()_
 
-1. Tsükkel
-  * Objektide uuendamine
-    * Kaamera liigutamine
-    * Objekti liigutamine
-  * Renderdamine   
+1. Tsükkel - _loop()_
+  * Objektide uuendamine _update()_
+    * Kaamera liigutamine _updateCamera()_
+    * Objekti liigutamine _updateObject()_
+  * Renderdamine _render()_   
 
 
 
