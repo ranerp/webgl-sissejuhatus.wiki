@@ -126,7 +126,7 @@ GL.uniformMatrix4fv(u_ProjectionMatrix, false, projectionMatrix);
 
 
 ## Ülesanded
-1. Enne meetodi **mat4.translate()** kutsumist mudelmaatriksi peal, kasuta ka **mat4.rotateZ()** ja pööra objekti 45 kraadi. Ei kasutata kraade, vaid radiaane. Pi ehk ~3.141 on 180 kraadi. 
+1. Enne meetodit **mat4.translate()** kutsumist mudelmaatriksi peal, kasuta ka **mat4.rotateZ()** ja pööra objekti 45 kraadi. Ei kasutata kraade, vaid radiaane. Pi ehk ~3.141 on 180 kraadi. 
 1. Muuda objekti või kaamera asukohta ja täida terve ekraan objektiga.
 
 ## Lisamaterjal
