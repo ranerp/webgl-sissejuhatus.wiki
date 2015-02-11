@@ -22,6 +22,8 @@ Tahame 3D maailmas ringi liikuda ja stseeni erinevatest külgedest vaadata. Tiht
 
 Me tahame jätta mulje, et pilt mida me vaatame on ruumiline, kuigi tegelikult on ta 2D ekraanil, mistõttu vajame perspektiivi projekteerimist ja kasutame **projektsioonimaatriksit**.
 
+> Kasutades projektsioonmaatriksiks ortograafilist projektsiooni ei toimu perspektiivi jagamist. Kui perspektiivi projekteerimiseks kasutame tüvipüramiidi, siis ortograafilise projektsiooni jaoks risttahukat. **mat4.ortho()**.
+
 Asume koodi kallale.
 
 Kuna meil on vaja igale tipule, mis saadetakse tipuvarjundajasse rakendata antud maatrikseid on meil vaja tipuvarjundajasse sisse viia mõningased muudatused. Esiteks on vaja defineerida ühtsed muutujad (_uniform_). Antud muutujatele on võimalik ligipääseda nii tipu- kui ka lagivarjundajast.
