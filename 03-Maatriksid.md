@@ -1,5 +1,7 @@
 ##Informatsioon
 
+**Apache:** _builds/lesson00_
+
 **Lähtekoodi asukoht**: lessons/lesson03
 
 **Varjundajate asukoht**: shaders/lesson03
