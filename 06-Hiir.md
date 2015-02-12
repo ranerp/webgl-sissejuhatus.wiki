@@ -149,4 +149,5 @@ Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juh
 
 _VOILA!_ Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
 
-## Uuri, mis on _Gimbal lock_.
+## Ülesanne
+* Uuri, mis on _Gimbal lock_!
