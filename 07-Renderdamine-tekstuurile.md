@@ -23,7 +23,7 @@ Valmis rakenduse **tsükkel** toimub järgmiselt:
 1. Renderdame tekstuurile.
 1. Renderdame stseeni _canvas_ elemendile, kus kasutame objekti tekstuurina eelpool renderdatud tekstuuri.
 
-Meil on võimalus luua ka mingi muu kaadripuhver, kuhu me saaksime renderdada. Esiteks kirjutame kaadripuhvrisse värvuse, mistõttu on meil vaja kaadripuhvriga siduda tekstuur. Ainult tekstuurist ei piisa, sest otsus, kas värvus kirjutatakse puhvrisse või mitte sõltub sellest, kas antud piksli sügavus on väiksem kui eelmise piksli oma, mis puhvrisse on kirjutatud. Vaja on luua ka sügavuspuhver, kuhu antud värvi sügavus paigutada. Kui värvus- ja sügavuspuhver on kaadripuhvriga seotud on meil võimalik seda renderdamisel kasutada. Enne renderdamist tuleb muidugi kaadripuhver kontekstiga siduda.
+Meil on võimalus luua ka mingi muu kaadripuhver, kuhu me saaksime renderdada. Esiteks kirjutame kaadripuhvrisse värvuse, mistõttu on meil vaja kaadripuhvriga siduda tekstuur. Ainult tekstuurist ei piisa, sest otsus, kas värvus kirjutatakse puhvrisse või mitte, sõltub sellest, kas antud piksli sügavus on väiksem kui eelmise piksli oma puhvris. Vaja on luua sügavuspuhver, kuhu antud värvi sügavus paigutada. Kui värvus- ja sügavuspuhver on kaadripuhvriga seotud on meil võimalik seda renderdamisel kasutada. Enne renderdamist tuleb muidugi kaadripuhver kontekstiga siduda.
 
 ### Kaadripuhvri initsialiseerimine
 Kaadripuhvri loomine toimub meetodis **setupFrameBuffer()**.
