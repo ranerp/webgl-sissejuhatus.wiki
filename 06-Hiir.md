@@ -149,4 +149,4 @@ Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juh
 
 _VOILA!_ Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
 ## Ülesanne
-* Uuri, mis on _Gimbal lock_! - https://sundaram.wordpress.com/2013/03/08/mathematical-reason-behind-gimbal-lock-in-euler-angles/
+* Uuri, mis on _Gimbal lock_!
