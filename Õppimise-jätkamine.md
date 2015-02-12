@@ -21,3 +21,4 @@ Loomulikult on ka internetis saadaval väga palju head materjal:
 * Algajale ja edasijõudnule - http://www.opengl-tutorial.org/
 * Algajale ja edasijõudnule - http://ogldev.atspace.co.uk/index.html
 * Edasijõudnutele - http://developer.nvidia.com/GPUGems/gpugems_part01.html
+* Abimaterjal - http://www.lighthouse3d.com/
