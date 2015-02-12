@@ -55,5 +55,7 @@
   * [06 - Hiir](06-Hiir)
   * [07 - Renderdamine tekstuurile](07-Renderdamine-tekstuurile)
   * [08 - Valgus](08-Valgus)
+  * [09 - Lisaülesanded](09-Lisaülesanded)
+* [**Õppimise jätkamine**](Õppimise-jätkamine)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
