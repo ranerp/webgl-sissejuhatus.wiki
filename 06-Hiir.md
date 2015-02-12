@@ -129,7 +129,7 @@ Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub jä
 1. Leiame x-telje vektori kasutades polaarkoordinaatsüsteemi.
 1. Järgenvalt saame vektorite ristkorrutisega leida vektori, mis defineerib kaamera üles vaatamise suuna.
 
-Antud lahendus sobib FPS (läbi silmade vaadates) kaameraks. Kui me satume põhja- või lõunapoolusele läheb kaamera katki. Tekib niiöelda singulaarsuse, ehk kaks telge representeerivad täpselt samat punkti. Lahendada probleem, kus kaamera ei lähe hulluks on suhteliselt lihtne. Määrame, mis piiridest ei tohi meie vertikaalnurk välja minna.
+Antud lahendus sobib hästi FPS (läbi silmade vaadates) kaameraks. Meil on aga probleem. Kui me satume põhja- või lõunapoolusele läheb kaamera katki. Lahendada probleem, kus kaamera ei lähe hulluks on suhteliselt lihtne. Määrame, mis piiridest ei tohi meie vertikaalnurk välja minna. Lahendus sobiks ka kasutajale, sest jääb alles taju, kus asub objekti alumine ja ülemine osa.
 
 ```
 //Maksimaalne vertikaalnurk
