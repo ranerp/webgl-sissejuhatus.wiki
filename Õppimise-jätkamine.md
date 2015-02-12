@@ -1,3 +1,5 @@
+Meie käsitlesime teemasid väga pinnapealselt. Kui teema väga huvitab ja on soov edasi areneda toome välja materjali, mida peaks kindlasti uurima. Materjal on kõik inglise keeles.
+
 Järgnevalt toome välja mõned väga paljudest raamatutest, mis tasub kätte võtta.
 
 * Dunn, F., and Parberry, I. (2011). _3D Math Primer for Graphics and Game
