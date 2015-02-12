@@ -1,6 +1,6 @@
 Meie käsitlesime teemasid väga pinnapealselt. Kui teema väga huvitab ja on soov edasi areneda toome välja materjali, mida peaks kindlasti uurima. Materjal on kõik inglise keeles.
 
-Mõned väga paljudest raamatutest, mis tasub kätte võtta.
+Mõned väga paljudest raamatutest, mis tasub kätte võtta:
 
 * Dunn, F., and Parberry, I. (2011). _3D Math Primer for Graphics and Game
 Development, 2nd Edition_. A.K. Peters / CRC Press.
@@ -13,7 +13,7 @@ Rendering, 3rd Edition_. A.K. Peters.
 * Engel, W. (ed.) (2006). _Shader X 4: Advanced Rendering Techniques_. Charles
 River Media.
 
-Loomulikult on ka internetis saadaval väga palju head materjal.
+Loomulikult on ka internetis saadaval väga palju head materjal:
 
 * Algajale - http://learningwebgl.com/
 * Algajale (süvitsi) - http://www.arcsynthesis.org/gltut/
