@@ -13,9 +13,9 @@ River Media.
 
 Loomulikult on ka internetis saadaval väga palju head materjal.
 
-* http://developer.nvidia.com/GPUGems/gpugems_part01.html
-* http://developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
-* http://www.opengl-tutorial.org/
-* http://www.arcsynthesis.org/gltut/
-* http://ogldev.atspace.co.uk/index.html
-* http://learningwebgl.com/
+* Algajale - http://learningwebgl.com/
+* Algajale (süvitsi) - http://www.arcsynthesis.org/gltut/
+* Algajale - http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
+* Algajale ja edasijõudnule - http://www.opengl-tutorial.org/
+* Algajale ja edasijõudnule - http://ogldev.atspace.co.uk/index.html
+* Edasijõudnutele - http://developer.nvidia.com/GPUGems/gpugems_part01.html
