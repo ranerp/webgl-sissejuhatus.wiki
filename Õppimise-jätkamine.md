@@ -11,7 +11,7 @@ Rendering, 3rd Edition_. A.K. Peters.
 * Engel, W. (ed.) (2006). _Shader X 4: Advanced Rendering Techniques_. Charles
 River Media.
 
-Mainime ära ka internetis olevad allikad.
+Loomulikult on ka internetis saadaval väga palju head materjal.
 
 * http://http.developer.nvidia.com/GPUGems/gpugems_part01.html
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
