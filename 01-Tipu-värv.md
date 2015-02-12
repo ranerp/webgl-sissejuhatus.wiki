@@ -1,6 +1,6 @@
 ##Informatsioon
 
-**Apache:** _builds/lesson00_
+**Apache:** _builds/lesson01_
 
 **Lähtekoodi asukoht**: lessons/lesson01
 
