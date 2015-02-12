@@ -13,8 +13,8 @@ River Media.
 
 Loomulikult on ka internetis saadaval väga palju head materjal.
 
-* http://http.developer.nvidia.com/GPUGems/gpugems_part01.html
-* http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
+* http://developer.nvidia.com/GPUGems/gpugems_part01.html
+* http://developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
 * http://www.opengl-tutorial.org/
 * http://www.arcsynthesis.org/gltut/
 * http://ogldev.atspace.co.uk/index.html
