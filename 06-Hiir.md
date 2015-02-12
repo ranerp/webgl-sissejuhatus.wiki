@@ -40,7 +40,7 @@ function mouseClickHandler() {
 }
 ```
 
-Meetod on lihtne. Iga kord kui hiir vajutatakse alla või lastakse lahti käivitatakse antud meetod. Kui hiir on parasjagu all, siis lisatakse kuular **mouseMove()**, mis kuulab meie hiire liigutusi. Kui hiir lastakse lahti eemaldatakse antud kuular.
+Meetod on lihtne. Iga kord kui hiir vajutatakse alla või lastakse lahti, käivitatakse antud **mouseClickHandler**. Kui hiir on parasjagu all, siis lisatakse kuular **mouseMove()**, mis kuulab meie hiire liigutusi. Kui hiir lastakse lahti eemaldatakse antud kuular.
 
 Järgmiseks on meil vaja kuulata hiire liikumist.
 
