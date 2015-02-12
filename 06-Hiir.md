@@ -147,6 +147,6 @@ function restrictCameraY() {
 
 Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juhusliku nurga ~80 kraadi. Kui nüüd nurk on läinud üle piirnurga määrame talle meie poolt defineeritud maksimaalse nurga.
 
-_VOILA!_ Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
+_VOILA!_ Kaamerat on võimalik juhtida.
 ## Ülesanne
 * Uuri, mis on _Gimbal lock_!
