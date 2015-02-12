@@ -1,4 +1,4 @@
-WebGL'i ja graafikaprogrammeerimise õppimiseks ei ole paremat moodust, kui iseseisvalt rakendust arendada. Antud hetkeks peaks olema arusaam, kuidas WebGL ja renderdamise järjekord töötab. Järgnevalt pakume ülesandeid, mida oleks hea lahendada, et saadud teadmised kindlustada.
+WebGL'i ja graafikaprogrammeerimise õppimiseks ei ole paremat moodust, kui iseseisvalt rakendust arendada. Antud hetkeks peaks olema arusaam, kuidas WebGL ja renderdamise järjekord töötab ning kuidas seda interaktiivseks muuta. Järgnevalt pakume ülesandeid, mida oleks hea lahendada, et saadud teadmised kindlustada ja uusi teadmisi selle käigus omandada.
 
 Ülesannete lahendamisel võib alustada täiesti nullist või täiustada eelmiste praktikate käigus loodud koodi. Ei tasu meelte heita, kui midagi tööle ei saa. Kõik on selle läbi teinud. Ülesanded võivad olla ka väga aeganõudvad.
 
