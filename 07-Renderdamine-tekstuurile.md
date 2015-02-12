@@ -37,7 +37,7 @@ APP.frameBuffer.width = 512;
 APP.frameBuffer.height = 512;
 ```
 
-Järgmiseks loome tekstuuri, kuhu salvestame värvid. Kui me antud tekstuurile renderdame on meil pärast võimalik seda kasutada mingi muu objekti peal. Niiviisi on objekti peal liikuv pilt (ekraan). Seekord kasutame tekstuuril _mipmapping tehikat_, mis parandab kvaliteeti.
+Järgmiseks loome tekstuuri, kuhu salvestame värvid. Kui me antud tekstuurile renderdame on meil pärast võimalik seda kasutada mingi muu objekti peal. Niiviisi on objekti peal liikuv pilt (ekraan). Seekord kasutame tekstuuril _mipmapping tehnikat_, mis parandab kvaliteeti.
 
 ```
 //Loome värvuspuhvri, mis hoiab piksleid
