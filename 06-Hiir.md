@@ -119,7 +119,7 @@ raadius = 0 => cameraX = cameraY = 0
 cameraY = ligikaudu 90 kraadi => cameraX = 0 
 ```
 
-> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioone, mis on tegelikult tunduvalt paremad. Kvarternioonite implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Euleri nurgad on meile intuitiivsemad, mistõttu kasutame Euleri nurkasid. Euleri nurkade probleemiks on _Gimbal lock_.
+> Kaamera liigutamiseks saab kasutada ka maatrikseid või siis kvaternioone, mis on tegelikult tunduvalt paremad. Kvaternioonide implementeerimine on raskem ja koodi tuleks korralikult juurde kirjutada. Euleri nurgad on meile intuitiivsemad, mistõttu kasutame Euleri nurkasid. Euleri nurkade probleemiks on _Gimbal lock_.
 
 Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub järgmiselt:
 
@@ -129,7 +129,7 @@ Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub jä
 1. Leiame x-telje vektori kasutades polaarkoordinaatsüsteemi.
 1. Järgenvalt saame vektorite ristkorrutisega leida vektori, mis defineerib kaamera üles vaatamise suuna.
 
-Antud lahendus sobib FPS (läbi silmade vaadates) kaameraks. Kui me satume põhja- või lõunapoolusele läheb kaamera katki. Lahendada probleem, kus ei tekiks _Gimbal lock_ ja kaamera ei läheks hulluks on suhteliselt lihtne. Määrame, mis piiridest ei tohi meie vertikaalnurk välja minna.
+Antud lahendus sobib FPS (läbi silmade vaadates) kaameraks. Kui me satume põhja- või lõunapoolusele läheb kaamera katki. Tekib niiöelda singulaarsuse, ehk kaks telge representeerivad täpselt samat punkti. Lahendada probleem, kus kaamera ei lähe hulluks on suhteliselt lihtne. Määrame, mis piiridest ei tohi meie vertikaalnurk välja minna.
 
 ```
 //Maksimaalne vertikaalnurk
@@ -147,6 +147,6 @@ function restrictCameraY() {
 
 Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juhusliku nurga ~80 kraadi. Kui nüüd nurk on läinud üle piirnurga määrame talle meie poolt defineeritud maksimaalse nurga.
 
-Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
+_VOILA!_ Kaamera on täiesti kasutuskõlblik ja võimalik on seda hiirega juhtida.
 
 ## Uuri, mis on _Gimbal lock_.
