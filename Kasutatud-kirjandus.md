@@ -4,7 +4,7 @@ Joe Groff. _An intro to modern OpenGL. Chapter 1: The Graphics Pipeline_. Kasuta
 
 Khronos Group. _WebGL 1.0 API Quick Reference Card_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf
 
-Khronos Group. _The OpenGL ES Shading Language 1.0 Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas The OpenGL ES Shading Language 1.0 Specification
+Khronos Group. _The OpenGL ES Shading Language 1.0 Specification_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.khronos.org/files/opengles_shading_language.pdf
 
 Khronos Group. _Vertex Shader_. Kasutamise kuupäev 25. jaanuar 2015.a., allikas https://www.opengl.org/wiki/Vertex_Shader
 
