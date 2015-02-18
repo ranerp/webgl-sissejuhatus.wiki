@@ -56,6 +56,6 @@
   * [07 - Renderdamine tekstuurile](07-Renderdamine-tekstuurile)
   * [08 - Valgus](08-Valgus)
   * [09 - Lisaülesanded](09-Lisaülesanded)
-* [**Õppimise jätkamine**](Õppimise-jätkamine)
+* [**Alternatiivne materjal ja õppimise jätkamine**](Alternatiivne-materjal-ja-õppimise-jätkamine)
 * [Ülesannete vastused](Ülesannete-vastused)
 * [Kasutatud kirjandus](Kasutatud kirjandus)
