@@ -1,4 +1,4 @@
-Meie käsitlesime teemasid väga pinnapealselt. Kui teema väga huvitab ja on soov edasi areneda toome välja materjali, mida peaks kindlasti uurima. Materjal on kõik inglise keeles.
+Meie käsitlesime teemasid väga pinnapealselt. Kui teema väga huvitab ja on soov edasi areneda või meie loodud materjal ei olnud sobilik toome välja materjali, mida peaks kindlasti uurima. Materjal on kõik inglise keeles.
 
 Mõned väga paljudest raamatutest, mis tasub kätte võtta:
 
