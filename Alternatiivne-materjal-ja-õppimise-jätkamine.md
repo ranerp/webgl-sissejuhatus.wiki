@@ -18,6 +18,7 @@ Loomulikult on ka internetis saadaval väga palju head materjal:
 * Algajale - http://learningwebgl.com/
 * Algajale (süvitsi) - http://www.arcsynthesis.org/gltut/
 * Algajale - http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter01.html
+* Algajale ja edasijõudnule - http://www.learnopengl.com
 * Algajale ja edasijõudnule - http://www.opengl-tutorial.org/
 * Algajale ja edasijõudnule - http://ogldev.atspace.co.uk/index.html
 * Edasijõudnutele - http://developer.nvidia.com/GPUGems/gpugems_part01.html
