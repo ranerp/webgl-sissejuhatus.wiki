@@ -197,6 +197,9 @@ specularColor =  vec4(u_DirectionalLightColor, 0.0) * vec4(u_MaterialSpecularCol
 gl_FragColor = ambientColor + diffuseColor + specularColor;
 ```
 
+***
+
+
 
 
  
