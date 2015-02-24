@@ -28,7 +28,7 @@ APP.material = {
 };
 ```
 
-Valgusallikana kasutame suunatud valgust (_directional light_). Antud valgust on lihtne implementeerida. Samadel põhimõtetel on võimalik pärast poole implementeerida punktvalgus (_point light_) või rambivalgus (_spotlight_).
+Valgusallikana kasutame suunatud valgust (_directional light_). Antud valgust on lihtne implementeerida. Samadel põhimõtetel on võimalik pärast implementeerida punktvalgus (_point light_) või rambivalgus (_spotlight_).
 
 ### Materjal
 
