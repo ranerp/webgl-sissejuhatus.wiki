@@ -140,7 +140,7 @@ vec3 lightDirectionCameraSpace = (u_ViewMatrix * vec4(u_DirectionalLightDirectio
 vec3 lightDirectionNormal = normalize(lightDirectionCameraSpace);
 ```
 
-### Hajusastusfaktori leidimine
+### Hajusfaktori leidimine
 Hajusfaktori abil saame määrata hajusvärvuse (_diffuseColor_). Seda faktorit kasutades on tasapind, kuhu kiired langevad tervama nurga all eredam.
 
 Hajusfaktori (_diffuseFactor_) leiame järgnevalt:
