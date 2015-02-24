@@ -12,7 +12,7 @@ npm run lesson01
 ```
 
 ##Tipu värv
-Antud tunnis lisame tippudele ka värvused. Värvused viime tipuvarjundajasse samamoodi nagu positsiooni ehk tipuatribuudina.
+Selles tunnis lisame tippudele ka värvused. Värvused viime tipuvarjundajasse samamoodi nagu positsiooni ehk tipuatribuudina.
 
 **Tipuvarjundaja**
 ```
