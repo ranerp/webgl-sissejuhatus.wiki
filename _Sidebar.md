@@ -3,6 +3,7 @@
 * [Mõisted](Mõisted)
 * [WebGL tutvustus](WebGL-tutvustus)
 * [Kuidas õppida?](Kuidas-õppida%3F)
+* [Terminite ingliskeelsed vasted](Terminite-ingliskeelsed-vasted)
 * **Teooria**
    * **Matemaatika**
    * [Vektorid](Vektorid)
