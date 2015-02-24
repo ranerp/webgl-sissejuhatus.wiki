@@ -11,7 +11,7 @@
 npm run lesson05
 ```
 
-Aeg on meie objekt kaunistada tekstuuri, sest kuidas siis muidu. Antud tunnis käsitleme ka, kuidas luua 3D objekt.
+Aeg on meie objekt kaunistada tekstuuri, sest kuidas siis muidu. Selles tunnis käsitleme ka, kuidas luua 3D objekt.
 
 ## 3D objekt
 Praeguseks peaks juba arusaadav olema, et objektid koosnevad kolmnurkadest, mis koosnevad tippudest. Meil on vaja seega defineerida tipud selliselt, et nad moodustaksid kolmnurgad, mis omavahel moodustaksid mingi objekti.
@@ -102,7 +102,7 @@ Järgnevalt suundume **render()** meetodisse. Meil on atribuudid nüüd samas pu
 * Nihe 0 elemendist sinna, kuhu tahame viidata.
 
 ```
-//Seome tipupuhvri ja määrame, kus antud tipuatribuut asub antud massiivis.
+//Seome tipupuhvri ja määrame, kus tipuatribuut massiivis asub.
 GL.bindBuffer(GL.ARRAY_BUFFER, APP.vertexBuffer);
 GL.vertexAttribPointer(APP.a_Position, 3, GL.FLOAT, false, APP.vertexSize * 4, 0);
 GL.vertexAttribPointer(APP.a_TextureCoord, 2, GL.FLOAT, false, APP.vertexSize * 4, APP.vertexSize * 4 - 2 * 4);
