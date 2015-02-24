@@ -1,4 +1,4 @@
-Objektide renderdamiseks on vaja WebGL'le anda andmeid, mida saaks renderdada. Vajalik on defineerida ka protsess, kuidas antud andmeid kasutada ja defineerida, kuidas antud andmeid tõlgendada.
+Objektide renderdamiseks on vaja WebGL'le anda andmeid, mida saaks renderdada. Vajalik on defineerida protsess, kuidas andmeid kasutada ja defineerida, kuidas andmeid tõlgendada.
 
 ## Primitiivid
 Massiivis olevaid andmeid on võimalik tõlgendada mitut moodi. Tippude loend võib defineerida järgmiseid primitiive:
@@ -14,7 +14,7 @@ Oletame, et meil on massiiv tipuandmetega, kus 3 järjestikust tippu moodustavad
 
 `{ {1, 0, 0}, {1, 1, 0}, {0, 0, 1}, {1, 1, 1} }`
 
-Kui kasutada ainult antud andmeid võetakse tipud ette vasakult-paremale. Tavaliselt kasutatakse samal koordinaatidel asuvaid punkte mitmete kolmnurkade poolt ja andmed sellisel kujul võivad korduda. Andmemahu vähendamiseks saame kasutusele võtta elementide massiivi, mis viitab tippudele, millest moodustub üks kolmnurk.
+Kui kasutada neid andmeid, võetakse tipud ette vasakult-paremale. Tavaliselt kasutatakse samal koordinaatidel asuvaid punkte mitmete kolmnurkade poolt ja andmed sellisel kujul võivad korduda. Andmemahu vähendamiseks saame kasutusele võtta elementide massiivi, mis viitab tippudele, millest moodustub üks kolmnurk.
 
 `{ 1, 2, 3, 2, 2, 3}`
 
@@ -22,7 +22,7 @@ Võttes kasutusele elementide massiivi liigub mööda _pipeline_'i järgmised an
 
 `{ {1, 1, 0}, {0, 0, 1}, {1, 1, 1}, {0, 0, 1}, {0, 0, 0}, {1, 1, 1} }`
 
-Kui meil on sadu tuhandeid tippe, siis antud massiivi kasutades vähendame andmemahtu tunduvalt. Kui tavaliselt üks tipuatribuut on 32 baiti, siis elementide massiivis olev indeks on 2-4 baiti suur. Tavaliselt tipuatribuut koosneb järgnevatest osadest:
+Kui meil on sadu tuhandeid tippe, siis seda massiivi kasutades vähendame andmemahtu tunduvalt. Kui tavaliselt üks tipuatribuut on 32 baiti, siis elementide massiivis olev indeks on 2-4 baiti suur. Tavaliselt tipuatribuut koosneb järgnevatest osadest:
 ```
 { {1, 1, 0}, {1, 0, 0 }, {0.5, 0.5} }
 ```
