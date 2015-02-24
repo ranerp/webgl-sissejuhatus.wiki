@@ -28,7 +28,7 @@ Me tahame jätta mulje, et pilt mida me vaatame on ruumiline, kuigi tegelikult o
 
 Asume koodi kallale.
 
-Kuna meil on vaja igale tipule, mis saadetakse tipuvarjundajasse rakendata antud maatrikseid on meil vaja tipuvarjundajasse sisse viia mõningased muudatused. Esiteks on vaja defineerida ühtsed muutujad (_uniform_). Antud muutujatele on võimalik ligipääseda nii tipu- kui ka lagivarjundajast.
+Kuna meil on vaja igale tipule, mis saadetakse tipuvarjundajasse rakendata maatrikseid on meil vaja tipuvarjundajasse sisse viia mõningased muudatused. Esiteks on vaja defineerida ühtsed muutujad (_uniform_). Nendele muutujatele on võimalik ligipääseda nii tipu- kui ka lagivarjundajast.
 
 ```
 uniform mat4 u_ModelMatrix;
@@ -78,7 +78,7 @@ var cameraAt = [0, 0, 5];            //Asub maailmaruumis nendel koordinaatidel
 var lookAt = [0, 0, -1];             //Mis punkti kaamera vaatab. Paremakäe koordinaatsüsteemis on -z ekraani sisse
 var up = [0, 1, 0];                  //Vektor, mis näitab, kus on kaamera ülesse suunda näitav vektor
 
-//Kalkuleerime antud koordinaatide järgi kaameramaatriksi
+//Kalkuleerime koordinaatide järgi kaameramaatriksi
 mat4.lookAt(viewMatrix, cameraAt, lookAt, up);
 ```
 
@@ -94,7 +94,7 @@ var projectionMatrix = mat4.create();
  mat4.perspective(projectionMatrix, 45.0, GL.viewportWidth / GL.viewportHeight, 1.0, 1000.0);
 ```
 
-Projektsioonmaatriksi abil on võimalik meil tipud ette valmistada projekteerimiseks 2D ruumi. Antud maatriks iselooomustab meie tüvipüramiidi, mis defineerib meie ruumi, mida me näeme. Hetkel on vaatevälja nurk 45 kraadi, mis näeb suhteliselt sobilik välja. Antud maatriksi loomiseks on vaja määrata ka tüvipüramiidi lähim ja kaugem tasand, mis meil on **1.0** ja **1000.0**.
+Projektsioonmaatriksi abil on võimalik meil tipud ette valmistada projekteerimiseks 2D ruumi. See maatriks iselooomustab meie tüvipüramiidi, mis defineerib meie ruumi, mida me näeme. Hetkel on vaatevälja nurk 45 kraadi, mis näeb suhteliselt sobilik välja. Maatriksi loomiseks on vaja määrata ka tüvipüramiidi lähim ja kaugem tasand, mis meil on **1.0** ja **1000.0**.
 
 > Tasub olla ettevaatlik liiga suurte suhetega lähima ja kaugema tasandi vahel. Liiga suure suhte korral võib sügavusväärtuse asuda väga väga väikeses vahemikus - 0.999999 < z < 1.0.
 
