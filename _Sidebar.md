@@ -2,6 +2,7 @@
 * [Sissejuhatus](Sissejuhatus)
 * [Mõisted](Mõisted)
 * [WebGL tutvustus](WebGL-tutvustus)
+* [Kuidas õppida?](Kuidas-õppida)
 * **Teooria**
    * **Matemaatika**
    * [Vektorid](Vektorid)
