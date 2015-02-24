@@ -1,7 +1,7 @@
-Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi ehk ristkoordinaatide süsteemi, mille alternatiiviks oleks polaarne või sfääriline koordinaatsüsteem. Antud süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
+Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi ehk ristkoordinaatide süsteemi, mille alternatiiviks oleks polaarne või sfääriline koordinaatsüsteem. Nende süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
 
 ## Polaarne koordinaatsüsteem
-Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. Antud süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Antud telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib antud telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
+Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. See süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
 
 Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmiselt:
 * Vaata polaartelje osutamise suunas, ise asudes lähtepunktis.
@@ -13,12 +13,12 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 
 **Joonis 1** Polaarne koordinaatsüsteem
 
-Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Antud fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, mille lahendab atan2 meetod).
+Võrreldes Cartesian'i süsteemiga eksisteerib polaar koordinaatsüsteemis selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia Cartesian'i süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate Cartesian'i süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, mille lahendab atan2 meetod).
 
 ## Sfääriline koordinaatsüsteem
-Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Antud süsteemis on kaks telge: horisontaalne polaartelg, mis osutab Cartesian'i koordinaatsüsteemis positiivse x-telje suunas ja vertikaal polaartelg, mis osutab positiivse y-telje suunas.
+Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Selles süsteemis on kaks telge: horisontaalne polaartelg, mis osutab Cartesian'i koordinaatsüsteemis positiivse x-telje suunas ja vertikaal polaartelg, mis osutab positiivse y-telje suunas.
 
-Punkti määramiseks antud ruumis tuleb läbida järgmised sammud:
+Punkti määramiseks selles ruumis tuleb läbida järgmised sammud:
 * Seisa lähtepunktis ja vaata suunas, kuhu näitab horisontaalne polaartelg. Vertikaaltelg osutab jalgadest peani.
 * Siruta käsi välja samas suunas, kuhu näitab vertikaaltelg ehk otse ülesse.
 * Liigu vastupäeva horisontaalnurga võrra.
@@ -26,7 +26,7 @@ Punkti määramiseks antud ruumis tuleb läbida järgmised sammud:
 * Liigu raadiuse võrra käega osutatud suunas.
 * EUREKA! Oled kohal.
 
-Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse, sest ka antud süsteemis esineb _alias_. Tuleb kasutada ka **atan2** meetodit.
+Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse, sest ka selles süsteemis esineb _alias_. Tuleb kasutada ka **atan2** meetodit.
 
 ![Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
 
@@ -64,9 +64,9 @@ z = dcos(p) = rcos(h)cos(p)
 * http://mathinsight.org/spherical_coordinates
 
 ## Ülesanded
-1. Polaarses koordinaatsüsteemis on antud paar **(2.0, 60°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
-1. Ristkoordinaatide süsteemis on antud koordinaadid **(0, 5.0)**. Arvuta vastavad koordinaadid polaarses koordinaatsüsteemis.
-1. Sfäärilises koordinaatsüsteemis on antud kolmik **(5.0, 45°, 90°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
-1. Ristkoordinaatide süsteemis on antud koordinaadid **(5.0, 4.0, 3.0)**. Arvuta vastavad koordinaadid sfäärilises koordinaatsüsteemis.
+1. Polaarses koordinaatsüsteemis on defineeritud paar **(2.0, 60°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
+1. Ristkoordinaatide süsteemis on defineeritud koordinaadid **(0, 5.0)**. Arvuta vastavad koordinaadid polaarses koordinaatsüsteemis.
+1. Sfäärilises koordinaatsüsteemis on defineeritud kolmik **(5.0, 45°, 90°)**. Arvuta vastavad koordinaadid ristkoordinaatide süsteemis.
+1. Ristkoordinaatide süsteemis on defineeritud koordinaadid **(5.0, 4.0, 3.0)**. Arvuta vastavad koordinaadid sfäärilises koordinaatsüsteemis.
 
 [Vastused](Ülesannete-vastused#polaarne-ja-sfääriline-koordinaatsüsteem)  
