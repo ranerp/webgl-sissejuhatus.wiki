@@ -1,6 +1,6 @@
 **Veenduge, et teie veebilehitseja toetab WebGL'i** - http://webglreport.com/
 
-Antud materjalis kasutame serverina Node.js'i, kuid võimalik on kasutada ka ükskõik, millist muud serverit.
+Selles materjalis on võimalik lähtekoodiga tegelemiseks kasutada Apache serverit või NodeJS serverit.
 
 > Näidete jooksutamiseks Apache serveris kopeerida kausta **builds** sisu oma **www** kataloogi.
 
