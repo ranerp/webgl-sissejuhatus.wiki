@@ -30,6 +30,8 @@ Mudelis ei võta me arvesse mitteotsest valgust ja arvestame vaid kiirtega, mis 
 
 Arvutuseks kasutatav valem on järgmine: **lõppvalgus = küllastunud + hajus + emiteeriv + peegelduv**
 
+> · tähistab vektorite skalaarkorrutist
+
 **küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>)max(n·l, 0)**
 
 **hajus = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
