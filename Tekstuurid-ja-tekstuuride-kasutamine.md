@@ -37,10 +37,10 @@ GL.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
 GL.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
 ```
 
-* **TEXTURE_MAG_FILTER** - Tekstuuri suurendamist nimetatakse _MAG - magnification_. Antud konstandiga on võimalik määrata, mis funktsiooni kasutada, kui tasapind, kus tekstuur asub on suurem, kui tegelikult tekstuur ise.
-* **TEXTURE_MIN_FILTER** - Tekstuuri vähendamist nimetatakse _MIN - minification_. Antud konstandiga on võimalik määrata, mis funktsiooni kasutada, kui tasapind on väiksem, kui kasutatud tekstuur.
-* **LINEAR** - Kui anname mingid tekstuuri koordinaadid, siis värv saadakse antud funktsioonist nii, et võetakse kaalutud keskmine kõikide ümbritsevate pikslite vahel (interpoleeritakse).
-* **NEAREST** - Kõige kiirem ja kõige halvem kvaliteet. Tekstuurilt võetakse värv, mis on kõige lähemal antud koordinaatidele.
+* **TEXTURE_MAG_FILTER** - Tekstuuri suurendamist nimetatakse _MAG - magnification_. Selle konstandiga on võimalik määrata, mis funktsiooni kasutada, kui tasapind, kus tekstuur asub on suurem, kui tegelikult tekstuur ise.
+* **TEXTURE_MIN_FILTER** - Tekstuuri vähendamist nimetatakse _MIN - minification_. Selle konstandiga on võimalik määrata, mis funktsiooni kasutada, kui tasapind on väiksem, kui kasutatud tekstuur.
+* **LINEAR** - Kui anname mingid tekstuuri koordinaadid, siis värv saadakse funktsioonist nii, et võetakse kaalutud keskmine kõikide ümbritsevate pikslite vahel (interpoleeritakse).
+* **NEAREST** - Kõige kiirem ja kõige halvem kvaliteet. Tekstuurilt võetakse värv, mis on kõige lähemal meie poolt defineeritud koordinaatidele.
 
 Samuti on võimalik määrata, mida teeb tekstuur, kui ta mingi objekti tasapinnale viia.
 
@@ -59,7 +59,7 @@ gl.texParameterf(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
 **Joonis 2** REPEAT ja CLAMP. Allikas: _3D Math Primer for Graphics and Game Development_
 
 ## _Mipmapping_
-Võimalik on kasutada tehnikat _mipmapping_, mis loob meie peamisest tekstuurist väiksemad koopiad. Antud tehnika parandab renderdamiskiirust ja vigu, mis võib juhtuda, kui objekt on kaugel ja taspind, kus tekstuur asub, on väike. Kui meil on saadaval väiksemad versioonid tekstuurist, on meil võimalik kasutada järgnevaid filterid:
+Võimalik on kasutada tehnikat _mipmapping_, mis loob meie peamisest tekstuurist väiksemad koopiad. See tehnika parandab renderdamiskiirust ja vigu, mis võib juhtuda, kui objekt on kaugel ja taspind, kus tekstuur asub, on väike. Kui meil on saadaval väiksemad versioonid tekstuurist, on meil võimalik kasutada järgnevaid filterid:
 
 * **NEAREST_MIPMAP_NEAREST** - Võtab lähima _mip_ taseme ja sellelt lähima naaberpiksli.
 * **NEAREST_MIPMAP_LINEAR** - Teostab _mip_ tasemete vahel interpoleerimise ja võtab tulemusest lähima naaberpiksli.
