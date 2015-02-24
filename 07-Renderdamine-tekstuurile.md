@@ -12,11 +12,11 @@ npm run lesson07
 ```
 
 ## Renderdamine tekstuurile
-> Kasutame _WEBGL_depth_texture_ laiendust. Kui leiad, et veebilehitseja ei toeta antud laiendust ürita kasutada Chrome veebilehitsejat. Võimalik on sisse lülitada ka kõik eksperimentaalsed WebGL laiendused. Liigu aadressile _chrome://flags/#enable-webgl-draft-extensions_ ja aktiveeri laiendused.
+> Kasutame _WEBGL_depth_texture_ laiendust. Kui leiad, et veebilehitseja ei toeta seda laiendust ürita kasutada Chrome veebilehitsejat. Võimalik on sisse lülitada ka kõik eksperimentaalsed WebGL laiendused. Liigu aadressile _chrome://flags/#enable-webgl-draft-extensions_ ja aktiveeri laiendused.
 
 Loome rakenduse, kus kasutame tekstuuri renderdamiseks sama stseeni, kuid erinevaid maatrikseid. Peastseenis on võimalik kaameraga liikuda. Stseenis, mis renderdatakse tekstuurile on kaamera paigal ja liigub objekt ümber oma x-telje.
 
-Järgnevalt räägime, kuidas renderdada tekstuurile. Meil on selge, et pikslivarjundajast kirjutatakse väärtused kaadripuhvrisse. Kaadripuhver sisaldab erinevaid puhvreid, mis hoiavad näiteks piksli värvust ja piksli sügavust. Kui me ise kontekstiga mingit kaadripuhvrit ei seo, siis renderdamise järjekorras kirjutatakse väärtused vaikimisi määratud kaadripuhvrisse. Antud puhvrit kasutades toimubki _Canvas_ elemendile renderdamine.
+Järgnevalt räägime, kuidas renderdada tekstuurile. Meil on selge, et pikslivarjundajast kirjutatakse väärtused kaadripuhvrisse. Kaadripuhver sisaldab erinevaid puhvreid, mis hoiavad näiteks piksli värvust ja piksli sügavust. Kui me ise kontekstiga mingit kaadripuhvrit ei seo, siis renderdamise järjekorras kirjutatakse väärtused vaikimisi määratud kaadripuhvrisse. Seda puhvrit kasutades toimubki _Canvas_ elemendile renderdamine.
 
 Valmis rakenduse **tsükkel** toimub järgmiselt:
 
@@ -25,7 +25,7 @@ Valmis rakenduse **tsükkel** toimub järgmiselt:
 1. Renderdame tekstuurile.
 1. Renderdame stseeni _canvas_ elemendile, kus kasutame objekti tekstuurina eelpool renderdatud tekstuuri.
 
-Meil on võimalus luua ka mingi muu kaadripuhver, kuhu me saaksime renderdada. Esiteks kirjutame kaadripuhvrisse värvuse, mistõttu on meil vaja kaadripuhvriga siduda tekstuur. Ainult tekstuurist ei piisa, sest otsus, kas värvus kirjutatakse puhvrisse või mitte, sõltub sellest, kas antud piksli sügavus on väiksem kui eelmise piksli oma puhvris. Vaja on luua sügavuspuhver, kuhu antud värvi sügavus paigutada. Kui värvus- ja sügavuspuhver on kaadripuhvriga seotud on meil võimalik seda renderdamisel kasutada. Enne renderdamist tuleb muidugi kaadripuhver kontekstiga siduda.
+Meil on võimalus luua ka mingi muu kaadripuhver, kuhu me saaksime renderdada. Esiteks kirjutame kaadripuhvrisse värvuse, mistõttu on meil vaja kaadripuhvriga siduda tekstuur. Ainult tekstuurist ei piisa, sest otsus, kas värvus kirjutatakse puhvrisse või mitte, sõltub sellest, kas piksli sügavus on väiksem kui eelmise piksli oma puhvris. Vaja on luua sügavuspuhver, kuhu värvi sügavus paigutada. Kui värvus- ja sügavuspuhver on kaadripuhvriga seotud on meil võimalik seda renderdamisel kasutada. Enne renderdamist tuleb muidugi kaadripuhver kontekstiga siduda.
 
 ### Kaadripuhvri initsialiseerimine
 Kaadripuhvri loomine toimub meetodis **setupFrameBuffer()**.
@@ -39,7 +39,7 @@ APP.frameBuffer.width = 512;
 APP.frameBuffer.height = 512;
 ```
 
-Järgmiseks loome tekstuuri, kuhu salvestame värvid. Kui me antud tekstuurile renderdame on meil pärast võimalik seda kasutada mingi muu objekti peal. Niiviisi on objekti peal liikuv pilt (ekraan). Seekord kasutame tekstuuril _mipmapping tehnikat_, mis parandab kvaliteeti.
+Järgmiseks loome tekstuuri, kuhu salvestame värvid. Kui me sellele tekstuurile renderdame, on meil pärast võimalik seda kasutada mingi muu objekti peal. Niiviisi on objekti peal liikuv pilt (ekraan). Seekord kasutame tekstuuril _mipmapping tehnikat_, mis parandab kvaliteeti.
 
 ```
 //Loome värvuspuhvri, mis hoiab piksleid
@@ -51,7 +51,7 @@ GL.texParameteri(GL.TEXTURE_2D, GL.TEXTURE_MIN_FILTER, GL.LINEAR_MIPMAP_NEAREST)
 GL.generateMipmap(GL.TEXTURE_2D);
 ```
 
-Vaja on luua ka sügavuspuhver, milleks kasutame renderdamispuhvrit. Antud puhvri on võimalik siduda, vaid kaadripuhvriga. Sinna ei ole võimalik tavalisel moel andmeid saata. Sügavuspuhvris olevad arvud peavad olema võimelised sälitima rohkem informatsiooni, mistõttu kasutame _GL_DEPTH_COMPONENT16_ tüüpi.
+Vaja on luua ka sügavuspuhver, milleks kasutame renderdamispuhvrit. Seda puhvrit on võimalik siduda vaid kaadripuhvriga. Sinna ei ole võimalik tavalisel moel andmeid saata. Sügavuspuhvris olevad arvud peavad olema võimelised sälitima rohkem informatsiooni, mistõttu kasutame _GL_DEPTH_COMPONENT16_ tüüpi.
 
 ```
 //Loome sügavuspuhvri, mis hoiab pikslite sügavusi
@@ -63,7 +63,7 @@ GL.renderbufferStorage(GL.RENDERBUFFER, GL.DEPTH_COMPONENT16, APP.frameBuffer.wi
 Lõpetuseks seome loodud hoidlad kaadripuhvriga. Hea tava on ka kõik kasutatud puhvrid kontekstist lahtu siduda, kui nendega on asjatoimetused tehtud.
 
 ```
-//Seome värvi- ja sügavuspuhvri antud kaadripuhvriga
+//Seome värvi- ja sügavuspuhvri kaadripuhvriga
 GL.framebufferTexture2D(GL.FRAMEBUFFER, GL.COLOR_ATTACHMENT0, GL.TEXTURE_2D, APP.FBColorTexture, 0);
 GL.framebufferRenderbuffer(GL.FRAMEBUFFER, GL.DEPTH_ATTACHMENT, GL.RENDERBUFFER, APP.FBDepthBuffer);
 
@@ -120,7 +120,7 @@ function updateObject() {
 ```
 
 ## Tekstuuri renderdamine
-Tekstuuri renderdame meetodis **renderToTexture()**.  Antud meetod on väga sarnane eelmise tunni omale. Esiteks on meil vaja igakord enne renderdamist määrata õige vaateakna suurus.
+Tekstuuri renderdame meetodis **renderToTexture()**.  See meetod on väga sarnane eelmise tunni omale. Esiteks on meil vaja igakord enne renderdamist määrata õige vaateakna suurus.
 
 ```
 //Määrame õige vaateakna suuruse
@@ -136,7 +136,7 @@ GL.uniformMatrix4fv(APP.u_ViewMatrix, false, APP.textureViewMatrix);
 GL.uniformMatrix4fv(APP.u_ProjectionMatrix, false, APP.textureProjectionMatrix);
 ```
 
-Kõige suurem muutus on kindlasti see, et pärast renderdamist seome tekstuuri, kuhu renderdasime kontekstiga ja loome antud tekstuurist väiksemad versioonid.
+Kõige suurem muutus on kindlasti see, et pärast renderdamist seome tekstuuri, kuhu renderdasime, kontekstiga ja loome sellest tekstuurist väiksemad versioonid.
 
 ```
 GL.bindTexture(GL.TEXTURE_2D, APP.FBColorTexture);
@@ -145,7 +145,7 @@ GL.bindTexture(GL.TEXTURE_2D, null);
 ```
 
 ## Stseeni renderdamine
-Stseeni renderdamine toimub loomulikult **render()** meetodis. Ainuke asi, mis on muutunud eelmise tunniga on see, et objekti peal ei kasuta pilti, vaid antud tekstuuri, mille eelpool renderdasime. Seega tuleb vahetada vaid muutuja.
+Stseeni renderdamine toimub loomulikult **render()** meetodis. Ainuke asi, mis on muutunud eelmise tunniga on see, et objekti peal ei kasuta pilti, vaid tekstuuri, mille eelpool renderdasime. Seega tuleb vahetada vaid muutuja.
 
 ```
 //Aktiveerime ja määrame tekstuuri
