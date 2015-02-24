@@ -1,14 +1,14 @@
 Vektor on massiiv numbritega. Vektoris olevate numbrite arv tähistab vektori dimensiooni.  Geomeetriliselt võib vektorit vaadata kui suunatud sirglõikku, millel on pikkus ja suund.
-* Vektori _pikkus_ näitab antud lõigu pikkust. Pikkus on skalaar.
+* Vektori _pikkus_ näitab selle lõigu pikkust. Pikkus on skalaar.
 * Vektori _suund_ näitab, mis suunas vektor ruumis näitab.
 
 > Skalaar on tavaline arv. Näiteks kiirus 1000 km/h või kaal 67 kg on skalaarväärtused.
 
-Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vektoriga defineerime (vaata joonist 3). Oletame, et meil on vektor **(0, 1)**. Antud vektorit võime tõlgendada mitut moodi:
-* Antud vektor võib olla suunavektor. Näiteks võib osutada, mis suunas tuul puhub. Joonistades vektori näiteks kaardi peale, millel on x- ja y-telg, näeme, et vektor osutab põhja ja seega tuul puhub lõunast põhja ehk tegu on lõunatuulega.
+Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vektoriga defineerime (vaata joonist 3). Oletame, et meil on vektor **(0, 1)**. Seda vektorit võime tõlgendada mitut moodi:
+* Vektor võib olla suunavektor. Näiteks võib osutada, mis suunas tuul puhub. Joonistades vektori näiteks kaardi peale, millel on x- ja y-telg, näeme, et vektor osutab põhja ja seega tuul puhub lõunast põhja ehk tegu on lõunatuulega.
 * Sama vektor võib näidata ka nihutamist 1 ühiku võrra mööda y-telge. Olles punktis (2, 2) ja liikudes 1 ühiku võrra mööda y-telge, satume koordinaatidele (2, 3).
-* Antud vektor võib olla ka üks baasvektoritest ristkoordinaatide süsteemis.
-* Vektor võib tähistada punkti süsteemis. Antud vektorit võib vaadelda ka kui nihutamist ristkoordinaatide süsteemi (0, 0) punktist. Kasutades eelpool antud vektorit (0, 1), liigume kõigepealt 0 ühiku võrra mööda x-telge ja 1 ühiku võrra mööda y-telge, sattudes koordinaatidele (0, 1).    
+* Vektor võib olla ka üks baasvektoritest ristkoordinaatide süsteemis.
+* Vektor võib tähistada punkti süsteemis. Vektorit võib vaadelda ka kui nihutamist ristkoordinaatide süsteemi (0, 0) punktist. Kasutades eelpool defineeritud vektorit (0, 1), liigume kõigepealt 0 ühiku võrra mööda x-telge ja 1 ühiku võrra mööda y-telge, sattudes koordinaatidele (0, 1).    
 
 ![2D vektorid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vector.png)
 
@@ -38,7 +38,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
   ```
 * **Vektorite lahutamine**
 
-  Lahutamine on antikommutatiivne. vektor A - B osutab vastasuunas vektorile B - A. Antud tehte abil on võimalik leida kaugus või suund kahe vektori vahel.
+  Lahutamine on antikommutatiivne. vektor A - B osutab vastasuunas vektorile B - A. Tehte abil on võimalik leida kaugus või suund kahe vektori vahel.
   ```
   A = (3, 1)
   B = (4, 2)
@@ -52,7 +52,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 * Vektorite skalaarkorrutis
 
-  Skalaarkorrutise abil on võimalik üks vektor projekteerida teisele vektorile (vt joonist 3). Ühikvektorite skalaarkorrutamisel on võimalik leida ka nurk nende vahel. Antud teemast räägime pikemalt [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel) peatükis.
+  Skalaarkorrutise abil on võimalik üks vektor projekteerida teisele vektorile (vt joonist 3). Ühikvektorite skalaarkorrutamisel on võimalik leida ka nurk nende vahel. Teemast räägime pikemalt [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel) peatükis.
   ```
   A = (2, 1)
   B = (3, 1)
