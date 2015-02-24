@@ -17,7 +17,7 @@ Kasutame Node.js'i ja tema järgnevaid mooduleid:
 1. Vaja on seadistada teekond, kus Node.js täideviiv programm asub:
     * _Control Panel\System and Security\System\Advanced System Settings\Environment Variables_
     * Leida sealt _System variables\Path_
-    * Antud muutujasse lisada Node.js installeerimise asukoht (nt _C:\Program Files (x86)\nodejs\;_)
+    * Sellesse muutujasse lisada Node.js installeerimise asukoht (nt _C:\Program Files (x86)\nodejs\;_)
 
 ## Node.js installeerimine Linux'is
 Uurige aadressilt https://github.com/joyent/node/wiki/installing-node.js-via-package-manager
@@ -34,11 +34,11 @@ Uurige aadressilt https://github.com/joyent/node/wiki/installing-node.js-via-pac
 * _dir_ - Kaustasisu vaatamine
 
 ## Node.js moodulite installeerimine
-Kui on alla tõmmatud lähtekood ja installeeritud Node.js tuleb liikuda kausta, kus antud lähtekood asub.
+Kui on alla tõmmatud lähtekood ja installeeritud Node.js tuleb liikuda kausta, kus lähtekood asub.
 
 > cd C:/prog/webglstudy
 
-Meie projektis asub **package.json** fail, mis sisaldab informatsiooni erinevate moodulite kohta, mida antud projekt vajab. Installeerimiseks anname käsurealt järgmise käsu:
+Meie projektis asub **package.json** fail, mis sisaldab informatsiooni erinevate moodulite kohta, mida projekt vajab. Installeerimiseks anname käsurealt järgmise käsu:
 ```
 npm install
 ```
@@ -66,7 +66,7 @@ npm run lesson01
 
 ```
 
-Antud skripte kasutades on võimalik **lessons** kataloogis muudatusi sisse viia ja veebilehitsejat värskendades kohe ka muudatusi märgata.
+Neid skripte kasutades on võimalik **lessons** kataloogis muudatusi sisse viia ja veebilehitsejat värskendades kohe ka muudatusi märgata.
 
 > Lõpetamiseks kasutada **CTRL** + **C** klahvikombinatsiooni.
 
