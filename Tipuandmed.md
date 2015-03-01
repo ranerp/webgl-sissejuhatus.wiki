@@ -1,4 +1,6 @@
-Objektide renderdamiseks on vaja WebGL'le anda andmeid, mida saaks renderdada. Vajalik on defineerida protsess, kuidas andmeid kasutada ja defineerida, kuidas andmeid tõlgendada.
+Objektide renderdamiseks on vaja WebGL'le anda andmeid, mida saaks renderdada. Vajalik on defineerida protsess, kuidas andmeid kasutada ja defineerida, kuidas andmeid tõlgendada. WebGL API't kasutava programmeerija on see, kes defineerib ja omastab andmetele mõtte. Seega tuleb rakendust arendades otsustada, mida täpselt on vaja lahendada ja millist struktuuri kasutada.
+
+> Pea meeles! WebGL tegeleb renderdamise järjekorras vaid osaga, mida oleks käsitsi mõttetu teha. Võrreldes vana OpenGL API'ga ei oma ta mingit kontseptsiooni ruumist, valgusest, objektidest, vaid renderdab vaid seda, mis talle ette söödetakse. Seetõttu on meil olemas ka varjundajad, kus me saame vahepeal andmetega manipuleerime.
 
 ## Primitiivid
 Massiivis olevaid andmeid on võimalik tõlgendada mitut moodi. Tippude loend võib defineerida järgmiseid primitiive:
