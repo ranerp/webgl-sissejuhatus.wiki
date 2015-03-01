@@ -72,7 +72,7 @@ Hakka lahendama praktika viimases peatükis välja toodud [lisaülesandeid](09-L
 
 ### Samm 5 või 4
 
-Loe välja toodud  [alternatiivseid või jätkamiseks mõeldud materjale](Alternatiivne-materjal-ja-õppimise-jätkamine)  
+Loe välja toodud  [alternatiivseid või jätkamiseks mõeldud materjale](Alternatiivne-materjal-ja-õppimise-jätkamine).  
 
 
 
