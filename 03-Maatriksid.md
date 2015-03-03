@@ -129,7 +129,7 @@ GL.uniformMatrix4fv(u_ProjectionMatrix, false, projectionMatrix);
 
 ***
 
-Maatriksite abil määrasime objektile uue asukoha maailmas. Määrasime ka asukoha, kust me objekti vaatama. Perspektiivi ja vaatenurga tõttu on kaamera meist kaugemal ja ei täida enam tervet ekraani.
+Maatriksite abil määrasime objektile uue asukoha maailmas. Määrasime ka asukoha, kust me objekti vaatama. Perspektiivi ja vaatenurga tõttu on objekt justkui kaugemal ja ei täida enam tervet ekraani.
 
 ![Maatriksite kasutamise lõpptulemus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson03.PNG)
 
