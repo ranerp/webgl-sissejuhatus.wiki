@@ -106,8 +106,11 @@ Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et kolmnurk täid
 ```
 
 ***
+Käivitades näeme staatilist rohelist kolmnurka, mis täidab terve elemendi.
 
 ![Roheline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson00.PNG)
+
+**Joonis 1** Roheline kolmnurk
 
 ##Ülesanded
 1. Muuda pikslivarjundajas (_fragment.shader_) kolmnurga värvus punaseks.
