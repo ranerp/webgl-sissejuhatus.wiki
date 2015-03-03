@@ -59,11 +59,11 @@ Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige v
 
 ***
 
-Käivitades rakenduse ilmub ekraanile kena värviline nelinurk, milles olevad pikslid on interpoleeritud.
+Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk, milles olevad pikslid on interpoleeritud.
 
-![Värviline nelinurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson02.png)
+![Värviline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson01.png)
 
-**Joonis 1** Värviline nelinurk
+**Joonis 1** Värviline kolmnurk
 
 ##Ülesanded
 1. Uuri sügavamalt, mida iga meetod teeb.
