@@ -125,7 +125,13 @@ Võtame kõik etapid kokku:
     * Objekti liigutamine _updateObject()_
   * Renderdamine _render()_   
 
+***
 
+Rakendust käivitades liigub objekt ümber oma x-telje ja kaamera ümber objekti. Üks kaader liikumist võib olla selline nagu näidatud jooniselt 1.
+
+![Kaader liikumisest](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson04.PNG)
+
+**Joonis 1** Kaader liikumisest
 
 
 
