@@ -15,7 +15,7 @@ Terminid on alfabeedilises järjekorras.
 * **perspektiivi projekteerimine - perspective projection**: _3D ruumis paikneva tipu 2D ruumi viimine._
 * **pikslivarjundaja - fragment shader (OpenGL), pixel shader (Direct3D)**: _Varjundaja, kus teostatakse arvutusi kolmnurgas paiknevate pikslite/fragmentide peal_
 * **puhver - buffer**: _GPU's paiknev mäluhulk, mingite andmetega_
-* **projektsioonmaatriks - projection matrix, clip matrix*: _Maatriks, millega tipud pügamisruumi viia ja neid pügamiseks ette valmistada_
+* **projektsioonmaatriks - projection matrix, clip matrix**: _Maatriks, millega tipud pügamisruumi viia ja neid pügamiseks ette valmistada_
 * **pügamisruum - clip space**: _Pügamisruumi defineerib tüvipüramiid või risttahukas ja selle abil on võimalik määrata, mis objektid paiknevad meie poolt vaadeldud ruumis_
 * **renderdamise järjekord - graphics pipeline, WebGL pipeline, OpenGL pipeline**: _Samm etappe, mis renderdamiseks läbitakse_
 * **tipp - vertex**: _kolme- või kahemõõtmeline punkt mingis ruumis_
