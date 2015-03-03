@@ -150,5 +150,14 @@ function restrictCameraY() {
 Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juhusliku nurga ~80 kraadi. Kui nüüd nurk on läinud üle piirnurga määrame talle meie poolt defineeritud maksimaalse nurga.
 
 _VOILA!_ Kaamerat on võimalik juhtida.
+
+***
+
+Kaameraga saame vaadata objekti igast küljest. Kui kasutada rullikut ja objektile lähedale minna, on näha, et osa objektist pügatakse ära, sest kolmnurgad ei asetse tüvipüramiidis.
+
+![Pügatud kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson06.PNG)
+
+**Joonis 1** Pügatud kolmnurk
+
 ## Ülesanne
 * Uuri, mis on _Gimbal lock_!
