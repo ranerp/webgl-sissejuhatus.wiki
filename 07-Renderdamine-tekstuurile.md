@@ -153,3 +153,11 @@ GL.activeTexture(GL.TEXTURE0);
 GL.bindTexture(GL.TEXTURE_2D, APP.FBColorTexture);
 GL.uniform1i(APP.u_Texture, 0);
 ```
+
+***
+
+Renderdades ühe stseeni tekstuurile saame antud tekstuuri kasutada teise objekti peal. Me kasutasime tekstuuri, et sinna stseen renderdada, kuid tekstuuri võib kasutada ükskõik, mis andmete salvestamiseks.
+
+![Renderdamine tekstuurile](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson07.PNG)
+
+**Joonis 1** Renderdamine tekstuurile
