@@ -105,6 +105,12 @@ Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et kolmnurk täid
  Ülemine parem nurk: (1, 1)
 ```
 
+***
+
+![Roheline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson00.PNG)
+
+**Joonis 1** Esimene kolmnurk
+
 ##Ülesanded
 1. Muuda pikslivarjundajas (_fragment.shader_) kolmnurga värvus punaseks.
 1. Muuda tipuandmeid nii, et tekiks nelinurk. Nelinurk koosneb kuuest tipust, kus kolmnurkade kaks tippu on samadel koordinaatidel.
