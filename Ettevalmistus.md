@@ -47,7 +47,6 @@ Teine võimalus on installeerida moodulit ka globaalselt, et neid oleks võimali
 ```
 npm install -g browserify
 npm install -g watchify
-npm install -g nodemon
 ```
 
 > Kui kasutad mooduleid Javascript failis _require('express')_, siis installeerida lokaalselt. Kui plaan on kasutada mooduleid käsurealt, siis installeerida globaalselt.
