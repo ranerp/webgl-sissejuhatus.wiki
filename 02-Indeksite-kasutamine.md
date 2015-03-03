@@ -42,9 +42,11 @@ GL.drawElements(GL.TRIANGLES, indexBuffer.numberOfIndexes, GL.UNSIGNED_SHORT, 0)
 
 ***
 
-Seekord määrame indeksite abil nelinurga ja ekraanile tuleb värviline nelinurk.
+Seekord määrame indeksite abil kahest kolmnurgast koosneva nelinurga, mistõttu näeme ekraanil värvilist nelinurka.
 
 ![Värviline nelinurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson02.png)
+
+**Joonis 1** Värviline nelinurk
 
 ##Ülesanded
 1. Miks on komplekssete stseenide renderdamisel parem kasutada indekseid?
