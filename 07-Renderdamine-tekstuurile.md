@@ -161,3 +161,8 @@ Renderdades ühe stseeni tekstuurile saame antud tekstuuri kasutada teise objekt
 ![Renderdamine tekstuurile](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson07.PNG)
 
 **Joonis 1** Renderdamine tekstuurile
+
+## Ülesanded
+1. Kasuta tekstuuri renderdamisel enda loodud püramiidi.
+1. Renderda tekstuurile hoopis kuup ja püramiidile eelpool renderdatud tekstuur.
+1. Loo uued objektid ja uus stseen. Renderda antud stseen tunnis olevale kuubile.
