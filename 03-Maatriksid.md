@@ -127,7 +127,13 @@ GL.uniformMatrix4fv(u_ViewMatrix, false, viewMatrix);
 GL.uniformMatrix4fv(u_ProjectionMatrix, false, projectionMatrix);
 ```
 
+***
 
+Maatriksite abil määrasime objektile uue asukoha maailmas. Määrasime ka asukoha, kust me objekti vaatama. Perspektiivi ja vaatenurga tõttu on kaamera meist kaugemal ja ei täida enam tervet ekraani.
+
+![Maatriksite kasutamise lõpptulemus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson03.PNG)
+
+**Joonis 1** Maatriksite kasutamise lõpptulemus
 
 ## Ülesanded
 1. Enne meetodit **mat4.translate()** kutsumist mudelmaatriksi peal, kasuta ka **mat4.rotateZ()** ja pööra objekti 45 kraadi. Ei kasutata kraade, vaid radiaane. Pi ehk ~3.141 on 180 kraadi. 
