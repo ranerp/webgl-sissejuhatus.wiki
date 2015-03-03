@@ -172,5 +172,5 @@ Me defineerisime 3D objekti, mis tekitab illusiooni tahkest objektist, mis tegel
 1. Muuda tekstuuri koordinaate ja vaata, mis juhtub.
 1. Muuda tippude koordinaate ja vaata, mis juhtub.
 1. Kasuta endale sobivat tekstuuri.
-1. Loo kuubi kõrvale püramiid ja pane see mingis suunas liikuma. Kasuta püramiidi peal erinevat tekstuuri.
+1. Loo kuubi kõrvale püramiid ja pane see mingis suunas liikuma. Kasuta püramiidi peal teistsugust tekstuuri.
 1. Kasuta ühe objekti peal mitut erinevat tekstuuri. 
