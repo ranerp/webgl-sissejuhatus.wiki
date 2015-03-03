@@ -12,7 +12,7 @@ Terminid on alfabeedilises järjekorras.
 * **maailmaruum - world space**: _Süsteem, kus kõik objektid ja kaamerad paiknevad_
 * **mudelmaatriks - model matrix, object matrix**: _Maatriks, millega viia objekt või mudel maailmaruumi_
 * **normaliseeritud seadme ruum - normalized device coordinates**: _Ruum, kus kõik koordinaadid on normaliseeritud_
-* **objektruum - object space**: _Süsteem, kus objekti tippude koordinaadid_
+* **objektruum - object space**: _Süsteem, kus objekti tipud suhtes üksteisega paiknevad_
 * **perspektiivi projekteerimine - perspective projection**: _3D ruumis paikneva tipu 2D ruumi viimine._
 * **pikslivarjundaja - fragment shader (OpenGL), pixel shader (Direct3D)**: _Varjundaja, kus teostatakse arvutusi kolmnurgas paiknevate pikslite/fragmentide peal_
 * **puhver - buffer**: _GPU's paiknev mäluhulk, mingite andmetega_
