@@ -10,7 +10,6 @@ Kasutame Node.js'i ja tema järgnevaid mooduleid:
 * **Node.js** http://nodejs.org/ - Node.js abil on võimalik luua sündmuspõhist, kerget ja efektiivset serverirakendust. 
 * **Browserify** http://browserify.org/ - Võimaldab meil kasutada **require()** meetodit, millega erinevad moodulid sisse laadida.
 * **Watchify** https://github.com/substack/watchify - Lähtekoodi muudatuste korral kompileerib koodi uuesti.
-* **Nodemon** https://github.com/remy/nodemon - Serveris tehtud muudatuste korral taaskäivitatakse server.
 
 ## Node.js installeerimine Windows'is
 1. Laadige alla ja installeerige Node.js.
