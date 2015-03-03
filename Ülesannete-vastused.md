@@ -90,6 +90,8 @@
 
 # 08 - Valgus
 1. Muuda ja vaata!
+1. Kasuta lihtsalt elementi _input_ või tee hoopiski kerimisriba. Elemendile on vaja lisada kuularid. Vaja on muuta muutujat _APP.material_.
+1. Vaja on muuta muutujaid _APP.directionalLight_ ja _APP.textureDirectionalLight_. 
 1. Kaameraruumis, sest seal ruumis asetseb silm koordinaatidel (0, 0, 0). Keegi ei keela ka mujal ruumis arvutusi teostada.
 1. Tipuvarjundajas, sest iga kolmnurga kohta on ainult kolm tippu.
 1. Punktvalgusel on defineeritud maailmaruumis olevad koordinaadid. Koordinaadid on vaja viia kaameraruumi. Kaameraruumis on vaja leida suunavektor valguse ja tipu vahel. Pärast seda toimub arvutamine nagu suunatud valguse puhul.
