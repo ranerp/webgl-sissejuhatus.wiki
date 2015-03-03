@@ -160,4 +160,7 @@ Kaameraga saame vaadata objekti igast küljest. Kui kasutada rullikut ja objekti
 **Joonis 1** Pügatud kolmnurk
 
 ## Ülesanne
-* Uuri, mis on _Gimbal lock_!
+1. Eemalda piirid, milles kaamera võib liikuda ja vaata, mis juhtub.
+1. Võimalda kasutajal objekti suurust määrata, vajutades HTML nuppu või mõnda muud elementi.
+1. Muuda kaamerat nii, et saaks maailmas vabalt ringi liikuda. 
+1. Uuri, mis on _Gimbal lock_ ja mis juhtus Apollo 11'ga! 
