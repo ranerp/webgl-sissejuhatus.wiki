@@ -159,3 +159,11 @@ void main(void) {
   gl_FragColor = color;
 }
 ```
+
+***
+
+Me defineerisime 3D objekti, mis tekitab illusiooni tahest objektist, mis tegelikult on aga seest tühi. Objekt koosneb kolmnurkadest, millele on "keebina" peale pandud tekstuur.  
+
+![Tekstuur ja 3D objekt](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson05.PNG)
+
+**Joonis 1** Tekstuur ja 3D objekt
