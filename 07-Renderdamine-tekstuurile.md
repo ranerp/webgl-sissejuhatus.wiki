@@ -164,5 +164,5 @@ Renderdades ühe stseeni tekstuurile saame antud tekstuuri kasutada teise objekt
 
 ## Ülesanded
 1. Kasuta tekstuuri renderdamisel enda loodud püramiidi.
-1. Renderda tekstuurile hoopis kuup ja püramiidile renderdatud tekstuur.
+1. Renderda tekstuurile hoopis kuup ja peastseenis kasutada püramiidi.
 1. Loo uued objektid ja uus stseen. Renderda antud stseen tunnis olevale kuubile.
