@@ -207,7 +207,12 @@ Kui meil on teada, et stseenis on liikumatud objektid ja valgusallikad, on võim
 
 **Joonis 1** Valgus  
 
-
+## Ülesanded
+1. Vaheta valguse värve ja materjali omadusi ning jälgi muudatusi.
+1. Mis ruumis toimub valguse arvutamine meie lähtekoodis?
+1. Kui on teada, et arvutil ei ole jõudlust palju, siis mis varjundajas oleks parem arvutusi teostada?
+1. Implementeeri punktvalgus (_point light_). Punktvalgust võib vaaldeda lambina, mis kiirgab igas suunas. 
+1. Muuda valgusarvutust nii, et objekti kaugenedes valguse tugevus nõrgeneb.
  
 
 
