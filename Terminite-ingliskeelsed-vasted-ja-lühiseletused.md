@@ -21,5 +21,5 @@ Terminid on alfabeedilises järjekorras.
 * **tipp - vertex**: _kolme- või kahemõõtmeline punkt mingis ruumis_
 * **tipuvarjundaja - vertex shader**: _Varjundaja, kus teostatakse arvutusi tippude peal_
 * **tüvipüramiid - frustum**: _Defineerib pügamisruumi_
-* **vaateakna ruum - screen space**: _Aken (_canvas_), kuhu renderdatakse._
+* **vaateakna ruum - screen space**: _Aken (canvas), kuhu renderdatakse._
 * **varjundaja - shader**: _Programmeeritav ala renderdamise järjekorras_
