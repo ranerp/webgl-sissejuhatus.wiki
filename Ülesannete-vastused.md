@@ -64,3 +64,48 @@
 # 03 - Maatriksid
 1. mat4.rotateZ(modelMatrix, modelMatrix, Math.PI/4);
 1.  var cameraAt = [0, 0, -5];
+
+# 04 - Liikumine
+1. Vihje: Leia koht, kus toimub sisendite kuulamine või muuda kaameramaatriksi genereerimist.
+1. Vihje: Meetod updateObject().
+1. Vihje: Pead kasutama uut mudelmaatriksit. Renderdad nagu me teeme seda render() meetodis. Sul on vaja liikumiseks ka antud mudelmaatriksit uuendada.
+
+# 05 - Tekstuur ja 3D objekt
+1. Muuda ja vaata!
+1. Muuda ja vaata!
+1. Ei tööta? Tekstuuri mõõtmed peavad olema 2. astmed.
+1. Vaata, kuidas kuub on loodud.
+1. Vaja on sisse laadida mitu tekstuuri. Kõik on vaja aktiveerida ja ühtsete muutujatena varjundajatesse saata. Üks võimalus on luua uus tipuatribuut, mille väärtuse abil on võimalik määrata antud kolmnurgas kasutatav tekstuur. Ole leidlik!
+
+# 06 - Hiir
+1. Muuda ja vaata!
+1. Vaja on mingile elemendile, näiteks _button_ määrata kuular ja seda kuulata. Vajutades muutub mudelmaatriks. Vaata ka glMatrix dokumentatsiooni.
+1. Kaamera ei sõltu enam objektist ja raadiusest.
+1. Uuri kindlasti!
+
+# 07 - Renderdamine tekstuurile
+1. Loo püramiid ja vaata lähtekoodi. Jõudu!
+1. Vaata lähtekoodi. Jõudu! 
+1. Vaata lähtekoodi. Jõudu!
+
+# 08 - Valgus
+1. Muuda ja vaata!
+1. Kaameraruumis, sest seal ruumis asetseb silm koordinaatidel (0, 0, 0). Keegi ei keela ka mujal ruumis arvutusi teostada.
+1. Tipuvarjundajas, sest iga kolmnurga kohta on ainult kolm tippu.
+1. Punktvalgusel on defineeritud maailmaruumis olevad koordinaadid. Koordinaadid on vaja viia kaameraruumi. Kaameraruumis on vaja leida suunavektor valguse ja tipu vahel. Pärast seda toimub arvutamine nagu suunatud valguse puhul.
+1. Võib kasutada näiteks järgmiseid valemeid:
+
+```
+                    1
+Tugevus =  __________________
+                 Kaugus^2
+
+
+või
+
+                                                1
+Tugevus =   _________________________________________________________________________
+             Konstant faktor * Lineaarne faktor * Eksponentsiaalne faktor * Kaugus^2
+
+gl_FragColor = Värvus * Tugevus               
+```       
