@@ -138,6 +138,7 @@ Maatriksite abil määrasime objektile uue asukoha maailmas. Määrasime ka asuk
 ## Ülesanded
 1. Enne meetodit **mat4.translate()** kutsumist mudelmaatriksi peal, kasuta ka **mat4.rotateZ()** ja pööra objekti 45 kraadi. Ei kasutata kraade, vaid radiaane. Pi ehk ~3.141 on 180 kraadi. 
 1. Muuda objekti või kaamera asukohta ja täida terve ekraan objektiga.
+1. Renderda nelinurga kõrvale kolmnurk.
 
 ## Lisamaterjal
 * **glMatrix** dokumentatsioon - http://glmatrix.net/docs/2.2.0/
