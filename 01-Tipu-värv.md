@@ -57,6 +57,14 @@ Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige v
 
 > Tähtis on aru saada, et renderdamiseks vajalikud puhvrid oleks kontekstiga seotud. Iga kord, kui puhvriga on vaja tegevusi teha on see vaja kontekstiga siduda.
 
+***
+
+Käivitades rakenduse ilmub ekraanile kena värviline nelinurk, milles olevad pikslid on interpoleeritud.
+
+![Värviline nelinurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson02.png)
+
+**Joonis 1** Värviline nelinurk
+
 ##Ülesanded
 1. Uuri sügavamalt, mida iga meetod teeb.
 1. Vaheta värve ja jälgi muudatusi.
