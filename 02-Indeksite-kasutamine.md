@@ -40,6 +40,12 @@ GL.bindBuffer(GL.ELEMENT_ARRAY_BUFFER, indexBuffer);
 GL.drawElements(GL.TRIANGLES, indexBuffer.numberOfIndexes, GL.UNSIGNED_SHORT, 0);
 ```
 
+***
+
+Seekord määrame indeksite abil nelinurga ja ekraanile tuleb värviline nelinurk.
+
+![Värviline nelinurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson02.png)
+
 ##Ülesanded
 1. Miks on komplekssete stseenide renderdamisel parem kasutada indekseid?
 1. Joonista elemendid, mitte _GL.TRIANGLES_ moodust kasutades, vaid _GL.LINE_LOOP_ abil. Mitut kolmnurka näed?
