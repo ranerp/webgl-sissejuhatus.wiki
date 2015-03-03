@@ -199,7 +199,13 @@ gl_FragColor = ambientColor + diffuseColor + specularColor;
 
 ***
 
+Valguse simuleerimiseks teostame arvutusi varjundajates. Arvutused tipuvarundajas on mõistagi jõudlust kokkuhoidvad. Kui me renderdaks antud stseeni tekstuurile, oleks meil võimalik antud tekstuurile veel lisaks igasuguseid efekte lisada (_post processing_).
 
+Kui meil on teada, et stseenis on liikumatud objektid ja valgusallikad, on võimalik jõudlust kokku hoida sellega, et arvutused tekstuurile salvestada (_light baking_).
+
+![Valgus](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson08.PNG)
+
+**Joonis 1** Valgus  
 
 
  
