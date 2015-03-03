@@ -1,13 +1,14 @@
 Terminid on alfabeedilises järjekorras.
 
-* **emiteeriv - emissive**: _Valgus, mida kiirgab objekt_
-* **hajus - diffuse**: _Valgus, mis on ühtlaselt hajutatud üle terve pinna_
+* **emiteeriv - emissive**: _Valguskomponent, mida kiirgab objekt_
+* **hajus - diffuse**: _Valguskomponent, mis on ühtlaselt hajutatud üle terve pinna_
 * **homogeenne jagamine - homogeneous division**: _Jagamine, mis teostatakse, et 3D punkt 2D ruumi viia_
 * **kaadripuhver - frame buffer**: _Puhver, kuhu renderdatakse. Antud puhver koosneb omakorda teistest puhvritest_
 * **kaameramaatriks - camera matrix, view matrix**: _Maatriks, mida kasutame kaameraruumi defineerimiseks_
 * **kaameraruum - camera space**: _Koordinaatsüsteem, kus kaamera paikneb_
 * **koordinaatruum - coordinate space**: _Meie käsitleme kui kolme vektorit, mis moodustavad koordinaatsüsteemi_
-* **küllastunud - ambient**: _Valgus, mis täidab terve ruumi_
+* **küllastunud - ambient**: _Valguskomponent, mis täidab terve ruumi_
+* **läikiv - specular**: _Valguskomponent, mis peegeldub valgusallikalt vaataja silma._
 * **maailmaruum - world space**: _Süsteem, kus kõik objektid ja kaamerad paiknevad_
 * **mudelmaatriks - model matrix, object matrix**: _Maatriks, millega viia objekt või mudel maailmaruumi_
 * **normaliseeritud seadme ruum - normalized device coordinates**: _Ruum, kus kõik koordinaadid on normaliseeritud_
