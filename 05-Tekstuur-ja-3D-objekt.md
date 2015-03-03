@@ -162,8 +162,15 @@ void main(void) {
 
 ***
 
-Me defineerisime 3D objekti, mis tekitab illusiooni tahest objektist, mis tegelikult on aga seest tühi. Objekt koosneb kolmnurkadest, millele on "keebina" peale pandud tekstuur.  
+Me defineerisime 3D objekti, mis tekitab illusiooni tahkest objektist, mis tegelikult on aga seest tühi. Objekt koosneb kolmnurkadest, millele on "keebina" peale pandud tekstuur.  
 
 ![Tekstuur ja 3D objekt](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson05.PNG)
 
 **Joonis 1** Tekstuur ja 3D objekt
+
+## Ülesanded
+1. Muuda tekstuuri koordinaate ja vaata, mis juhtub.
+1. Muuda tippude koordinaate ja vaata, mis juhtub.
+1. Kasuta endale sobivat tekstuuri.
+1. Loo kuubi kõrvale püramiid ja pane see mingis suunas liikuma. Kasuta püramiidi peal erinevat tekstuuri.
+1. Kasuta ühe objekti peal mitut erinevat tekstuuri. 
