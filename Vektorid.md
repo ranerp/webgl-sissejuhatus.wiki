@@ -26,7 +26,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
   ```
   V = (1, 2)
-  -V = (-1, -1)
+  -V = (-1, -2)
   ```
 * **Vektorite liitmine**
 
