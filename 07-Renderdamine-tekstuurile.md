@@ -6,7 +6,7 @@
 
 **Varjundajate asukoht**: shaders/lesson07
 
-**Käivituskäsk**:
+**NodeJS käivituskäsk**:
 ```
 npm run lesson07
 ```
@@ -154,7 +154,7 @@ GL.bindTexture(GL.TEXTURE_2D, APP.FBColorTexture);
 GL.uniform1i(APP.u_Texture, 0);
 ```
 
-***
+## Tulemus
 
 Renderdades ühe stseeni tekstuurile saame antud tekstuuri kasutada teise objekti peal. Me kasutasime tekstuuri, et sinna stseen renderdada, kuid tekstuuri võib kasutada ükskõik, mis andmete salvestamiseks.
 
