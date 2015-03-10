@@ -94,7 +94,7 @@ GL.drawArrays(GL.TRIANGLES, 0, 3);
 ```
 
 ***
-Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et kolmnurk täidab praktiliselt terve elemendi. Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaadid:
+Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et roheline kolmnurk täidab praktiliselt terve elemendi (vt joonist 1). Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaadid:
 ```
  -1 < x < 1
  -1 < y < 1
@@ -104,9 +104,6 @@ Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et kolmnurk täid
  Alumine parem nurk: (1, -1)
  Ülemine parem nurk: (1, 1)
 ```
-
-***
-Käivitades näeme staatilist rohelist kolmnurka, mis täidab terve elemendi.
 
 ![Roheline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson00.PNG)
 
