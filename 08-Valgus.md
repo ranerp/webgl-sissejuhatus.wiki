@@ -197,7 +197,7 @@ specularColor =  vec4(u_DirectionalLightColor, 0.0) * vec4(u_MaterialSpecularCol
 gl_FragColor = ambientColor + diffuseColor + specularColor;
 ```
 
-***
+## Tulemus
 
 Valguse simuleerimiseks teostame arvutusi varjundajates. Arvutused tipuvarundajas on mõistagi jõudlust kokkuhoidvad. Kui me renderdaks selle stseeni tekstuurile, oleks meil võimalik samale tekstuurile veel lisaks igasuguseid efekte lisada (_post processing_).
 
