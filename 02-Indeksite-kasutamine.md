@@ -40,7 +40,7 @@ GL.bindBuffer(GL.ELEMENT_ARRAY_BUFFER, indexBuffer);
 GL.drawElements(GL.TRIANGLES, indexBuffer.numberOfIndexes, GL.UNSIGNED_SHORT, 0);
 ```
 
-***
+## Tulemus
 
 Seekord määrame indeksite abil kahest kolmnurgast koosneva nelinurga, mistõttu näeme ekraanil värvilist nelinurka.
 
