@@ -160,7 +160,7 @@ void main(void) {
 }
 ```
 
-***
+## Tulemus
 
 Me defineerisime 3D objekti, mis tekitab illusiooni tahkest objektist, mis tegelikult on aga seest tühi. Objekt koosneb kolmnurkadest, millele on "keebina" peale pandud tekstuur.  
 
