@@ -66,6 +66,7 @@ Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk, milles olevad pi
 **Joonis 1** Värviline kolmnurk
 
 ##Ülesanded
-1. Uuri sügavamalt, mida iga meetod teeb.
+1. Uuri sügavamalt, mida iga meetod teeb. [**WebGL funktsioonid**](WebGL funktsioonid)
 1. Vaheta värve ja jälgi muudatusi.
 1. Muuda pikslivarjundajas viimast läbipaistvuse parameetrit ja vaata, mis juhtub.
+1. 
