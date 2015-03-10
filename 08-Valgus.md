@@ -28,7 +28,7 @@ APP.material = {
 };
 ```
 
-Valgusallikana kasutame suunatud valgust (_directional light_). Antud valgust on lihtne implementeerida. Samadel põhimõtetel on võimalik pärast implementeerida punktvalgus (_point light_) või rambivalgus (_spotlight_).
+Valgusallikana kasutame suunatud valgust (_directional light_). Seda valgust on lihtne implementeerida. Samadel põhimõtetel on võimalik pärast implementeerida punktvalgus (_point light_) või rambivalgus (_spotlight_).
 
 ### Materjal
 
@@ -94,7 +94,7 @@ GL.uniform3fv(APP.u_DirectionalLight.direction, APP.directionalLight.direction);
 
 ## Valguse arvutamine
 
-Antud hetkeks on meil kõik vajalikud muutujad saadetud. Võime liikuda varjundajate juurde. Valgusarvutusi teostame pikslivarjundajas. Arvutamine toimub kaameraruumis, kus silma asukoht on koordinaatidel **(0, 0, 0)**.
+Praeguseks hetkeks on meil kõik vajalikud muutujad saadetud. Võime liikuda varjundajate juurde. Valgusarvutusi teostame pikslivarjundajas. Arvutamine toimub kaameraruumis, kus silma asukoht on koordinaatidel **(0, 0, 0)**.
 
 Meie arvutamine toimub kaameraruumis ja seega peame tipuvarjundajas viima tipu, normaalvektori kaameraruumi.
 
@@ -146,7 +146,7 @@ Hajusfaktori abil saame määrata hajusvärvuse (_diffuseColor_). Seda faktorit 
 Hajusfaktori (_diffuseFactor_) leiame järgnevalt:
 
 ```
-//Leiame nurga kiire ja normaalvektori vahel, et teada palju antud punkt valgust saab.
+//Leiame nurga kiire ja normaalvektori vahel, et teada palju see punkt valgust saab.
 float diffuseFactor = clamp(dot(v_NormalCameraSpace, -lightDirectionNormal), 0.0, 1.0);
 ```
 
@@ -199,7 +199,7 @@ gl_FragColor = ambientColor + diffuseColor + specularColor;
 
 ***
 
-Valguse simuleerimiseks teostame arvutusi varjundajates. Arvutused tipuvarundajas on mõistagi jõudlust kokkuhoidvad. Kui me renderdaks antud stseeni tekstuurile, oleks meil võimalik antud tekstuurile veel lisaks igasuguseid efekte lisada (_post processing_).
+Valguse simuleerimiseks teostame arvutusi varjundajates. Arvutused tipuvarundajas on mõistagi jõudlust kokkuhoidvad. Kui me renderdaks selle stseeni tekstuurile, oleks meil võimalik samale tekstuurile veel lisaks igasuguseid efekte lisada (_post processing_).
 
 Kui meil on teada, et stseenis on liikumatud objektid ja valgusallikad, on võimalik jõudlust kokku hoida sellega, et arvutused tekstuurile salvestada (_light baking_).
 
