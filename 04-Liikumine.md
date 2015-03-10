@@ -13,12 +13,12 @@ npm run lesson04
 
 **Avada ka**: utils/looper.js
 
-# Liikumine
+## Liikumine
 Selles tunnis vaatame, kuidas liigutada kaamerat ümber objekti ja ka objekti ümber oma x-telje.
 
 Kui me tahame, et meil toimuks objektide liikumine on meil vaja tsüklit. Seetõttu loome _Looper_ klassi, mis tsüklis meie **render()** meetodit välja kutsuks. Hetkel on aga probleem, nimelt toimub meil **render()** meetodis ka kõike muud, kui ainult renderdamine. Kood vajab korrastamist. Seletame seega lahti, kuidas peaks rakendus välja nägema, kui meil on tegu tsükliga.  
 
-## Looper
+### Looper
 Esiteks räägime, mida teeb _Looper_. Veebilehitsejates on meetod **requestAnimationFrame()**. Esimeseks parameetriks tahab funktsioon _callback_ meetodit, mis kutsutakse välja iga tsükli alguses. Kutsudes välja meetodit **looper.loop()** hakatakse meie poolt defineeritud funktsiooni tsüklis jooksutama. Selles funktsioonis peaks toimuma objektide uuendamine ja renderdamine.
 
 Animatsioonide puhul on väga tähtis aeg, mis läheb ühe tsükli läbimiseks. Kui meil on võimas protsessor ja graafikakaart, siis läbitakse üks tsükkel kiiremini, kui nõrgema masina peal. Kui meil toimub tsüklis objektide liigutamine, siis ühes sekundis võib võimsamas masinas objektid liikuda mitmeid kordi rohkem, kui aeglasema arvutiga. Probleemi lahendamiseks on meil vaja **praeguse ja eelmise aja vahet** ehk **deltaaega**. Seetõttu on meil loodud ka meetod **calculateDeltaTime()**:
@@ -35,12 +35,12 @@ calculateDeltaTime: function() {
 
 > Deltaaeg on võimsamates masinates väiksem ja korrutades selle objekti kiirusega, liigub objekt väiksema vahemaa.
 
-## Meetod __setup()__
+### Meetod __setup()__
 Meetod kutsutakse välja, kui varjundajad on laetud. Siin toimub puhvrite loomine ja andmetega täitmine ning maatriksite initsialiseerimine. Ühesõnaga kõik, mis tsüklis ei muutu.
 
 Ühtsete muutujate ja atribuutide asukohad määrame ka just selles funktsioonis. Uued asukohad tuleb küsida ainult juhul, kui me võtame kasutusel uue programmi.
 
-## Meetod _render()_
+### Meetod _render()_
 Meetod kutsutakse välja iga tsükkel. Selleks hetkeks on kõik vajalikud andmed puhvris ja initsialiseeritud. Enne renderdamist on vaja ainult puhvrid kontekstiga siduda, viidata õigetele tipuatribuudi andmetele, määrata ühtsed muutujad ja lõpetuks kogu kompott renderdada.
 
 ## Objektide ja kaamera liigutamine
@@ -111,7 +111,7 @@ Objekti liigutame lihtsalt ümber oma x-telje mingi juhusliku radiaani võrra.
 mat4.rotateX(APP.modelMatrix, APP.modelMatrix, 0.005);
 ```
 
-***
+## Kokkuvõte
 
 Võtame kõik etapid kokku:
 
@@ -125,7 +125,7 @@ Võtame kõik etapid kokku:
     * Objekti liigutamine _updateObject()_
   * Renderdamine _render()_   
 
-***
+## Tulemus
 
 Rakendust käivitades liigub objekt ümber oma x-telje ja kaamera ümber objekti. Üks kaader liikumist võib olla selline nagu näidatud jooniselt 1.
 
