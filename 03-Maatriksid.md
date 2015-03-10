@@ -98,7 +98,7 @@ Projektsioonmaatriksi abil on võimalik meil tipud ette valmistada projekteerimi
 
 > Tasub olla ettevaatlik liiga suurte suhetega lähima ja kaugema tasandi vahel. Liiga suure suhte korral võib sügavusväärtuse asuda väga väga väikeses vahemikus - 0.999999 < z < 1.0.
 
-## Täiesti uued meetodid
+### Täiesti uued meetodid
 Seekord nagu kord ja kohus kutsume välja meetodid, mida tuleb kutsuda igakord, kui läheb uue kaadri renderdamiseks.
 
 ```
@@ -108,7 +108,7 @@ GL.clear(GL.COLOR_BUFFER_BIT | GL.DEPTH_BUFFER_BIT);
 
 Esimene meetod määrab puhastusvärvuse ja teine puhastab meie värvus- ja sügavuspuhvri. Hetkel see väga tähtis ei ole, sest me renderdame vaid ühe korra. Meil ei ole mingit tsüklit, kuid tsüklis renderdamisel on vaja puhvrid alati puhastada.
 
-## Ühtsed muutujad
+### Ühtsed muutujad
 Esiteks on meil vaja nagu ikka saada muutujate asukohad meie poolt aktiveeritud programmis.
 
 ```
@@ -127,7 +127,7 @@ GL.uniformMatrix4fv(u_ViewMatrix, false, viewMatrix);
 GL.uniformMatrix4fv(u_ProjectionMatrix, false, projectionMatrix);
 ```
 
-***
+## Tulemus
 
 Maatriksite abil määrasime objektile uue asukoha maailmas. Määrasime ka asukoha, kust me objekti vaatama. Perspektiivi ja vaatenurga tõttu on objekt justkui kaugemal ja ei täida enam tervet ekraani.
 
