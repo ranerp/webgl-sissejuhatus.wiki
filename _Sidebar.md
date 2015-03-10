@@ -12,7 +12,7 @@
     * [Valgus ja valgustusmudel](Valgus-ja-valgustusmudel)
     * [Koordinaatruumid](Koordinaatruumid)
   * **WebGL**
-    * [WebGL spetsifikatsioon](https://www.khronos.org/registry/webgl/specs/1.0/)
+    * [WebGL spetsifikatsioon veebileht](https://www.khronos.org/registry/webgl/specs/1.0/)
     * [Renderdamise järjekord](Renderdamise-järjekord)
     * [Varjundajad](Varjundajad)
     * [Tipuandmed](Tipuandmed)
