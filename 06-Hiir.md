@@ -6,7 +6,7 @@
 
 **Varjundajate asukoht**: shaders/lesson06
 
-**Käivituskäsk**:
+**NodeJS Käivituskäsk**:
 ```
 npm run lesson06
 ```
@@ -151,7 +151,7 @@ Esiteks tuleb määrata piirnurk, millest üle ei saa liikuda. Võtame mingi juh
 
 _VOILA!_ Kaamerat on võimalik juhtida.
 
-***
+## Tulemus
 
 Kaameraga saame vaadata objekti igast küljest. Kui kasutada rullikut ja objektile lähedale minna, on näha, et osa objektist pügatakse ära, sest kolmnurgad ei asetse tüvipüramiidis.
 
