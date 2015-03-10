@@ -93,8 +93,6 @@ Lõpuks pärast suurt higi ja pisaraid oleme niikaugel, et kutsuda välja meetod
 GL.drawArrays(GL.TRIANGLES, 0, 3);
 ```
 
-***
-
 ## Tulemus
 
 Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et roheline kolmnurk täidab praktiliselt terve elemendi (vt joonist 1). Põhjus tuleneb sellest, et meil ei ole maatrikseid. Ei toimu homogeenset jagamist, mistõttu puudu perspektiiv. Tipuandmed on lihtsalt normaliseeritud seadme koordinaadid:
