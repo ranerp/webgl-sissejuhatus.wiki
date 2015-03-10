@@ -6,7 +6,7 @@
 
 **Varjundajate asukoht**: shaders/lesson04
 
-**Käivituskäsk**:
+**NodeJS käivituskäsk**:
 ```
 npm run lesson04
 ```
