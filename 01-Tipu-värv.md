@@ -69,4 +69,4 @@ Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk, milles olevad pi
 1. Uuri sügavamalt, mida iga meetod teeb. [**WebGL funktsioonid**](WebGL funktsioonid)
 1. Vaheta värve ja jälgi muudatusi.
 1. Muuda pikslivarjundajas viimast läbipaistvuse parameetrit ja vaata, mis juhtub.
-1. 
+1. Muuda kolmnurk nelinurgaks
