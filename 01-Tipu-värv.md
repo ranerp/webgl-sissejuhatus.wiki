@@ -57,9 +57,9 @@ Sarnaselt eelmise tunniga on vaja luua uus puhver ja see seadistada ning õige v
 
 > Tähtis on aru saada, et renderdamiseks vajalikud puhvrid oleks kontekstiga seotud. Iga kord, kui puhvriga on vaja tegevusi teha on see vaja kontekstiga siduda.
 
-***
+## Tulemus
 
-Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk, milles olevad pikslid on interpoleeritud.
+Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk (vt joonist 1), milles olevad pikslid on interpoleeritud.
 
 ![Värviline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson01.png)
 
