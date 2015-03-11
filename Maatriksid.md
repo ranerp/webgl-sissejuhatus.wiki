@@ -53,7 +53,10 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
 
 **Joonis 8** Maatriksi ja vektori korrutamine
 
+> Uuri kindlasti: http://www.realtimerendering.com/udacity/transforms.html
+
 ## Lisamaterjal
+* http://www.realtimerendering.com/udacity/transforms.html
 * http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/
 * http://www.arcsynthesis.org/gltut/Positioning/Tutorial%2006.html
 * http://www.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS07/Praktikum/MatricesTips.pdf
