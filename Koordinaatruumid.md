@@ -73,7 +73,10 @@ Ruumis on koordinaat (0, 0) vasak ülemine äär. Kui siiamaani on y-telje posit
 
 **Joonis 2** Tippude konverteerimine renderdamise järjekorras
 
+> Uuri kindlasti: http://www.realtimerendering.com/udacity/transforms.html
+
 ## Lisamaterjal
+* http://www.realtimerendering.com/udacity/transforms.html
 * http://www.arcsynthesis.org/gltut/Positioning/Tut04%20Perspective%20Projection.html
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/
 * http://http.developer.nvidia.com/CgTutorial/cg_tutorial_chapter04.html
