@@ -1,4 +1,4 @@
-Tere tulemast, WebGL-i ja graafikaprogrammeerimise huviline!
+Tere tulemast, WebGL-i ja graafika programmeerimise huviline!
 
 Käesolevalt leheküljelt leiab õppematerjali algajale, kes soovib omandada baasteadmised WebGL'st ja graafikaprogrammeerimisest. Materjal on ka üldhariv, mille läbides tekib õppijal parem ettekujutus, kuidas arvuti võimsaim komponent GPU töötab.
 
