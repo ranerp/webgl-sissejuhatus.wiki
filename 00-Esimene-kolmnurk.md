@@ -101,9 +101,9 @@ Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et roheline kolmn
  -1 < y < 1
 
  Alumine vasak nurk: (-1, -1)
- Ülemine vasak nurk: (-1, 1)
- Alumine parem nurk: (1, -1)
- Ülemine parem nurk: (1, 1)
+ Ülemine vasak nurk: (-1,  1)
+ Alumine parem nurk: ( 1, -1)
+ Ülemine parem nurk: ( 1,  1)
 ```
 
 ![Roheline kolmnurk](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lesson00.PNG)
