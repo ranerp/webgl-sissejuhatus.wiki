@@ -16,7 +16,7 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 Polaarses koordinaatsüsteemis eksisteerib selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia ristkoordinaatide süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate riskoordinaatide süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, kui kasutada **atan** meetodit).
 
 ## Sfääriline koordinaatsüsteem
-Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Selles süsteemis on kaks telge: horisontaalne polaartelg, mis osutab Cartesian'i koordinaatsüsteemis positiivse x-telje suunas ja vertikaal polaartelg, mis osutab positiivse y-telje suunas.
+Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Selles süsteemis on kaks telge: horisontaalne polaartelg, mis osutab ristkoordinaatide süsteemis positiivse x-telje suunas ja vertikaalne polaartelg, mis osutab positiivse y-telje suunas.
 
 Punkti määramiseks selles ruumis tuleb läbida järgmised sammud:
 * Seisa lähtepunktis ja vaata suunas, kuhu näitab horisontaalne polaartelg. Vertikaaltelg osutab jalgadest peani.
