@@ -34,7 +34,7 @@ Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid v
 
 ### Ristkoordinaadistikku teisendamine
 
-Jooniselt 2.1 näeme, kuidas matemaatikas tavaliselt polaarkoordinaate tähistatakse ja neile vastavad Cartesian'i süsteemi koordinaadid leitakse.
+Jooniselt 2.1 näeme, kuidas matemaatikas tavaliselt polaarkoordinaate tähistatakse ja neile vastavad ristkoordinaatide süsteemi koordinaadid leitakse.
 
 Jooniselt 2.2 näeme, kuidas 3d graafikas tavaliselt polaarnurki defineeritakse. Vertikaalnurk tähistab tõusunurka ja horisontaalnurk, mis tähistab nurgamuutust näoga osutatud suunast.
 
