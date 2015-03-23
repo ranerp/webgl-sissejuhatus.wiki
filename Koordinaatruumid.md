@@ -1,6 +1,6 @@
 Renderdamise järjekorras konverteeritakse tipud mitme ruumi vahel enne, kui nad jõuavad kaadripuhvrisse.
 
-Kõige parem seletus on tõenäoliselt illustreeriv näide reaalsest maailmast. Oletame, et meil on tool, mis paikneb ruumis. Tooli **objektruum** võib olla näiteks tema tagumine vasak jalg, mille koordinaadid on (0, 0, 0). Kui me liigume mööda jalga üles muutub meie y koordinaat. Jõudes Seljatoeni võime paikneda näitlikult koordinaatidel (0, 40cm, 0).
+Kõige parem seletus on tõenäoliselt illustreeriv näide reaalsest maailmast. Oletame, et meil on tool, mis paikneb ruumis. Tooli **objektruum** võib olla näiteks tema tagumine vasak jalg, mille koordinaadid on (0, 0, 0). Kui me liigume mööda jalga üles muutub meie y koordinaat. Jõudes seljatoeni võime paikneda näitlikult koordinaatidel (0, 40cm, 0).
 
 Tool paikneb muidugi toas ja meie tuba on **maailmaruum**. Oletame, et meie toa alumine vasak nurk põrandal tähistab koordinaate (0, 0, 0). Tool asub nurgast ühe meetri kaugusel paremal ja kuna ühik, mida me kasutame on sentimeeter on tooli koordinaadid maailmaruumis (100cm, 0, 0). Tooli seljatoe koordinaadid maailmaruumis on seega (100cm, 40cm, 0). Tooli enda ruumist maailmaruumi viimiseks kasutame **mudelmaatriksit**.
 
