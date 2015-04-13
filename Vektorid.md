@@ -61,7 +61,7 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 
 * Vektorite ristkorrutis
 
-  Vektorite ristkorrutise abil on võimalik leida vektor, mis on mõlema vektoriga risti (vt joonist 3).
+  Vektorite ristkorrutise abil on võimalik leida vektor, mis on mõlema vektoriga risti (vt joonist 3). 
   ```
   x1     x2     y1z2 - z1y2
   y1  x  y2  =  z1x2 - x1z2
