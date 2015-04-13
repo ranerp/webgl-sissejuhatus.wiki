@@ -8,7 +8,7 @@ Meie materjal on ennekõike pühendatud WebGL'ile ja autor ei ole matemaatik, mi
 
 Kui lugeja eesmärgiks on tulevikus WebGL'i ja graafika programmeerimisega tõsisemalt tegelema hakata, on soovitatav iga peatükk koos lisamaterjaliga korralikult läbi seedida. Autori enda kogemustest võib öelda, et seda tegemata tekib suuri raskusi uute algoritmide/tehnikate implementeerimisega ja probleemide esinemisel _debugimisega_.
 
-Arvan, et pärast materjali läbimist tunnete ennast kindlasti kodusemalt mõne mahukama ja keerulisema materjali lugemisel.
+Arvan, et pärast materjali läbimist, tunnete ennast kindlasti kodusemalt mõne mahukama ja keerulisema materjali lugemisel.
 
        
  
