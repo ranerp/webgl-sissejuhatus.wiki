@@ -55,6 +55,12 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
 
 > Uuri kindlasti: http://www.realtimerendering.com/udacity/transforms.html
 
+## Ühikmaatriks (_identity matrix_)
+On maatriks, mille peadiagonaalis olevad elemendid on 1 ja ülejäänud 0. Korrutades vektorit ühikmaatriksiga ei muutu vektor.
+
+## Pöördmaatriks (_inverse matrix_)
+Kui maatriksil eksisteerib pöördmaatriksit saame seda kasutada, et eelnev transformatsioon nullida. 
+
 ## Lisamaterjal
 * http://www.realtimerendering.com/udacity/transforms.html
 * http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/
