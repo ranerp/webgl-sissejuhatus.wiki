@@ -1,7 +1,7 @@
 Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi ehk ristkoordinaatide süsteemi, mille alternatiiviks oleks polaarne või sfääriline koordinaatsüsteem. Nende süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
 
 ## Polaarne koordinaatsüsteem
-Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. See süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
+Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga, raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. See süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
 
 Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmiselt:
 * Vaata polaartelje osutamise suunas, ise asudes lähtepunktis.
@@ -13,7 +13,7 @@ Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmise
 
 **Joonis 1** Polaarne koordinaatsüsteem
 
-Polaarses koordinaatsüsteemis eksisteerib selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia ristkoordinaatide süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks. Lisaks konverteerides polaarkordinaate riskoordinaatide süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, kui kasutada **atan** meetodit).
+Polaarses koordinaatsüsteemis eksisteerib selline fenomen nagu _alias_ ehk igat punkti on võimalik defineerida lõpmatul arvul viisil. Punkt (1, 0) on sama, mis (1, 360) või (-1, 180). Fakti tuleb meeles pidada, kui polaarkoordinaadid on vaja viia ristkoordinaatide süsteemi või vastupidi. Tavaliselt kasutatakse paari defineerimiseks kanoonilist kuju, mis rangete reeglitega polaarkoordinaadi sobivasse kujusse viiks (). Lisaks konverteerides polaarkordinaate riskoordinaatide süsteemi, tuleb kasutada trigonomeetrilistel arvutustel mitte **atan** funktsiooni, vaid **atan2** meetodit (punkt võib asuda ükskõik, millises veerandis ja arvutuse **y/x** sooritamisel läheb osa informatsioonist kaduma, kui kasutada **atan** meetodit).
 
 ## Sfääriline koordinaatsüsteem
 Sfäärilises koordianaatsüsteemis defineerime punkti kolme muutujaga raadius **r**, horisontaalnurk **θ** ja vertikaalnurk **φ**, mis moodustavad kolmiku **(r, θ, φ)**. Selles süsteemis on kaks telge: horisontaalne polaartelg, mis osutab ristkoordinaatide süsteemis positiivse x-telje suunas ja vertikaalne polaartelg, mis osutab positiivse y-telje suunas.
