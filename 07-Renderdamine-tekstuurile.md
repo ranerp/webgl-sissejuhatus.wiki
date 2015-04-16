@@ -12,7 +12,7 @@ npm run lesson07
 ```
 
 ## Renderdamine tekstuurile
-> Kasutame _WEBGL_depth_texture_ laiendust. Kui leiad, et veebilehitseja ei toeta seda laiendust ürita kasutada Chrome veebilehitsejat. Võimalik on sisse lülitada ka kõik eksperimentaalsed WebGL laiendused. Liigu aadressile _chrome://flags/#enable-webgl-draft-extensions_ ja aktiveeri laiendused.
+> Kasutame _WEBGL_depth_texture_ laiendust. Kui leiad, et veebilehitseja ei toeta seda laiendust, ürita kasutada Chrome veebilehitsejat. Võimalik on sisse lülitada ka kõik eksperimentaalsed WebGL laiendused. Liigu aadressile _chrome://flags/#enable-webgl-draft-extensions_ ja aktiveeri laiendused.
 
 Loome rakenduse, kus kasutame tekstuuri renderdamiseks sama stseeni, kuid erinevaid maatrikseid. Peastseenis on võimalik kaameraga liikuda. Stseenis, mis renderdatakse tekstuurile on kaamera paigal ja liigub objekt ümber oma x-telje.
 
