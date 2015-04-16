@@ -12,9 +12,9 @@ npm run lesson06
 ```
 
 ## Kaamera liigutamine hiirega
-Järgenvalt paneme kaamera hiire abil liikuma. Meil võimalik kasutada veebilehitseja kuulareid. Kui kasutaja vajutab hiire klahvi alla ja mingis suunas seda liigutab on tal võimalik kaamerat juhtida. Kaamera pöörleb ka seekord ümber objekti. Me tahaks ka, et tal oleks võimalik objekti vaadata kaugemalt ja lähemalt. Selle jaoks kasutame hiire rullikut, millega saame muuta orbiidi raadiust. Seekord tuleb meil kasutada [sfäärilist koordinaatsüsteemi](Polaarne-ja-sfääriline-koordinaatsüsteem).
+Järgenvalt paneme kaamera hiire abil liikuma. Meil on võimalik kasutada veebilehitseja kuulareid. Kui kasutaja vajutab hiire klahvi alla ja mingis suunas seda liigutab on tal võimalik kaamerat juhtida. Kaamera pöörleb ka seekord ümber objekti. Me tahaks ka, et tal oleks võimalik objekti vaadata kaugemalt ja lähemalt. Selle jaoks kasutame hiire rullikut, millega saame muuta orbiidi raadiust. Seekord tuleb meil kasutada [sfäärilist koordinaatsüsteemi](Polaarne-ja-sfääriline-koordinaatsüsteem).
 
-> Osas on jällegi päris palju matemaatikat. Kaamerat implementeerides me sellest ei pääse. Tähtis on teada, et implementeerimise mooduseid on mitmeid ja igal moodusel on oma head ja vead. Tuleb vastavalt olukorrale kaaluda, mis on parim.
+> Selles osas on jällegi päris palju matemaatikat. Kaamerat implementeerides me sellest ei pääse. Tähtis on teada, et implementeerimise mooduseid on mitmeid ja igal moodusel on oma head ja vead. Tuleb vastavalt olukorrale kaaluda, mis on parim.
 
 ## Kuularite lisamine
 Esiteks on meil vaja lisada kuularid, mis kuulavad hiireklahvi vajutust ja selle lahtilaskmist. Peaks salvestama ka _boolean_ väärtuse, et kas hiir on sellel hetkel alla vajutatud või mitte. Niiviisi on meil võimalik kuulari _callback_ meetodiks kasutada samat funktsiooni.
@@ -70,7 +70,7 @@ function mouseMove(e) {
 
 Meetodi **webkitMovementX** abil on meil võimalik saada informatsioon, palju hiir selle liigutusega oma algsest positsioonist liikus. Hetkel korrutame saadud tulemuse ka juhusliku arvuga läbi, et hiir liiguks mingi soovitud kiirusega.
 
-Meil on vaja kuulata ka kiire rullikut. Kuna erinevates veebilehitsejates on see kuular erineva nime all kuulame neid kõiki.
+On vaja kuulata ka kiire rullikut. Kuna erinevates veebilehitsejates on see kuular erineva nime all kuulame neid kõiki.
 
 ```
 document.addEventListener("mousewheel", mouseScrollHandler, false);
