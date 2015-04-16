@@ -12,9 +12,9 @@ Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on tegeli
 
 ![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrix.png)
 
-**Joonis 6** Maatriksi ja vektori korrutamine 
+**Joonis 1** Maatriksi ja vektori korrutamine 
 
-OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 6). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vaata joonist 7). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
+OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 1). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vaata joonist 2). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
 
 ```
 [X   0   0   0
@@ -27,7 +27,7 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoor
 
 ![Maatriksi transformatsioonid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixtransformation.png)
 
-**Joonis 7** Maatriksi abil transformeerimine
+**Joonis 2** Maatriksi abil transformeerimine
 
 > WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektruumis).
 
@@ -43,7 +43,7 @@ Maatriksi vektorisse **w = (5; 2.5; 3; 1)** on salvestatud ka translatsiooni osa
 
 Vektor, mida tahame projekteerida ja transleerida on **v = (2; 3; 4; 1)**. Kuna viimane **w** komponent on 1.0 on tegu punktiga ruumis, mistõttu saab teda ka transleerida.
 
-Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
+Arvutuskäik mõttes võib olla järgmine (vaata joonist 3):
 
 1. Kirjutan vektori transponeeritud kujul _[2.0  3.0  4.0  1.0]_ maatriksi ülesse.
 1. Maatriksi iga reaga ja vektoriga teostan skalaarkorrutise.
@@ -51,7 +51,7 @@ Arvutuskäik mõttes võib olla järgmine (vaata joonist 8):
 
 ![Maatriksi ja vektori korrutamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixcalc.png)
 
-**Joonis 8** Maatriksi ja vektori korrutamine
+**Joonis 3** Maatriksi ja vektori korrutamine
 
 > Uuri kindlasti: http://www.realtimerendering.com/udacity/transforms.html
 
