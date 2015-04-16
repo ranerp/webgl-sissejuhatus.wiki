@@ -4,7 +4,7 @@ Vektor on massiiv numbritega. Vektoris olevate numbrite arv tähistab vektori di
 
 > Skalaar on tavaline arv. Näiteks kiirus 1000 km/h või kaal 67 kg on skalaarväärtused.
 
-Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vektoriga defineerime (vaata joonist 3). Oletame, et meil on vektor **(0, 1)**. Seda vektorit võime tõlgendada mitut moodi:
+Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vektoriga defineerime (vt joonist 3). Oletame, et meil on vektor **(0, 1)**. Seda vektorit võime tõlgendada mitut moodi:
 * Vektor võib olla suunavektor. Näiteks võib osutada, mis suunas tuul puhub. Joonistades vektori näiteks kaardi peale, millel on x- ja y-telg, näeme, et vektor osutab põhja ja seega tuul puhub lõunast põhja ehk tegu on lõunatuulega.
 * Sama vektor võib näidata ka nihutamist 1 ühiku võrra mööda y-telge. Olles punktis (2, 2) ja liikudes 1 ühiku võrra mööda y-telge, satume koordinaatidele (2, 3).
 * Vektor võib olla ka üks baasvektoritest ristkoordinaatide süsteemis.
