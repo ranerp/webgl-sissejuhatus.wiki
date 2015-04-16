@@ -45,7 +45,7 @@ Meetod kutsutakse välja iga tsükkel. Selleks hetkeks on kõik vajalikud andmed
 
 ## Objektide ja kaamera liigutamine
 
-Enne kaadri renderdamist ekraanile tuleb meil objektide liigutamiseks maatrikseid uuendada.
+Enne kaadri renderdamist ekraanile, tuleb meil objektide liigutamiseks maatrikseid uuendada.
 ```
 //Kutsutakse välja Looper objektis iga kaader
 function loop(deltaTime) {
