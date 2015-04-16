@@ -1,6 +1,6 @@
 Tere tulemast, WebGL'i ja graafika programmeerimise huviline!
 
-Käesolevalt leheküljelt leiab õppematerjali algajale, kes soovib omandada baasteadmised WebGL'st ja saada sissejuhatuse graafika programmeerimisse. Materjali läbides peaks õppijal tekkima parem ettekujutus, kuidas tänapäeval läbi API (_Application Programming Interface_) GPU'ga suhtlemine käib ja kuidas näeb välja renderdamise järjekord.
+Käesolevalt leheküljelt leiab õppematerjali algajale, kes soovib omandada baasteadmised WebGL'st ja saada sissejuhatuse graafika programmeerimisse. Materjali läbides peaks õppijal tekkima parem ettekujutus, kuidas tänapäeval läbi API (_Application Programming Interface_) GPU'ga suhtlemine käib ja kuidas näeb välja renderdamise järjekord. WebGL'ga seotud teema on väga suur ja lai ning me ei saa käsitleda absoluutselt kõike, mistõttu on koostatud materjal küllaltki kokkuvõtlik, kuid siiski piisavalt informatiivne. 
 
 WebGL'i kasutatakse selleks, et kuvada 3D maailma 2D tasandile. WebGL ei ole ka fikseeritud funktsionaalsusega, mis meie eest igasugused maatriksite ja vektoritega seotud toimetused ära teeks, vaid kõik on vaja programmeerija poolt ise defineerida. Sellest asjaolust tulenevalt on vaja omandada teadmisi graafika  programmeerimisest ja sellega seonduvast matemaatikas ning füüsikast. Kogu kompott on alguses kindlasti väga raskesti seeditav, kuid sihikindlus viib võidule. Ei tasu pead norgu lasta!
 
