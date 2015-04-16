@@ -10,7 +10,7 @@ Terminid on alfabeedilises järjekorras.
 * **küllastunud - ambient**: Valguskomponent, mis täidab terve ruumi
 * **läikiv - specular**: Valguskomponent, mis peegeldub valgusallikalt vaataja silma.
 * **maailmaruum - world space**: Süsteem, kus kõik objektid ja kaamerad paiknevad
-* **mudelmaatriks - model matrix, object matrix**: _Maatriks, millega viia objekt või mudel maailmaruumi_
+* **mudelmaatriks - model matrix, object matrix**: Maatriks, millega viia objekt või mudel maailmaruumi
 * **normaliseeritud seadme ruum - normalized device coordinates**: Ruum, kus kõik koordinaadid on normaliseeritud
 * **objektruum - object space**: Süsteem, kus objekti tipud suhtes üksteisega paiknevad
 * **perspektiivi projekteerimine - perspective projection**: 3D ruumis paikneva tipu 2D ruumi viimine.
