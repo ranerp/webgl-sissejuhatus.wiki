@@ -25,7 +25,7 @@
       * [bufferData()](bufferData) 
       * [clearColor()](clearColor)
       * [clear()](clear)
-      * [colorMask()](colorMash)
+      * [colorMask()](colorMask)
       * [compileShader()](compileShader)
       * [createShader()](createShader)
       * [createProgram()](createProgram)
