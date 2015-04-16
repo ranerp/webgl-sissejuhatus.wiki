@@ -1,5 +1,7 @@
 WebGL'ga seotud teema on väga suur ja lai ning me ei saa käsitleda kõike, mistõttu on koostatud materjal väga kokkuvõtlik. Kindlasti võib ette tulla mitmeid asju, millest aru ei saa või vajaks detailsemat seletust ja julgelt tasub lugeda lisamaterjali, mis teooria osas on välja toodud.
 
+Võid alustada õppimist nii teooria lugemisega kui ka praktika tegemisega. Iga praktika osa alguses on viidatud teooria osale, mida peaks siiski enne lugema. Iga praktilise osaga käib kaasas lähtekood, mida on võimalik uurida ja puurida päikeseloojanguni. Alljärgnevalt leiad ühe võimalikust õpiteest, kuidas materjali kasutada. 
+
 ### Lähtekood
 Lähtekood on meie põhiline õppevahend. Lähtekood on kommenteeritud detailideni, nii et õppur, kes on oskuslik lähtekoodi lugeja võib saada päris palju informatsiooni, lugedes lihtsalt lähtekoodi.
 
