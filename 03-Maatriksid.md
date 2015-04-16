@@ -28,7 +28,7 @@ Me tahame jätta mulje, et pilt mida me vaatame on ruumiline, kuigi tegelikult o
 
 Asume koodi kallale.
 
-Kuna meil on vaja igale tipule, mis saadetakse tipuvarjundajasse rakendata maatrikseid on meil vaja tipuvarjundajasse sisse viia mõningased muudatused. Esiteks on vaja defineerida ühtsed muutujad (_uniform_). Nendele muutujatele on võimalik ligipääseda nii tipu- kui ka lagivarjundajast.
+Kuna meil on vaja igale tipule, mis saadetakse tipuvarjundajasse rakendata maatrikseid, muudame tipuvarjundajat. Esiteks on vaja defineerida ühtsed muutujad (_uniform_). Nendele muutujatele on võimalik ligipääseda nii tipu- kui ka lagivarjundajast.
 
 ```
 uniform mat4 u_ModelMatrix;
@@ -66,7 +66,7 @@ mat4.translate(modelMatrix, modelMatrix, objectAt);
 
 Mudelmaatriksit defineerides transleerime ta ka (0, 0, 0) koordinaatidelt veidi ekraani sisse. **-z** on paremakäe süsteemis ekraani sisse. Kasutame selleks **mat4.translate()** meetodit.
 
-> Suru parem rusikas kokku. Tõsta nimetisõrm püsti (y-telg). Liiguta põial kõrvale (x-telg). Liiguta keskmine sõrm nii, et see näitaks sinu suunas (z-telg). Nüüd peaks nimetisõrm näitama otse lakke, põial sinust paremale ja keskmine sõrm osutama sinu suunas. Sõrme suund näitab telje positiivset suunda.
+> Suru parem rusikas kokku. Tõsta nimetisõrm püsti (y-telg). Liiguta pöial kõrvale (x-telg). Liiguta keskmine sõrm nii, et see näitaks sinu suunas (z-telg). Nüüd peaks nimetisõrm näitama otse lakke, pöial sinust paremale ja keskmine sõrm osutama sinu suunas. Sõrme suund näitab telje positiivset suunda.
 
 ### Kaameramaatriks
 ```
@@ -94,7 +94,7 @@ var projectionMatrix = mat4.create();
  mat4.perspective(projectionMatrix, 45.0, GL.viewportWidth / GL.viewportHeight, 1.0, 1000.0);
 ```
 
-Projektsioonmaatriksi abil on võimalik meil tipud ette valmistada projekteerimiseks 2D ruumi. See maatriks iselooomustab meie tüvipüramiidi, mis defineerib meie ruumi, mida me näeme. Hetkel on vaatevälja nurk 45 kraadi, mis näeb suhteliselt sobilik välja. Maatriksi loomiseks on vaja määrata ka tüvipüramiidi lähim ja kaugem tasand, mis meil on **1.0** ja **1000.0**.
+Projektsioonmaatriksi abil on võimalik tipud ette valmistada projekteerimiseks 2D ruumi. See maatriks iseloomustab meie tüvipüramiidi, mis defineerib meie ruumi, mida me näeme. Hetkel on vaatevälja nurk 45 kraadi, mis näeb suhteliselt sobilik välja. Maatriksi loomiseks on vaja määrata ka tüvipüramiidi lähim ja kaugem tasand, mis on **1.0** ja **1000.0**.
 
 > Tasub olla ettevaatlik liiga suurte suhetega lähima ja kaugema tasandi vahel. Liiga suure suhte korral võib sügavusväärtuse asuda väga väga väikeses vahemikus - 0.999999 < z < 1.0.
 
