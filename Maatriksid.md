@@ -2,7 +2,7 @@ Maatriksid on graafika programmeerimise juures kõige tähtsamad objektid. Nende
 
 Nagu teada on meie maailm kolmemõõtmeline ja seega on mõistlik arvutis kujutada objekte kolmemõõtmelisena, millel on x, y, z kooordinaadid. Tegelikult aga jääb kolmest mõõtmest väheks. Nimelt kui meil on vaja objekti pöörata või tema mõõtkava suurendada/vähendada, piisab meile 3x3 maatriksist, kuid transleerimist ei saa 3x3 maatriksi korrutamisel sooritada. Seetõttu tuleb meil maatriksid ja vektorid viia homogeensesse ruumi (_homogeneous space_), kus on neli mõõdet.
 
-Alguses kindlasti tundub, et see ruum on väga keeruline, kuid lähemalt vaadates on tegelikult väga lihtne. Viimast skalaari w saab kasutada selleks, et ladustada sinna translatsioon, mis võimaldab meil defineerida translatsiooni maatriksid. Skalaari w kasutatakse ka selleks, et punkt projekteerida mingisse ruumi jagades komponendid (x/w, y/w, z/w) skalaariga läbi.
+Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on tegelikult väga lihtne. Viimast skalaari w saab kasutada selleks, et ladustada sinna translatsioon, mis võimaldab meil defineerida translatsiooni maatriksid. Skalaari w kasutatakse ka selleks, et punkt projekteerida mingisse ruumi jagades komponendid (x/w, y/w, z/w) skalaariga läbi.
 
 > **w = 0.0** | vec4(x, y, z, 0.0) - tegemist on suunavektori, mitte punktiga.
 
