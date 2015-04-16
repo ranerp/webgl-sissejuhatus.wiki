@@ -29,7 +29,7 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoor
 
 **Joonis 7** Maatriksi abil transformeerimine
 
-> WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektiruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektiruumis).
+> WebGL's kasutatakse veerumaatrikseid. Maatriksite korrutamine on antikommutatiivne ja seega tuleb maatriks korrutada vektoriga ja mitte vastupidi. Kui meil on vaja vektor viia objektruumist maailmaruumi ja sealt edasi kaameraruumi tuleb see sooritada järgmises järjekorras: kaameramaatrix * maailmamaatrix * vektor (objektruumis).
 
 Maatriksis olevad baasvektorite koordinaadid ei ole midagi muud, kui tegurid lineaarkombinatsioonis, mille abil iga vektori koordinaat projekteerida vastavale teljele. Kõik projekteeritud koordinaadid kokku moodustavad uue vektori, mis paikneb transformeerimiseks kasutatatud maatriksi koordinaatsüsteemis.
 
