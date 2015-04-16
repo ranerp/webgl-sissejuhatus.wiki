@@ -1,4 +1,4 @@
-WebGL'ga seotud teema on väga suur ja lai ning me ei saa käsitleda absoluutselt kõike, mistõttu on koostatud materjal küllaltki kokkuvõtlik, kuid siiski piisavalt informatiivne. Kindlasti võib ette tulla mitmeid asju, millest aru ei saa või vajaks detailsemat seletust ja julgelt tasub lugeda lisamaterjali, mis teooria osas on välja toodud.
+Kindlasti võib ette tulla mitmeid asju, millest aru ei saa või vajaks detailsemat seletust ja julgelt tasub lugeda lisamaterjali, mis teooria osas on välja toodud.
 
 Võid alustada õppimist nii teooria lugemisega kui ka praktika tegemisega. Iga praktika osa alguses on viidatud teooria osale, mida peaks siiski enne lugema. Iga praktilise osaga käib kaasas lähtekood, mida on võimalik uurida ja puurida päikeseloojanguni. Alljärgnevalt leiad ühe võimalikust õpiteest, kuidas materjali kasutada. 
 
