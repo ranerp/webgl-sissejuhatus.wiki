@@ -1,4 +1,4 @@
-WebGL'ga seotud teema on väga suur ja lai, siis me ei saa käsitleda kõike, mida oleks vaja teada ja koostatud materjal on väga kokkuvõtlik. Kindlasti võib ette tulla mitmeid asju, millest aru ei saa või vajaks detailsemat seletust ja julgelt tasub lugeda lisamaterjali, mis teooria osas on välja toodud.
+WebGL'ga seotud teema on väga suur ja lai ning me ei saa käsitleda kõike, mistõttu on koostatud materjal väga kokkuvõtlik. Kindlasti võib ette tulla mitmeid asju, millest aru ei saa või vajaks detailsemat seletust ja julgelt tasub lugeda lisamaterjali, mis teooria osas on välja toodud.
 
 ### Lähtekood
 Lähtekood on meie põhiline õppevahend. Lähtekood on kommenteeritud detailideni, nii et õppur, kes on oskuslik lähtekoodi lugeja võib saada päris palju informatsiooni, lugedes lihtsalt lähtekoodi.
