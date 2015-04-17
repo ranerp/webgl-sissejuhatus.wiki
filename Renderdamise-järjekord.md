@@ -31,6 +31,6 @@ Pikslivarjundaja programm defineeritakse programmeerija poolt ja tema eesmärk o
 ### Märkused
 
 * WebGL järjekord erineb OpenGL'i omast selle poolest, et puudub _Tessellation_ etapp ja geomeetriavarjundaja.
-* Fragmenti võib vaadelda, kui andmeid, mida on vaja, et moodustada piksel. Fragment sisaldab endas lisaks muud informatsiooni, mille põhjal on võimalik teha järelduse, kas kirjutada uus piksel kaadripuhvrisse või mitte.
+* Fragmenti võib vaadelda kui andmeid, mida on vaja, et moodustada piksel. Fragment sisaldab endas lisaks muud informatsiooni, mille põhjal on võimalik teha järelduse, kas kirjutada uus piksel kaadripuhvrisse või mitte.
 
    
