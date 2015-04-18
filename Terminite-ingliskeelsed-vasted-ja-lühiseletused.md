@@ -22,7 +22,7 @@ Terminid on alfabeedilises järjekorras.
 
 **mudelmaatriks - model matrix, object matrix**: Maatriks, millega viia objekt või mudel maailmaruumi.
 
-**normaliseeritud seadme ruum - normalized device coordinates**: Ruum, kus kõik koordinaadid on normaliseeritud.
+**normaliseeritud seadme ruum - normalized device coordinates**: Ruum, mida tunnevad kõik seadmed ja koordinaadid on vahemikus [-1, 1].
 
 **objektruum - object space**: Süsteem, kus objekti tipud suhtes üksteisega paiknevad.
 
