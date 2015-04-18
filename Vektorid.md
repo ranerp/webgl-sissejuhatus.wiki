@@ -7,7 +7,7 @@ Vektor on massiiv numbritega. Vektoris olevate numbrite arv tähistab vektori di
 Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vektoriga defineerime (vt joonist 3). Oletame, et meil on vektor **(0, 1)**. Seda vektorit võime tõlgendada mitut moodi:
 * Vektor võib olla suunavektor. Näiteks võib osutada, mis suunas tuul puhub. Joonistades vektori näiteks kaardi peale, millel on x- ja y-telg, näeme, et vektor osutab põhja ja seega tuul puhub lõunast põhja ehk tegu on lõunatuulega.
 * Sama vektor võib näidata ka nihutamist 1 ühiku võrra mööda y-telge. Olles punktis (2, 2) ja liikudes 1 ühiku võrra mööda y-telge, satume koordinaatidele (2, 3).
-* Vektor võib olla ka üks baasvektoritest ristkoordinaatide süsteemis.
+* Vektor võib olla ka üks baasvektoritest ristkoordinaatide süsteemis ehk defineerida ühte koordinaatsüsteemi telge.
 * Vektor võib tähistada punkti süsteemis. Vektorit võib vaadelda ka kui nihutamist ristkoordinaatide süsteemi (0, 0) punktist. Kasutades eelpool defineeritud vektorit (0, 1), liigume kõigepealt 0 ühiku võrra mööda x-telge ja 1 ühiku võrra mööda y-telge, sattudes koordinaatidele (0, 1).    
 
 ![2D vektorid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vector.png)
@@ -78,6 +78,10 @@ Vektor tähistab mitut asja ja see on meie enda teha, mida me täpselt mingi vek
 ![Vektorite skalaar- ja ristkorrutis](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/vectordotcross.png)
 
 **Joonis 3** Vektorite skalaar ja ristkorrutis
+
+## Ühikvektor
+
+Ühikvektori pikkus on 1. Suunavektorid on tavaliselt ühikvektorid. Ühikvektori hea omadus on see, et näiteks skalaarkorrutades seda vektorit teise vektoriga, ei lisandu uuele vektorile magnituudi ja saadakse teise vektori projekteeritud pikkus ühikvektorile (vt joonist 3).
 
 ## Lisamaterjal
 * http://chortle.ccsu.edu/VectorLessons/vectorIndex.html
