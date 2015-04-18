@@ -1,4 +1,4 @@
-Seob defineeritud tekstuuri WebGL kontekstiga. Sidudes tekstuuri kontekstiga on meil võimalik muuta tekstuuri parameeterid ehk kuidas tekstuur käituma peaks. Kui me tahame mingit pilti antud tekstuuri laadida peame selle kindlasti enne siduma.
+Seob defineeritud tekstuuri WebGL kontekstiga. Sidudes tekstuuri kontekstiga on meil võimalik muuta tekstuuri parameeterid ehk kuidas tekstuur käituma peaks. Kui me tahame mingit pilti sellessetekstuuri laadida peame selle kindlasti enne siduma.
 
 ```
 void bindTexture(target texture object);
