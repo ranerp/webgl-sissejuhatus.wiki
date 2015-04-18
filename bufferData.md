@@ -1,4 +1,4 @@
-Loob mälus puhvri ja annab sinna andmed, parameetriks antud massiivist. Kui massiivi ei ole defineeritud on puhvris olevad andmed 0.
+Loob mälus puhvri ja saadab sinna andmed, parameetriks defineeritud massiivist. Kui massiivi ei ole defineeritud on puhvris olevad andmed 0.
 
 ```
 void bufferData(target, size or data, usage);
