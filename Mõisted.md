@@ -1,6 +1,6 @@
 _API_ – Hulk toimetusi, protokolle ja töövahendeid, mille abil arendatakse tarkvara.
 
-_OpenGL (Open Graphics Library)_ - Madalatasemeline API, mille abil suhelda graafikaprotsessoriga. OpenGL on kõige rohkem kasutatud 2D ja 3D graafika API antud tööstusharus.
+_OpenGL (Open Graphics Library)_ - Madalatasemeline API, mille abil suhelda graafikaprotsessoriga. OpenGL on kõige rohkem kasutatud 2D ja 3D graafika API selles tööstusharus.
 
 _OpenGL ES (OpenGL for Embedded Systems)_ – Alamhulk OpenGL API-st. Leiab kasutust mobiilsetes seadmetes.
 
@@ -12,6 +12,6 @@ _GLSL (OpenGL Shading Language)_ – Baseerub ANSI C keelel. Keelt on laiendatud
 
 _Varjundaja (Shader)_ – Programm, mis jookseb graafika järjekorras kindlal etapil. OpenGL-il baseeruvates API-des kirjutatakse programm GLSL keeles, Direct3D puhul HLSL keeles.
 
-_Tipuvarjundaja (Vertex Shader)_ – Käsitleb tippude töötlemist. Tavaliselt toimub antud etapis tippude transformeerimine objektruumist projektsioonruumi e. kolmemõõtmeline tipp projekteeritakse kahemõõtmelisse ruumi (olenevalt tehnikast, mida kasutatakse, ei pruugi see muidugi alati nii olla). Tipuvarjundajas toimub ka muude atribuutide eelsätestamine järgmiste etappide jaoks. 
+_Tipuvarjundaja (Vertex Shader)_ – Käsitleb tippude töötlemist. Tavaliselt toimub etapis tippude transformeerimine objektruumist projektsioonruumi e. kolmemõõtmeline tipp projekteeritakse kahemõõtmelisse ruumi (olenevalt tehnikast, mida kasutatakse, ei pruugi see muidugi alati nii olla). Tipuvarjundajas toimub ka muude atribuutide eelsätestamine järgmiste etappide jaoks. 
 
-_Pikslivarjundaja (Fragment Shader)_ – Käsitleb piksli/fragmendi töötlemist. Antud etapp on viimane programmeeritav etapp. Lihtsamal juhul toimub antud varjundajas vaid fragmendi värvi määramine, mis siis ekraanile kuvatakse. Tavaliselt toimub antud etapis ka valgusarvutused, varjude lisamine jms. 
+_Pikslivarjundaja (Fragment Shader)_ – Käsitleb piksli/fragmendi töötlemist. See etapp on viimane programmeeritav etapp. Lihtsamal juhul toimub varjundajas vaid fragmendi värvi määramine, mis siis ekraanile kuvatakse. Tavaliselt toimub etapis ka valgusarvutused, varjude lisamine jms. 
