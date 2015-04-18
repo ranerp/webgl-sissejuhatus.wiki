@@ -17,8 +17,8 @@ Lähtekoodi struktuur on järgmine:
 ```
 ////////////////////////////Osa, mis loob konteksti ja laeb meie varjundajad serverist/////////////
 
-Antud osa tegeleb meile tüütu osaga ehk varjundajate laadimisega ja konteksti loomisega.
-Antud osa ei muutu peatükkide vältel. Muutuvad vaid failide asukohtade väärtused.
+See osa tegeleb meile tüütu osaga ehk varjundajate laadimisega ja konteksti loomisega.
+See osa ei muutu peatükkide vältel. Muutuvad vaid failide asukohtade väärtused.
 
 /////////////////////////// LESSON00 - ESIMENE KOLMNURK ///////////////////////////////////////////
 
@@ -64,7 +64,7 @@ Kui kasutate NodeJS serverit, siis räägime pikemalt osas [Ettevalmistus](Ettev
 
 Tööta kõik praktika peatükid korralikult läbi. Paralleelselt uuri teooriat ja ära karda asju ka mujalt uurida. Kõike ei pruugi kohe mõista ja mõistmine võib saabuda hilinemisega.
 
-Teooria osas on ära toodud WebGL meetodid ja näitekood, kuidas meetodit kasutada. Kui ei ole täpselt selge, mida antud meetod teeb, siis uuri seda sealt.
+Teooria osas on ära toodud WebGL'i meetodid ja näitekood, kuidas meetodit kasutada. Kui ei ole täpselt selge, mida antud meetod teeb, siis uuri seda sealt.
 
 Uuri näitekoodi. Muuda näitekoodi. Kui on välja toodud ülesanded, lahenda need. Ürita olla loominguline ja ise midagi teha. Võib selguda, et mingi asi ei ole teostatav või ei ole piisavalt teadmisi. Võib juhtuda, et järsku hakkad mõistma, miks on asju just sellisel viisil lahendatud.
 
