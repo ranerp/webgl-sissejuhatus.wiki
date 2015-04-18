@@ -2,7 +2,7 @@ Maatriksid on graafika programmeerimise juures kõige tähtsamad objektid. Nende
 
 Nagu teada on meie maailm kolmemõõtmeline ja seega on mõistlik arvutis kujutada objekte kolmemõõtmelisena, millel on x, y, z kooordinaadid. Tegelikult aga jääb kolmest mõõtmest väheks. Nimelt kui meil on vaja objekti pöörata või tema mõõtkava suurendada/vähendada, piisab meile 3x3 maatriksist, kuid transleerimist ei saa 3x3 maatriksi korrutamisel sooritada. Seetõttu tuleb meil maatriksid ja vektorid viia homogeensesse ruumi (_homogeneous space_), kus on neli mõõdet.
 
-Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on tegelikult väga lihtne. Viimast skalaari w saab kasutada selleks, et ladustada sinna translatsioon, mis võimaldab meil defineerida translatsiooni maatriksid. Skalaari w kasutatakse ka selleks, et punkt projekteerida mingisse ruumi jagades komponendid (x/w, y/w, z/w) skalaariga läbi.
+Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on see tegelikult väga lihtne. Viimast skalaari w saab kasutada selleks, et ladustada sinna translatsioon, mis võimaldab meil defineerida translatsiooni maatriksid. Skalaari w kasutatakse ka selleks, et punkt projekteerida mingisse ruumi jagades komponendid (x/w, y/w, z/w) skalaariga läbi.
 
 > **w = 0.0** | vec4(x, y, z, 0.0) - tegemist on suunavektori, mitte punktiga.
 
@@ -14,7 +14,7 @@ Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on tegeli
 
 **Joonis 1** Maatriksi ja vektori korrutamine 
 
-OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vaata joonist 1). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vaata joonist 2). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
+OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vt joonist 1). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vt joonist 2). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
 
 ```
 [X   0   0   0
