@@ -35,7 +35,7 @@ Käesoleva materjali omandamiseks on soovitavad alustuseks lugeda teooriast jär
 * [Renderdamise järjekord](Renderdamise-järjekord)
 * [Varjundajad](Varjundajad)
 
-Antud peatükid peaksid andma ettekujutuse, kuidas WebGL töötab. Neid teemasid tasub niikaua uurida, kuni tekib selge ülevaade, kuidas renderdamise järjekord töötab.
+Need peatükid peaksid andma ettekujutuse, kuidas WebGL töötab. Neid teemasid tasub niikaua uurida, kuni tekib selge ülevaade, kuidas renderdamise järjekord töötab.
 
 ### Samm 2
 
@@ -53,7 +53,7 @@ Apache lähtekood -> <peakaust>\builds\
 Kopeerida kausta, mida Apache serveerib -> C:\wamp\www\builds\
 ```
 
-Antud kaustas asuvad vastavate tundide lähtekood.
+Selles kaustas asuvad vastavate tundide lähtekood.
 
 Kui kasutate NodeJS serverit, siis räägime pikemalt osas [Ettevalmistus](Ettevalmistus). Sel juhul asuvad tundide lähtekoodid järgnevas kohas:
 ```
@@ -64,13 +64,13 @@ Kui kasutate NodeJS serverit, siis räägime pikemalt osas [Ettevalmistus](Ettev
 
 Tööta kõik praktika peatükid korralikult läbi. Paralleelselt uuri teooriat ja ära karda asju ka mujalt uurida. Kõike ei pruugi kohe mõista ja mõistmine võib saabuda hilinemisega.
 
-Teooria osas on ära toodud WebGL'i meetodid ja näitekood, kuidas meetodit kasutada. Kui ei ole täpselt selge, mida antud meetod teeb, siis uuri seda sealt.
+Teooria osas on ära toodud WebGL'i meetodid ja näitekood, kuidas meetodit kasutada. Kui ei ole täpselt selge, mida meetod teeb, siis uuri seda sealt.
 
 Uuri näitekoodi. Muuda näitekoodi. Kui on välja toodud ülesanded, lahenda need. Ürita olla loominguline ja ise midagi teha. Võib selguda, et mingi asi ei ole teostatav või ei ole piisavalt teadmisi. Võib juhtuda, et järsku hakkad mõistma, miks on asju just sellisel viisil lahendatud.
 
 ### Samm 4 või 5
 
-Hakka lahendama praktika viimases peatükis välja toodud [lisaülesandeid](09-Lisaülesanded). Kui antud ülesanded ei sobi mõtle ise midagi välja.
+Hakka lahendama praktika viimases peatükis välja toodud [lisaülesandeid](09-Lisaülesanded). Kui ülesanded ei sobi mõtle ise midagi välja.
 
 ### Samm 5 või 4
 
