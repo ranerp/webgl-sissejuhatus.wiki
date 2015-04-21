@@ -4,7 +4,7 @@ Loob mälus puhvri ja saadab sinna andmed, parameetriks defineeritud massiivist.
 void bufferData(target, size or data, usage);
 ```
 
-Viimane 3 parameeter defineerib, kuidas antud andmeid hakatakse kasutama:
+Viimane 3 parameeter defineerib, kuidas antud andmeid hakatakse kasutama (Microsoft):
 * _STATIC_DRAW_ - Andmed, ladustatakse ühe korra ja kasutatakse mitmeid kordi renderdamiseks.
 * _DYNAMIC_DRAW_ - Andmeid ladustatakse mitmeid kordi ja kasutatakse mitmeid kordi renderdamiseks.
 * _STREAM_DRAW_ - Andmeid ladustatakse ühe korra ja kasutatakse aega-ajalt.
