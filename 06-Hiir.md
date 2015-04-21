@@ -17,7 +17,7 @@ Järgnevalt paneme kaamera hiire abil liikuma. Meil on võimalik kasutada veebil
 > Selles osas on jällegi päris palju matemaatikat. Kaamerat implementeerides me sellest ei pääse. Tähtis on teada, et implementeerimise mooduseid on mitmeid ja igal moodusel on oma head ja vead. Tuleb vastavalt olukorrale kaaluda, mis on parim.
 
 ## Kuularite lisamine
-Esiteks on meil vaja lisada kuularid, mis kuulavad hiireklahvi vajutust ja selle lahtilaskmist. Peaks salvestama ka _boolean_ väärtuse, et kas hiir on sellel hetkel alla vajutatud või mitte. Niiviisi on meil võimalik kuulari _callback_ meetodiks kasutada samat funktsiooni.
+Esiteks on meil vaja lisada kuularid, mis kuulavad hiireklahvi vajutust ja selle lahtilaskmist. Peaks salvestama ka _boolean_ väärtuse, et kas hiir on sellel hetkel alla vajutatud või mitte. Niiviisi on meil võimalik kuulari _callback_ meetodiks kasutada ühte funktsiooni.
 ```
 //Kas hiireklahv on all või mitte
 APP.isMouseDown = false;
