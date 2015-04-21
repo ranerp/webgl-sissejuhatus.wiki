@@ -11,7 +11,7 @@ var vertexShader = "
   }  
 ";
 
-//Massiiv, mis sisaldab tippe, mida tahame renderdada. 3 tippu ehk 1 kolmnurka (kui kasutame gl.TRIANGLES)
+//Massiiv, mis sisaldab tippe, mida tahame renderdada. 3 tipu ehk 1 kolmnurka (kui kasutame gl.TRIANGLES)
 var myVerticesData = [
    0.0,  1.0, 0.0
   -1.0, -1.0, 0.0,
