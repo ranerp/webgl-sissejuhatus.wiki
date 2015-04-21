@@ -4,7 +4,7 @@ WebGL pipeline's on kaks varjundajat, mida on võimalik programmeerida: tipuvarj
 
 Varjundajates on võimalik ligi pääseda tekstuuridele, ühtsetele muutujatele (_uniforms_), ühtsete muutujate blokkidele (_uniform blocks_). Tuleb meeles pidada, et ressursside kasutamisel on piir ja tavaliselt on kindlalt ära määratud iga tüübi maksimaalne arv.
 
-Varjundajaid kirjutatakse _OpenGL Shading Language_ (GLSL) abil, mis baseerub ANSI C keelel. WebGL pipeline kasutab _OpenGL ES Shading Language 1.0_ versiooni. GLSL on küll sarnane, kuid on mõeldud siiski paralleelselt jooksutamiseks ja teheteks maatriksite ja vektoritega.
+Varjundajaid kirjutatakse _OpenGL Shading Language_ (GLSL) abil, mis baseerub ANSI C keelel. WebGL pipeline kasutab _OpenGL ES Shading Language 1.0_ versiooni. GLSL on küll sarnane, kuid on mõeldud siiski paralleelselt jooksutamiseks ja teheteks maatriksite ja vektoritega. (Khronos Group)
 
 > Kindlasti uurida ja kasutada WebGL juhendkaarti. Huvi korral võib põhjalikumalt uurida ka GLSL spetsifikatsiooni.
 
