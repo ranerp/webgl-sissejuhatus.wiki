@@ -74,7 +74,7 @@ function setMaterialUniforms() {
 }
 ```
 
-Meil on defineeritud kaks erinevat valgust. Ühte kasutame tekstuuri renderdamisel ja teist stseeni renderdamisel. Seetõttu on meil vaja vastavates renderdamismeetodies saata programmi erinevad valgused.
+Meil on defineeritud kaks erinevat valgust. Ühte kasutame tekstuuri renderdamisel ja teist stseeni renderdamisel. Seetõttu on meil vaja vastavates renderdamismeetodites saata programmi erinevad valgused.
 
 ### Tekstuuri renderdamisel meetodis **renderToTexture()**
 
