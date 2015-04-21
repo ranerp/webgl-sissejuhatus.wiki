@@ -12,7 +12,7 @@ Järgmiste ruumide ja konverteerimistega tegeleb _API_ ja neid me iseseisvalt mu
 
 ### Vaade
 Vaade defineerib, mis tipud on kaamerale nähtavad. Vaade, kus arvestatakse ka perspektiivi on kujult ära lõigatud tipuga püramiid ehk tüvipüramiid (vt joonist 1).
-> Ilma perspektiivita vaade on ortograafiline vaade, mis on kujult risttahukas. Vaate tippude koordinaat **w** ei muutu. Perspektiivi ei arvestata ja seega objekti kaugusest ei olene objekti mõõtmed. Kasutatakse 2D maailma loomiseks.
+> Ilma perspektiivita vaade on ortograafiline vaade, mis on kujult risttahukas. Vaate tipude koordinaat **w** ei muutu. Perspektiivi ei arvestata ja seega objekti kaugusest ei olene objekti mõõtmed. Kasutatakse 2D maailma loomiseks.
 
 Tüvipüramiidil on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 * Lähem (_near_) - Kaamerale lähim tasand z-teljelt vaadatuna.
@@ -42,7 +42,7 @@ Kaameraruum on vaade maailmale läbi kaamerasilma. Tipud paiknevad koordinaatide
 ### Pügamisruum
 Pügamisruumi konverteeritakse tipud joonisel 1 näidatud tüvipüramiidi abil (ortograafilise projektsiooni korral risttahukas), mis defineeritakse projektsioonmaatriksi abil. Kõik tipud, mis ei asu püramiidis pügatakse ja nad ei jõua pikslivarjundajasse. Tipuvarjundaja väljastab tippe pügamisruumi. 
 
-Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paiknevates tipudes on **w** koordinaadis vajalik info, et tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tipud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
+Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paiknevates tipudes on **w** koordinaadis vajalik info, et tipp 2D ruumi projekteerida. Pügamisruumis olevatele tipudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tipud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
 
 > Vajalik info tipu koordinaati **w** saadakse projektsioonmaatriksi korrutamisel, kus toimub tehe **w** = **z**.
 
@@ -69,9 +69,9 @@ Selle ruumi koordinaadid on ekraanil olevate pikslite koordinaadid.
 
 Ruumis on koordinaat (0, 0) vasak ülemine äär. Kui siiamaani on y-telje positiivne suund olnud ülesse, siis aknaruumis on alla.
 
-![Tippude konverteerimine renderdamise järjekorras](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/coordinatespaces.png)
+![Tipude konverteerimine renderdamise järjekorras](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/coordinatespaces.png)
 
-**Joonis 2** Tippude konverteerimine renderdamise järjekorras
+**Joonis 2** Tipude konverteerimine renderdamise järjekorras
 
 > Uuri kindlasti: http://www.realtimerendering.com/udacity/transforms.html
 
