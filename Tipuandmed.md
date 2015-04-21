@@ -3,7 +3,7 @@ Objektide renderdamiseks on vaja WebGL'le anda andmeid, mida saaks renderdada. V
 > Pea meeles! WebGL tegeleb renderdamise järjekorras vaid osaga, mida oleks käsitsi mõttetu teha. Võrreldes vana OpenGL API'ga ei oma ta mingit kontseptsiooni ruumist, valgusest, objektidest, vaid renderdab vaid seda, mis talle ette söödetakse. Seetõttu on meil olemas ka varjundajad, kus me saame vahepeal andmetega manipuleerida.
 
 ## Primitiivid
-Massiivis olevaid andmeid on võimalik tõlgendada mitut moodi. Tippude loend võib defineerida järgmiseid primitiive:
+Massiivis olevaid andmeid on võimalik tõlgendada mitut moodi. Tippude loend võib defineerida järgmiseid primitiive (Sellers et al., 2013):
 * **Kolmnurkade riba** (_GL_TRIANGLE_STRIP_) - Kolm järjestikku tippu moodustavad kolmnurga. Riba vaatab selles suunas, mis suunas on keeratud esimene kolmnurk.
 * **Iseseisvad kolmnurgad** (_GL_TRIANGLES_) - Tipud 0, 1, 2 moodustavad kolmnurga. Tipud 3, 4, 5 moodustavad kolmnurga jne. 
 * **Kolmnurkade lehvik** (_GL_TRIANGLE_FAN_) - Esimene tipp on fikseeritud. Järgmised kahe tipu grupid moodustavad kolmnurga. Kolmnurgad on nt. (0, 1, 2), (0, 3, 4) jne.
@@ -31,7 +31,6 @@ Kui meil on sadu tuhandeid tippe, siis seda massiivi kasutades vähendame andmem
 1. **Tipu koordinaadid** - Iga koordinaat on 32-bitine arv ehk 4 baiti. Kokku 12 baiti.
 1. **Normaalvektor** (vektor, mis on tasapinnaga risti) - Samuti 12 baiti.
 1. **Tekstuuri koordinaadid** - 8 baiti.
-
 
 
 
