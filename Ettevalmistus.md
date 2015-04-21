@@ -11,7 +11,7 @@ Kasutame Node.js'i ja tema järgnevaid mooduleid:
 * **Browserify** http://browserify.org/ - Võimaldab meil kasutada **require()** meetodit, millega erinevad moodulid sisse laadida.
 * **Watchify** https://github.com/substack/watchify - Lähtekoodi muudatuste korral kompileerib koodi uuesti.
 
-## Node.js installeerimine Windows'is
+## Node.js installeerimine Windowsis
 1. Laadige alla ja installeerige Node.js.
 1. Vaja on seadistada teekond, kus Node.js täideviiv programm asub:
     * _Control Panel\System and Security\System\Advanced System Settings\Environment Variables_
