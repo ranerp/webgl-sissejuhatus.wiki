@@ -12,7 +12,7 @@ npm run lesson06
 ```
 
 ## Kaamera liigutamine hiirega
-Järgenvalt paneme kaamera hiire abil liikuma. Meil on võimalik kasutada veebilehitseja kuulareid. Kui kasutaja vajutab hiire klahvi alla ja mingis suunas seda liigutab on tal võimalik kaamerat juhtida. Kaamera pöörleb ka seekord ümber objekti. Me tahaks ka, et tal oleks võimalik objekti vaadata kaugemalt ja lähemalt. Selle jaoks kasutame hiire rullikut, millega saame muuta orbiidi raadiust. Seekord tuleb meil kasutada [sfäärilist koordinaatsüsteemi](Polaarne-ja-sfääriline-koordinaatsüsteem).
+Järgnevalt paneme kaamera hiire abil liikuma. Meil on võimalik kasutada veebilehitseja kuulareid. Kui kasutaja vajutab hiire klahvi alla ja mingis suunas seda liigutab on tal võimalik kaamerat juhtida. Kaamera pöörleb ka seekord ümber objekti. Me tahaks ka, et tal oleks võimalik objekti vaadata kaugemalt ja lähemalt. Selle jaoks kasutame hiire rullikut, millega saame muuta orbiidi raadiust. Seekord tuleb meil kasutada [sfäärilist koordinaatsüsteemi](Polaarne-ja-sfääriline-koordinaatsüsteem).
 
 > Selles osas on jällegi päris palju matemaatikat. Kaamerat implementeerides me sellest ei pääse. Tähtis on teada, et implementeerimise mooduseid on mitmeid ja igal moodusel on oma head ja vead. Tuleb vastavalt olukorrale kaaluda, mis on parim.
 
@@ -129,7 +129,7 @@ Kaamera arvutamiseks kasutame meetodit **updateCamera()**. Arvutamine toimub jä
 1. Leiame suunavektori kaamerast punkti: **sihtpunkt - asukoht**.
 1. Liidame kaamera asukoha ja suunavektori ning saame punkti, mida kaamera vaatab.
 1. Leiame x-telje vektori kasutades polaarkoordinaatsüsteemi.
-1. Järgenvalt saame vektorite ristkorrutisega leida vektori, mis defineerib kaamera üles vaatamise suuna.
+1. Järgnevalt saame vektorite ristkorrutisega leida vektori, mis defineerib kaamera üles vaatamise suuna.
 
 See lahendus sobib hästi FPS (läbi silmade vaadates) kaameraks. Meil on aga probleem. Kui me satume põhja- või lõunapoolusele läheb kaamera katki. Lahendada probleem, kus kaamera ei lähe hulluks on suhteliselt lihtne. Määrame, mis piiridest ei tohi meie vertikaalnurk välja minna. Lahendus sobiks ka kasutajale, sest jääb alles taju, kus asub objekti alumine ja ülemine osa.
 
