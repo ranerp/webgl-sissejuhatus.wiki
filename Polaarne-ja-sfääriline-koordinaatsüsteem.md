@@ -1,7 +1,7 @@
 Objektide defineerimiseks ruumis kasutame Cartesian'i koordinaatsüsteemi ehk ristkoordinaatide süsteemi, mille alternatiiviks oleks polaarne või sfääriline koordinaatsüsteem. Nende süsteemidega on võimalik implementeerida näiteks erinevaid kaameraid.
 
 ## Polaarne koordinaatsüsteem
-Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga, raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. See süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks. Telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
+Polaarses koordinaatsüsteemis defineeritakse punkti kahe muutujaga, raadius **r** ja nurk **θ**, mis moodustavad paari **(r, θ)**. See süsteem on kahemõõtmeline ja süsteemil on üks telg, mida nimetatakse polaarteljeks (Dunn, Parberry, 2011). Telg osutab tavaliselt paremale (vt joonist 1), kuid olenevalt vajadusele võib telge defineerida selliselt, et see osutaks objekti vaatamise suunda (3D mängumootorites).
 
 Punkti määramiseks kahemõõtmelises ruumis võib seda ette kujutada järgmiselt:
 * Vaata polaartelje osutamise suunas, ise asudes lähtepunktis.
