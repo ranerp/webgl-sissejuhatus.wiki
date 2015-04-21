@@ -9,7 +9,7 @@ Värvusi ei ole mõistlik arvutigraafikas defineerida lainepikkustega, vaid pare
 > Kui tavaliselt inimesed on harjunud, et värvid on vahemikus 0-255, siis varjundajates on see normaliseeritud ehk vahemikus 0-1.
 
 ## Valgustusmudel
-Reaalses peegeldub valgus mitme objekti pealt, enne kui ta jõuab inimese silma. Kui me arvestaks renderdamisel igat valguskiirt ja tema teekonda, muutuksid kalkulatsioonid väga keerukaks ja ressurssinõudlikuks, mida tänapäeval rahuldava kaadrisagedusega ei ole reaalajas jooksvas rakenduses võimalik saavutada. Aastal 1975 tutvustas Bui Tuong Phong valgustusmudelit, mis on kiire, piisavalt reaalne ja lihtne. Mudelis on neli komponenti: emiteeriv (_emmissive_), peegelduv (_specular_), hajus (_diffuse_) ja küllastunud (_ambient_).
+Reaalses peegeldub valgus mitme objekti pealt, enne kui ta jõuab inimese silma. Kui me arvestaks renderdamisel igat valguskiirt ja tema teekonda, muutuksid kalkulatsioonid väga keerukaks ja ressurssinõudlikuks, mida tänapäeval rahuldava kaadrisagedusega ei ole reaalajas jooksvas rakenduses võimalik saavutada. Aastal 1975 tutvustas Bui Tuong Phong valgustusmudelit, mis on kiire, piisavalt reaalne ja lihtne. Mudelis on neli komponenti: emiteeriv (_emmissive_), peegelduv (_specular_), hajus (_diffuse_) ja küllastunud (_ambient_) (Dunn, Parberry, 2011).
 * **Emiteeriv** - Radiatsiooni kogus, mida objekt kiirgab tasapinnast defineeritud suunas. Ei sõltu valguskiire langemise suunast.
 * **Peegelduv** - Valgus, mis tuleb otse valgusallikast ja peegeldub tasapinnast nagu täiesti sile peegel vaataja silma. Annab objektile läikiva välimuse.
 * **Hajus** - Valgus, mis tuleb allikast mingi nurga all ja hajutub ühtlaselt üle pinna.
