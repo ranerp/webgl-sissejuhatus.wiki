@@ -1,4 +1,4 @@
-Vektor on massiiv numbritega. Vektoris olevate numbrite arv tähistab vektori dimensiooni.  Geomeetriliselt võib vektorit vaadata kui suunatud sirglõikku, millel on pikkus ja suund. (Dunn, Parberry, 2011)
+Vektor on massiiv numbritega. Vektoris olevate numbrite arv tähistab vektori dimensiooni.  Geomeetriliselt võib vektorit vaadata kui suunatud sirglõiku, millel on pikkus ja suund. (Dunn, Parberry, 2011)
 * Vektori _pikkus_ näitab selle lõigu pikkust. Pikkus on skalaar.
 * Vektori _suund_ näitab, mis suunas vektor ruumis näitab.
 
