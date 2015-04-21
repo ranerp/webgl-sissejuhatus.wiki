@@ -49,7 +49,7 @@ APP.u_DirectionalLight = {
     "direction": GL.getUniformLocation(shaderProgram, "u_DirectionalLightDirection")
 };
 
-//Materiali ühtsete muutujate asukohad
+//Materjali ühtsete muutujate asukohad
 APP.u_Material = {
     "ambientColor": GL.getUniformLocation(shaderProgram, "u_MaterialAmbientColor"),
     "diffuseColor": GL.getUniformLocation(shaderProgram, "u_MaterialDiffuseColor"),
