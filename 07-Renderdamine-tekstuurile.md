@@ -51,7 +51,7 @@ GL.texParameteri(GL.TEXTURE_2D, GL.TEXTURE_MIN_FILTER, GL.LINEAR_MIPMAP_NEAREST)
 GL.generateMipmap(GL.TEXTURE_2D);
 ```
 
-Vaja on luua ka sügavuspuhver, milleks kasutame renderdamispuhvrit. Seda puhvrit on võimalik siduda vaid kaadripuhvriga. Sinna ei ole võimalik tavalisel moel andmeid saata. Sügavuspuhvris olevad arvud peavad olema võimelised sälitima rohkem informatsiooni, mistõttu kasutame _GL_DEPTH_COMPONENT16_ tüüpi.
+Vaja on luua ka sügavuspuhver, milleks kasutame renderdamispuhvrit. Seda puhvrit on võimalik siduda vaid kaadripuhvriga. Sinna ei ole võimalik tavalisel moel andmeid saata. Sügavuspuhvris olevad arvud peavad olema võimelised säilitima rohkem informatsiooni, mistõttu kasutame _GL_DEPTH_COMPONENT16_ tüüpi.
 
 ```
 //Loome sügavuspuhvri, mis hoiab pikslite sügavusi
