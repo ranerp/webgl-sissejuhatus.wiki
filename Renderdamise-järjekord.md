@@ -1,4 +1,4 @@
-_Rendering pipeline_ või renderdamise järjekord on rida samme, mis tuleb läbida, et ekraanile mingi objekt renderdada. Siin anname lihtsustatud ülevaate sammudest, mida tuleb teada, et materjalis kasutatavast koodist aru saada.
+_Rendering pipeline_ või renderdamise järjekord on rida samme, mis tuleb läbida, et ekraanile mingi objekt renderdada (Khronos Group, 2015). Siin anname lihtsustatud ülevaate sammudest, mida tuleb teada, et materjalis kasutatavast koodist aru saada.
 
 > Pea meeles! WebGL tegeleb renderdamise järjekorras vaid osaga, mida oleks käsitsi mõttetu teha. Võrreldes vana OpenGL API'ga ei oma ta mingit kontseptsiooni ruumist, valgusest, objektidest, vaid renderdab seda, mis talle ette söödetakse. Seetõttu on meil olemas ka varjundajad, kus me saame vahepeal andmetega manipuleerida.
 
