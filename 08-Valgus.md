@@ -213,7 +213,7 @@ Kui meil on teada, et stseenis on liikumatud objektid ja valgusallikad, on võim
 1. Lisa kasutajal võimalus mõlema valguse omadusi muuta.
 1. Mis ruumis toimub valguse arvutamine meie lähtekoodis?
 1. Kui on teada, et arvutil ei ole jõudlust palju, siis mis varjundajas oleks parem arvutusi teostada?
-1. Implementeeri punktvalgus (_point light_). Punktvalgust võib vaaldeda lambina, mis kiirgab igas suunas. 
+1. Implementeeri punktvalgus (_point light_). Punktvalgust võib vaadelda lambina, mis kiirgab igas suunas. 
 1. Muuda valgusarvutust nii, et objekti kaugenedes valguse tugevus nõrgeneb.
  
 
