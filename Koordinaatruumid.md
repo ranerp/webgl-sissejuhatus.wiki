@@ -24,7 +24,7 @@ Tüvipüramiidil on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 
 ![Vaade](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/viewfrustum.png)
 
-**Joonis 1** Prespektiivi projekteerimiseks kasutatav tüvipüramiid 
+**Joonis 1** Perspektiivi projekteerimiseks kasutatav tüvipüramiid 
 
 Tüvipüramiidi tasandid defineeritakse lähema ja kaugema tasandi koordinaatidega z-teljel ja kaamera vertikaalse vaatenurgaga.  
 
