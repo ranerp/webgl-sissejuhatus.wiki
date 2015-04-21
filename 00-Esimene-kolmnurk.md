@@ -35,7 +35,7 @@ var myVerticesData = [
 ];
 ```
 
-Ei ole ka eriti mõistlik, et võimas GPU, peaks koguaeg andmeid CPU käest küsima, mistõttu tuleb luua puhver GPU's, kuhu kõik need andmed salvestada. GPU's toimub paralleelne arvutamine ja seega on võimalik tohutu kiirusega sajad tuhanded tipud läbi töödelda ja kaadripuhvrisse saata.
+Ei ole ka eriti mõistlik, et võimas GPU, peaks koguaeg andmeid CPU käest küsima, mistõttu tuleb luua puhver GPU'is, kuhu kõik need andmed salvestada. GPU'is toimub paralleelne arvutamine ja seega on võimalik tohutu kiirusega sajad tuhanded tipud läbi töödelda ja kaadripuhvrisse saata.
 
 ```
 //Loome puhvri, kuhu tipuandmed viia. Seome ka puhvri kontekstiga, et temale käske edasi anda
