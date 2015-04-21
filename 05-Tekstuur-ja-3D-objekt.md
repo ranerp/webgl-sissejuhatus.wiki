@@ -114,7 +114,7 @@ Uus tipuatribuut on vaja ka aktiveerida.
  GL.enableVertexAttribArray(APP.a_TextureCoord);
 ```
 
-Järgenvalt saadame tekstuuri ühtse muutujana. Meil tuleb see ka aktiveerida.
+Järgnevalt saadame tekstuuri ühtse muutujana. Meil tuleb see ka aktiveerida.
 
 ```
 //Aktiveerime ja määrame tekstuuri
