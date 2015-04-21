@@ -18,7 +18,7 @@ Kasutame Node.js'i ja tema järgnevaid mooduleid:
     * Leida sealt _System variables\Path_
     * Sellesse muutujasse lisada Node.js installeerimise asukoht (nt _C:\Program Files (x86)\nodejs\;_)
 
-## Node.js installeerimine Linux'is
+## Node.js installeerimine Linuxis
 Uurige aadressilt https://github.com/joyent/node/wiki/installing-node.js-via-package-manager
 
 ## _Command Prompt_ vajalikke käskude teadmine
