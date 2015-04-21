@@ -32,7 +32,7 @@ Arvutuseks kasutatav valem on järgmine: **lõppvalgus = küllastunud + hajus + 
 
 > **·** tähistab vektorite skalaarkorrutist
 
-**küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>material</sub>)max(n·l, 0)**
+**küllastunud = (küllastunud<sub>ruum</sub> + küllastunud<sub>materjal</sub>)max(n·l, 0)**
 
 **hajus = hajus<sub>valgusallikas</sub> + hajus<sub>materjal</sub>**
 
