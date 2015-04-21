@@ -23,7 +23,7 @@ Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Ma
 
 ## Valguse arvutamine
 Mudelis ei võta me arvesse mitteotsest valgust ja arvestame vaid kiirtega, mis peegelduvad objektilt meie silma. Esiteks on meil vaja teada valguse ja materjali värvuseid. Vaja on teada ka:
-* valgusallika kiirgamissuunda
+* valgusallika kiirgamise suunda
 * punkti koordinaate
 * punkti tasapinna normaalvektorit
 * vaataja koordinaate
