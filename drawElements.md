@@ -1,4 +1,4 @@
-Meetodi abil renderdatakse tipupuhvris olevad tipud kui geomeetrilised primitiivid(kolmnurgad, jooned või hoopiski kolmnurkade lehvik...).  Renderdamiseks kasutatakse tippe, mis on defineeritud elementide massiivi poolt, mis sisaldab tippude asukoha indekseid tipupuhvris.
+Meetodi abil renderdatakse tipupuhvris olevad tipud kui geomeetrilised primitiivid(kolmnurgad, jooned või hoopiski kolmnurkade lehvik...).  Renderdamiseks kasutatakse tippe, mis on defineeritud elementide massiivi poolt, mis sisaldab tipude asukoha indekseid tipupuhvris.
 
 ```
 void drawElements(mode/primitive type, number of indexes/elements in array, type, offset);
@@ -9,7 +9,7 @@ void drawElements(mode/primitive type, number of indexes/elements in array, type
 //Loome uue puhvri kuhu tipuandmeid salvestada
 var myVertexBuffer = gl.createBuffer()
 
-//Tippude andmed. Sisaldavad ainult positsiooni
+//Tipude andmed. Sisaldavad ainult positsiooni
 var myVerticesData = [
    -1.0, -1.0,  1.0,
     1.0, -1.0,  1.0,
@@ -23,10 +23,10 @@ gl.bindBuffer(gl.ARRAY_BUFFER. myVertexBuffer);
 //Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud massiivist
 gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(myVerticesData), gl.STATIC_DRAW);
 
-//Loome puhvri, kuhu tippude indekseid salvestada
+//Loome puhvri, kuhu tipude indekseid salvestada
 var myIndexBuffer = gl.createBuffer();
 
-//Tippude indeksid
+//Tipude indeksid
 var myIndicesData = [
    0,  1,  2,
    0,  2,  3
@@ -35,7 +35,7 @@ var myIndicesData = [
 //Määrame elementide(indeksite) arvu antud massiivis, mida tuleb teada allpool olevas meetodis drawElements
 myIndexBuffer.numItems = 6;
 
-//Seome kontekstiga puhvri, mis sisaldab tippude indekseid
+//Seome kontekstiga puhvri, mis sisaldab tipude indekseid
 gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, myIndexBuffer);
 
 //Täidame eelpool seotud puhvri andmetega, mis tulevad üleval defineeritud indeksite massiivist
@@ -43,7 +43,7 @@ gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(myIndicesData), gl.STATIC
 
 ...
 
-//Seome kontekstiga tippude puhvri ja määrame veretxAttribPointer abil tipuatribuudi
+//Seome kontekstiga tipude puhvri ja määrame veretxAttribPointer abil tipuatribuudi
 //(positsiooni) asukoha antud massiivis
 
 ...
