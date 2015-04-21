@@ -12,7 +12,7 @@ npm run lesson00
 ```
 
 # Esimene kolmnurk
-Selles tunnis joonistame ekraanile lihtsa ühevärvilise kolmnurga. Alguses on vaja kirjutada päris palju koodi ja kõik tundub suht mõttetu, kuid see annab väga suure vabaduse luua meile spetsiifiline rakendus. Paljud tegevuses saab korraliku rakenduse loomise käigus abstraheerida (nt Three.js).
+Selles tunnis joonistame ekraanile lihtsa ühevärvilise kolmnurga. Alguses on vaja kirjutada päris palju koodi ja kõik tundub suhteliselt tülikas, kuid see annab väga suure vabaduse luua meile spetsiifiline rakendus. Paljud tegevuses saab korraliku rakenduse loomise käigus abstraheerida (nt Three.js).
 
 Nagu igas järgmises tunnis, tuleb esiteks luua WebGL kontekst, laadida varjundajate lähtekood, luua programm ja kompileeritud varjundajad siduda programmiga. Ühes rakenduses võib kasutada niipalju programme, kui just parasjagu vaja on. 
 
