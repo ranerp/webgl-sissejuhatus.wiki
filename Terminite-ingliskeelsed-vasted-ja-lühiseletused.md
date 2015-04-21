@@ -30,7 +30,7 @@ Terminid on alfabeetilises järjekorras.
 
 **pikslivarjundaja - fragment shader (OpenGL), pixel shader (Direct3D)**: Varjundaja, kus teostatakse arvutusi kolmnurgas paiknevate pikslite/fragmentide peal.
 
-**puhver - buffer**: GPU's paiknev mäluhulk, mingite andmetega.
+**puhver - buffer**: GPU'is paiknev mäluhulk, mingite andmetega.
 
 **projektsioonmaatriks - projection matrix, clip matrix**: Maatriks, millega tipud pügamisruumi viia ja neid pügamiseks ette valmistada.
 
