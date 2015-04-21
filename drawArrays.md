@@ -1,7 +1,7 @@
 Meetod, mis renderdab eelpool defineeritud ja seotud WebGLProgram objekti ja tipuandmete põhjal geomeetrilised primitiivid(kolmnurgad, jooned või hoopiski kolmnurkade lehvik...).
 
 ```
-void drawArrays(mode/primitve type, first element in array, number of primitives to render);
+void drawArrays(mode/primitive type, first element in array, number of primitives to render);
 ```
 
 ## Näide
