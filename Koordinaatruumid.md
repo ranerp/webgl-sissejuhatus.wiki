@@ -20,7 +20,7 @@ Tüvipüramiidil on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 * Vasak (_left_) - Kaamerast vasakule jääv tasand x-teljelt vaadatuna.
 * Parem (_right_) - Kaamerast paremale jääv tasand x-teljelt vaadatuna.
 * Ülemine (_up_) - Kaamerast ülesse jääv tasand y-teljelt vaadatuna.
-* Alumine (_down_) - Kaaerast alla jääv tasand y_teljelt vaadatuna.
+* Alumine (_down_) - Kaamerast alla jääv tasand y_teljelt vaadatuna.
 
 ![Vaade](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/viewfrustum.png)
 
