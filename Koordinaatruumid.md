@@ -42,7 +42,7 @@ Kaameraruum on vaade maailmale läbi kaamerasilma. Tipud paiknevad koordinaatide
 ### Pügamisruum
 Pügamisruumi konverteeritakse tipud joonisel 1 näidatud tüvipüramiidi abil (ortograafilise projektsiooni korral risttahukas), mis defineeritakse projektsioonmaatriksi abil. Kõik tipud, mis ei asu püramiidis pügatakse ja nad ei jõua pikslivarjundajasse. Tipuvarjundaja väljastab tippe pügamisruumi. 
 
-Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paikenvates tippudes on **w** koordinaadis vajalik info, et tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tippud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
+Enne pügamisruumi oli tipu **w** koordinaat 1.0. Pügamisruumis paiknevates tipudes on **w** koordinaadis vajalik info, et tipp 2D ruumi projekteerida. Pügamisruumis olevatele tippudele on teostatud kaamera suum (_field of view_). Pügamisruumis on tipud viidud ülilihtsale kujule, mille abil on võimalik triviaalselt määrata, kas tipud paiknevad defineeritud maailmas või mitte.
 
 > Vajalik info tipu koordinaati **w** saadakse projektsioonmaatriksi korrutamisel, kus toimub tehe **w** = **z**.
 
