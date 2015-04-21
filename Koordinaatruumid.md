@@ -28,7 +28,7 @@ Tüvipüramiidil on 6 tasandit, mida nimetatakse ka pügamistasanditeks:
 
 Tüvipüramiidi tasandid defineeritakse lähema ja kaugema tasandi koordinaatidega z-teljel ja kaamera vertikaalse vaatenurgaga.  
 
-### Objektiruum
+### Objektruum
 Objekti kohalik ruum. Valmistades CAD- või 3D modelleerimistarkvaras mõne objekti, asub ta objektiruumis.
 
 ### Maailmaruum
