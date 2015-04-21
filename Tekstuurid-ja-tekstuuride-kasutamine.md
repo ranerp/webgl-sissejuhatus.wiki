@@ -59,7 +59,7 @@ gl.texParameterf(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
 **Joonis 2** REPEAT ja CLAMP. Allikas: _3D Math Primer for Graphics and Game Development_
 
 ## _Mipmapping_
-Võimalik on kasutada tehnikat _mipmapping_, mis loob meie peamisest tekstuurist väiksemad koopiad. See tehnika parandab renderdamiskiirust ja vigu, mis võib juhtuda, kui objekt on kaugel ja taspind, kus tekstuur asub, on väike. Kui meil on saadaval väiksemad versioonid tekstuurist, on meil võimalik kasutada järgnevaid filterid:
+Võimalik on kasutada tehnikat _mipmapping_, mis loob meie peamisest tekstuurist väiksemad koopiad. See tehnika parandab renderdamiskiirust ja vigu, mis võib juhtuda, kui objekt on kaugel ja tasapind, kus tekstuur asub, on väike. Kui meil on saadaval väiksemad versioonid tekstuurist, on meil võimalik kasutada järgnevaid filterid:
 
 * **NEAREST_MIPMAP_NEAREST** - Võtab lähima _mip_ taseme ja sellelt lähima naaberpiksli.
 * **NEAREST_MIPMAP_LINEAR** - Teostab _mip_ tasemete vahel interpoleerimise ja võtab tulemusest lähima naaberpiksli.
