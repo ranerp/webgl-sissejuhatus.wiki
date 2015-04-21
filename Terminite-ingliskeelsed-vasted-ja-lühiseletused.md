@@ -1,4 +1,4 @@
-Terminid on alfabeedilises järjekorras.
+Terminid on alfabeetilises järjekorras.
 
 **emiteeriv - emissive**: Valguskomponent, mida kiirgab objekt.
 
