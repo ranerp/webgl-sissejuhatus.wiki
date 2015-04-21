@@ -80,7 +80,7 @@ Kuidas siis laadimine käib? Kui me oleme puhvri loonud, siis on võimalik kasut
 
 Kui me tahame laadida pilti, mis asub serveris, tuleb luua _Image_ objekt ja määrata tema asukoht (_src_). Laadimine toimub muidugi asünkroonselt ja on vaja määrata **onload** _callback_ meetod, mis käivitatakse, kui objekt on laetud. Seal laeme **texImage2D** abil laetud pildi puhvrisse.
 
-Probleem on selles, et tekstuuride laadimine käib asünkroonselt ja renderdamine võib toimuda enne, kui meil saab pilt laetud ja puhvrisse pandud. Setõttu määrame alguses tekstuuriks 1x1 pikslit suure pildi.
+Probleem on selles, et tekstuuride laadimine käib asünkroonselt ja renderdamine võib toimuda enne, kui meil saab pilt laetud ja puhvrisse pandud. Seetõttu määrame alguses tekstuuriks 1x1 pikslit suure pildi.
 
 ### Varjundajasse saatmine
 Tekstuuri saadame ühtse muutujana. Tekstuuri koordinaadid saadame atribuudina. Enne on vaja kindlasti küsida, kus on muutujate asukohad.
