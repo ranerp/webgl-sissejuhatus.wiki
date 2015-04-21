@@ -1,4 +1,4 @@
-Meetod määrab andmete formaadi ja andmete asukoha masiivis.
+Meetod määrab andmete formaadi ja andmete asukoha massiivis.
 
 ## Näide
 ```
