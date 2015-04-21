@@ -25,7 +25,7 @@ Selle meetodi viimane parameeter on _callback_ funktsioon, mis käivitatakse sii
 
 > Tuleks kindlasti uurida [renderdamise järjekorda](Renderdamise-järjekord).
 
-Kui tahame midagi ekraanile joonistada on meil vaja andmeid, mida üldse joonistada. Andmed on tavaliselt lihtsalt koordinaadid objektruumis. Meie defineerime kolm tippu, mis moodustavad kolmnurga. Kõik komplekssed objektid, mis 3D modelleerimise tarkvaraga luuakse, koosnevad kolnmnurkadest.
+Kui tahame midagi ekraanile joonistada on meil vaja andmeid, mida üldse joonistada. Andmed on tavaliselt lihtsalt koordinaadid objektruumis. Meie defineerime kolm tippu, mis moodustavad kolmnurga. Kõik komplekssed objektid, mis 3D modelleerimise tarkvaraga luuakse, koosnevad kolmnurkadest.
 ```
 //Tippude andmed, mis moodustavad ühe kolmnurga
 var myVerticesData = [
