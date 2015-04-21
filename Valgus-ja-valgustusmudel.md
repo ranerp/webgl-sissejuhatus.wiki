@@ -51,7 +51,7 @@ Kasutades vektoreid ja nende seaduseid on suhteliselt lihtsalt võimalik välja 
 * **(n·l)n**: Teades suunavektorit punktist valgusallikani on meil võimalik see projekteerida punkti normaalvektorile. Vektorite skalaarkorrutise **(n·l)** abil on meil võimalik leida vektori **l** projekteeritud pikkus kõikidele vektoritele, mis on paralleelsed vektoriga n. Korrutades pikkuse normaalvektoriga **n** saame me normaalvektorile projekteeritud vektori **(n·l)n**.
 * **-l**: Kuna täiuslikult peegeldunud vektori projekteeritud pikkus normaalvektoriga risti olevale tasapinnale on vastassuunaline vektorile **l**, leiame **-l** vahetades vektori **l** märgid.
 * **2(n·l)**: Kui projekteerida **-l** normaalvektorile on näha, et liikusime mööda normaalvektorit **-2(n·l)** pikkust alla, kuid meil oleks vaja liikuda vastasuunas, milleks arvutame 2(n·l)n.
-* **r**: Vektorite kolmnurga reeglist teame, et kahe vektori liitmisel tekib vektor, mille alguspunkt asub esimese vektori algspunktis ja lõpp-punkt teise vektori lõpp-punktis. Arvutame **-l + 2(n·l)n => 2(n·l)n - l** 
+* **r**: Vektorite kolmnurga reeglist teame, et kahe vektori liitmisel tekib vektor, mille alguspunkt asub esimese vektori algpunktis ja lõpp-punkt teise vektori lõpp-punktis. Arvutame **-l + 2(n·l)n => 2(n·l)n - l** 
 
 ## Hajus- ja peegeldusfaktorite arvutamine
 Kui meil on teada reflekteeritud vektor on meil võimalik arvutada hajus- ja peegeldusfaktorid, mis näitavad, kui suur panus on nendel komponentidel koguvalgusele.
