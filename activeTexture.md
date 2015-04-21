@@ -1,6 +1,6 @@
 Aktiveerib defineeritud tekstuuri. Aktiveeritud tekstuuri on võimalik varjundajas kasutada.
 
-WebGL versioonis 1.0 on võimalik spetsifikatsiooni kohaselt aktiveerida 32 erinevat tekstuuri. Loomulikult on see implementeerimise küsimus ja kõik graafikaprotsessorid ei pruugi 32. tekstuuri toetatada. 
+WebGL versioonis 1.0 on võimalik spetsifikatsiooni kohaselt aktiveerida 32 erinevat tekstuuri. Loomulikult on see implementeerimise küsimus ja kõik graafikaprotsessorid ei pruugi 32. tekstuuri toetatada.  (Khronos Group, 2012)
 
 ```
  void activeTexture(GLenum texture);
