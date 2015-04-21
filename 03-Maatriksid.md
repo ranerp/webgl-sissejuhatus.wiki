@@ -50,7 +50,7 @@ void main(void) {
 
 Järgnevalt on vaja defineerida meie maatriksid.
 
-Initsialiseerides maatriksid **mat4.create()** meetodi abil on nad identideedi maatriksid. Maatriksid, millega vektorit (tippu) korrutades selle koordinaadid jäävad samaks.
+Initsialiseerides maatriksid **mat4.create()** meetodi abil on nad identiteedi maatriksid. Maatriksid, millega vektorit (tippu) korrutades selle koordinaadid jäävad samaks.
 
 ### Mudelmaatriks
 ```
