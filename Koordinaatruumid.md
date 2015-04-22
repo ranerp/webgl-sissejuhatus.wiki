@@ -6,7 +6,7 @@ Tool paikneb muidugi toas ja meie tuba on **maailmaruum**. Oletame, et meie toa 
 
 Järgmiseks tahame viia toa ja seal paikneva tooli vaatesse, mida näeb meie silm ehk **kaameraruumi**. Asume me näiteks  akna taga ja vaatame ruumi. Koordinaadid (0, 0, 0) tähistavad seda, kus paikneb meie silm. Meie silm asub ülevalpool tooli maailmaruumi koordinaatidel (200cm, 100cm, 0) ja meie vaatest on tooli seljatoe koordinaadid (-100cm, -60cm). Maailmaruumist silmavaatesse viimiseks kasutame **kaameramaatriksit**.
 
-Kui me tahaks kõike seda, mida me näeme joonistada on meil vaja kasutada *projektsioonmaatriksit*. 
+Kui me tahaks kõike seda, mida me näeme joonistada, on meil vaja kasutada **projektsioonmaatriksit**. 
 
 Järgmiste ruumide ja konverteerimistega tegeleb _API_ ja neid me iseseisvalt muuta ei saa.
 
