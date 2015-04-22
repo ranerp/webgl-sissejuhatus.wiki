@@ -2,15 +2,15 @@ _API_ – Hulk toimetusi, protokolle ja töövahendeid, mille abil arendatakse t
 
 _OpenGL (Open Graphics Library)_ - Madalatasemeline API, mille abil suhelda graafikaprotsessoriga. OpenGL on kõige rohkem kasutatud 2D ja 3D graafika API selles tööstusharus.
 
-_OpenGL ES (OpenGL for Embedded Systems)_ – Alamhulk OpenGL API-st. Leiab kasutust mobiilsetes seadmetes.
+_OpenGL ES (OpenGL for Embedded Systems)_ – Alamhulk OpenGL API'ist. Leiab kasutust mobiilsetes seadmetes.
 
-_WebGL (Web Graphics Library)_ – Baseerub OpenGL ES API-l. Jooksutatakse HTML5 Canvas elemendis. On toetatud kõikides suuremates veebilehitsejates (Internet Explorer alates versioonist 11).
+_WebGL (Web Graphics Library)_ – Baseerub OpenGL ES API'i. Jooksutatakse HTML5 Canvas elemendis. On toetatud kõikides suuremates veebilehitsejates (Internet Explorer alates versioonist 11).
 
 _Graafika järjekord_ – Renderdamisprotsessi erinevad etapid graafikaprotsessoris. Tavalised etapid on näiteks: värvi ja valguse kalkuleerimine GLSL/HLSL programmide abil, perspektiivi projekteerimine, akna pügamine (aknast väljas olevate objektide või nende osade eemaldamine) ja renderdamine.
 
-_GLSL (OpenGL Shading Language)_ – Baseerub ANSI C keelel. Keelt on laiendatud vektor ja maatriks tüüpidega ning kohendatud paralleelselt jooksmiseks. GLSL-i kasutatakse graafika järjekorras varjundprogrammides.
+_GLSL (OpenGL Shading Language)_ – Baseerub ANSI C keelel. Keelt on laiendatud vektor ja maatriks tüüpidega ning kohendatud paralleelselt jooksmiseks. GLSL'i kasutatakse graafika järjekorras varjundprogrammides.
 
-_Varjundaja (Shader)_ – Programm, mis jookseb graafika järjekorras kindlal etapil. OpenGL-il baseeruvates API-des kirjutatakse programm GLSL keeles, Direct3D puhul HLSL keeles.
+_Varjundaja (Shader)_ – Programm, mis jookseb graafika järjekorras kindlal etapil. OpenGL'l baseeruvates API'ides kirjutatakse programm GLSL keeles, Direct3D puhul HLSL keeles.
 
 _Tipuvarjundaja (Vertex Shader)_ – Käsitleb tippude töötlemist. Tavaliselt toimub etapis tippude transformeerimine objektruumist projektsioonruumi e. kolmemõõtmeline tipp projekteeritakse kahemõõtmelisse ruumi (olenevalt tehnikast, mida kasutatakse, ei pruugi see muidugi alati nii olla). Tipuvarjundajas toimub ka muude atribuutide eelsätestamine järgmiste etappide jaoks. 
 
