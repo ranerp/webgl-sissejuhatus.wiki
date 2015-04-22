@@ -110,7 +110,7 @@ function loop(deltaTime) {
 ```
 
 ## Tekstuuril kasutatava mudelmaatriksi uuendamine
-Tahame, et iga tsükkel keerleks meie objekt tekstuuril ning seetõttu on meil vaja muuta **updateObject()** meetodit.
+Tahame, et igal tsükli sammul keerleks meie objekt tekstuuril ning seetõttu on meil vaja muuta **updateObject()** meetodit.
 
 ```
 //uuendame objekti
