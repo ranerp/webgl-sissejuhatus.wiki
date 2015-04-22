@@ -73,7 +73,7 @@ GL.bindFramebuffer(GL.FRAMEBUFFER, null);
 ```
 
 ### Uued maatriksid
-Tekstuuri renderdamiseks kasutame uusi maatrikseid. Vaja on samamoodi defineerida kolm maatriksit. **Mudelmaatriksit** transformeerime iga tsükkel. **Kaameramaatriks** ja **projektsioonmaatriks** ei muutu ja nad jäävad staatiliseks.
+Tekstuuri renderdamiseks kasutame uusi maatrikseid. Vaja on samamoodi defineerida kolm maatriksit. **Mudelmaatriksit** transformeerime igal tsükli sammul. **Kaameramaatriks** ja **projektsioonmaatriks** ei muutu ja nad jäävad staatiliseks.
 
 ```
 //Mudelmaatriks, mida kasutame tekstuurile renderdamiseks
