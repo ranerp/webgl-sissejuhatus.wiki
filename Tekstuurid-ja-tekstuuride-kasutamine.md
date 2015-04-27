@@ -19,7 +19,7 @@ Tekstuuri koordinaadid on vahemikus [0, 1]. See aga ei tähenda, et me ei võiks
 
 ![Tekstuuri kaardistamine](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/texmap.PNG)
 
-**Joonist 1** Tekstuuri kaardistamine. Allikas: _3D Math Primer for Graphics and Game Development_
+**Joonist 1** Tekstuuri kaardistamine. (Dunn, Parberry, 2011)
 
 Kui olete lugenud [varjundajate](Varjundajad) osa, siis peaks teadma, et tipuvarjundajast pikslivarjundajasse minevad väärtused interpoleeritakse. Kui meil on üks tipp  tekstuuri koordinaatidega **(0, 0)** ja teine tipp tekstuuri koordinaatidega **(1, 1)**, siis kahe tipu keskel asuva piksli tekstuuri koordinaadid on **(0.5, 0.5)**.
 
@@ -56,7 +56,7 @@ gl.texParameterf(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
 
 ![REPEAT ja CLAMP](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/repclamp.png) 
 
-**Joonis 2** REPEAT ja CLAMP. Allikas: _3D Math Primer for Graphics and Game Development_
+**Joonis 2** REPEAT ja CLAMP. (Dunn, Parberry, 2011)
 
 ## _Mipmapping_
 Võimalik on kasutada tehnikat _mipmapping_, mis loob meie peamisest tekstuurist väiksemad koopiad. See tehnika parandab renderdamiskiirust ja vigu, mis võib juhtuda, kui objekt on kaugel ja tasapind, kus tekstuur asub, on väike. Kui meil on saadaval väiksemad versioonid tekstuurist, on meil võimalik kasutada järgnevaid filtreid:
