@@ -30,7 +30,7 @@ Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid v
 
 ![Sfääriline koordinaatsüsteem. (Dunn, Parberry, 2011)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
 
-**Joonis 2** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)
+**Joonis 2** Sfääriline koordinaatsüsteem. (Dunn, Parberry, 2011)
 
 ### Ristkoordinaadistikku teisendamine
 
