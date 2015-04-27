@@ -28,7 +28,7 @@ Punkti määramiseks selles ruumis tuleb läbida järgmised sammud:
 
 Sarnaselt polaarse koordinaatsüsteemiga on vaja ka sfäärilised koordinaadid viia kanoonilisse kujusse (implementeerimist vaata lähtekoodist), sest ka selles süsteemis esineb _alias_. Tuleb kasutada ka **atan2** meetodit.
 
-![Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
+![Sfääriline koordinaatsüsteem. (Dunn, Parberry, 2011)](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/3dspherical.png)
 
 **Joonis 2** Sfääriline koordinaatsüsteem. Allikas: 3D Math Primer for Graphics and Game Development (2nd Edition)
 
