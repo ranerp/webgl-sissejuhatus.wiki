@@ -17,7 +17,7 @@ Reaalselt peegeldub valgus mitme objekti pealt, enne kui ta jõuab inimese silma
 
 ![Valguse komponendid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/lightingcomp.png)
 
-**Joonis 1** Valguse komponendid. Allikas: 3D Math Primer for Graphics and Game Development.
+**Joonis 1** Valguse komponendid. (Dunn, Parberry, 2011)
 
 Mudelis omistatakse igale objektile materjal, mis defineerib objekti omadusi. Materjali atribuutideks on eelpool mainitud neli komponenti ja lisaks ka näiteks läige (mida läikivam on materjal, seda suurem on peegelduv punkt). 
 
