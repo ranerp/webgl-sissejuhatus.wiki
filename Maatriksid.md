@@ -14,7 +14,7 @@ Võib tunduda, et see ruum on väga keeruline, kuid lähemalt vaadates on see te
 
 **Joonis 1** Maatriksi ja vektori korrutamine 
 
-OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vt joonist 1). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vt joonist 2). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normaliseeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
+OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoordinaatide süsteemi, mida kasutatakse ka graafika programmeerimises. Mõistagi on süsteemis kolm telge: x, y ja z. Maatriksis võime veerge interpreteerida telgedena (vt joonist 1). Maatriksi korrutamine mingi vektoriga või teise maatriksiga viib nad selle maatriksi koordinaatsüsteemi (vt joonist 2). Korrutamisel toimub ka objekti skaleerimine ning seetõttu on koordinaatsüsteemide baasvektorid normeeritud kujul (ühikvektorid). Mõõtkavaga manipuleerimiseks kirjutame skalaarid maatriksi diagonaali, mida saab ka vajadusel kombineerida teise maatriksiga:
 
 ```
 [X   0   0   0
@@ -23,7 +23,7 @@ OpenGL ja WebGL kasutavad veerumaatrikseid. Kindlasti on koolis õpitud ristkoor
  0   0   0   1]
 ```
 
-> Vektor on normaliseeritud, kui tema pikkus on 1. Normaliseerimiseks jagame kõik vektori komponendid läbi tema pikkusega. Pikkuse saame teada tuntud Pythagorase teoreemi abil.
+> Vektor on normeeritud, kui tema pikkus on 1. Normeerimiseks jagame kõik vektori komponendid läbi tema pikkusega. Pikkuse saame teada tuntud Pythagorase teoreemi abil.
 
 ![Maatriksi transformatsioonid](https://github.com/twtChnz/webgl-sissejuhatus/blob/master/img/matrixtransformation.png)
 
@@ -90,7 +90,7 @@ Kui maatriksil eksisteerib pöördmaatriksit saame seda kasutada, et eelnev tran
 
 1. Kombineeri ülesannetes 1 ja 2 olevad maatriksid. Milline on kombineeritud maatriks?
 
-1. Kas maatriksis olevad vektorid on normaliseeritud kujul?
+1. Kas maatriksis olevad vektorid on normeeritud kujul?
   ```
   1.1  0    0    0
   0    1.5  0    0
