@@ -113,6 +113,5 @@ Kui käivitada ja vaadata, mis ekraanile ilmub, siis on näha, et roheline kolmn
 ##Ülesanded
 1. Muuda pikslivarjundajas (_fragment.shader_) kolmnurga värvus punaseks.
 1. Muuda tipuandmeid nii, et tekiks nelinurk. Nelinurk koosneb kuuest tipust, kus kolmnurkade kaks tippu on samadel koordinaatidel.
-1. Uuri, mis on _Normalized device coordinates_.
 
   
