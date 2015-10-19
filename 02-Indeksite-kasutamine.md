@@ -49,7 +49,7 @@ Seekord määrame indeksite abil kahest kolmnurgast koosneva nelinurga, mistõtt
 **Joonis 1** Värviline nelinurk
 
 ##Ülesanded
-1. Miks on komplekssete stseenide renderdamisel parem kasutada indekseid?
+1. Miks on komplekssete stseenide renderdamisel parem kasutada indekseid ehk kolmnurki defineerida indeksitena, mis osutavad tippudele?
 1. Joonista elemendid, mitte _GL.TRIANGLES_ moodust kasutades, vaid _GL.LINE_LOOP_ abil. Mitut kolmnurka näed?
 1. Muuda rakendust nii, et joontest tekiks ümbrik.
 
