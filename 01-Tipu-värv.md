@@ -67,5 +67,5 @@ Käivitades rakenduse ilmub ekraanile kena värviline kolmnurk (vt joonist 1), m
 
 ##Ülesanded
 1. Uuri sügavamalt, mida iga meetod teeb. [**WebGL funktsioonid**](WebGL funktsioonid)
-1. Muuda tipu värve selliselt, et mõned fragmendid oleks kollased.
+1. Muuda tippude värvuseid selliselt, et mõned interpoleeritud fragmendid(pikslid) oleks kollased.
 1. Muuda kolmnurk nelinurgaks
