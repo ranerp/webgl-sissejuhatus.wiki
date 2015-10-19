@@ -136,7 +136,7 @@ Rakendust käivitades liigub objekt ümber oma x-telje ja kaamera ümber objekti
 ## Ülesanded
 
 1. Muuda kaamera liikumissuunda.
-1. Muuda objekti liikumist nii, et iga kaader pööraks objekt umbes 180 kraadi.
+1. Muuda objekti liikumist nii, et iga kaader pööraks objekti umbes 180 kraadi.
 1. Renderda eelmises tunnis enda tehtud kolmnurk ja pane ta liikuma nelinurga kõrvale.
 
 
